@@ -75,7 +75,7 @@ Example (using Swift):
    # crowbar swift create default2 
       # creates and commits a config using defaults
 
-Usage: crowbar swift [options] <subcommands>
+**Usage: crowbar swift [options] <subcommands>**
 * --help or -h - help
 * --hostname <name or ip> or -n <name or ip> - specifies the destination server
 * --port <port> or -p <port> - specifies the destination server port
