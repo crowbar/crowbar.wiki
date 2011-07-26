@@ -16,12 +16,12 @@ The following node roles are defined:
       * Configures the system to run the barclamp framework (web app and other services).
       * Depends upon the apache2, rails, passenger, and utils cookbooks.
 
----++ Scripts
+**Scripts**
 
 The shared barclamp command line library is all the is provided to interact with the barclamp.
 
 The following scripts are also provided.
-| *Script* | *Description* |
+| **Script** | **Description** |
 | crowbar | Master control script for the command line interface |
 | crowbar_crowbar | The actual control script for the crowbar barclamp |
 | crowbar_watch_status | Wrapper for script that watches the node state and node status |
@@ -32,7 +32,7 @@ The following scripts are also provided.
 **Parameters**
 
 The Crowbar Barclamp has a couple of list parameters.
-| *Name* | *Default* | *Description* |
+| **Name** | **Default** | **Description** |
 | barclamps | A list of all barclamps we ship | A list of supported barclamps. This is not used in the product currently. |
 | instances | The starting barclamps using their default configurations | A map of barclamp names that reference a list of json files (default is special to mean to take the defaults) that represent starting barclamp instances to create |
 | run_order | A map of barclamp names to integer priorities | The map is used to define the order that the barclamps are called when handling a transition request. lower is higher priority. Unspecifed items are assumed to have a priority of 100. |
@@ -74,3 +74,28 @@ Example (using Swift):
       # Edit and commits the current running config
    # crowbar swift create default2 
       # creates and commits a config using defaults
+
+Usage: crowbar swift [options] <subcommands>
+* --help or -h - help
+* --hostname <name or ip> or -n <name or ip> - specifies the destination server
+* --port <port> or -p <port> - specifies the destination server port
+* --debug or -d - turns on debugging information
+* --data <data> - used by create or edit as data (must be in json format)
+* --file <file> - used by create or edit as data when read from a file (must be in json format)
+* --timeout <seconds> - timeout in seconds for read http reads
+* transition <name> <mac> <state> - Transition a mac to state
+* edit <name> - edit a new config
+* list - show a list of current configs
+* help - this page
+* delete <name> - delete a config
+* element_node <name> - List nodes that could be that element
+* elements - List elements of a deploy
+* show <name> - show a specific config
+* create <name> - create a specific config
+* proposal - Proposal sub-commands
+* commit <name> - Commit a proposal to active
+* edit <name> - edit a new proposal
+* list - show a list of current proposals
+* delete <name> - delete a proposal
+* show <name> - show a specific proposal
+* create <name> - create a proposal 
