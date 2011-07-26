@@ -1,6 +1,6 @@
----++ Crowbar 1.0 Release Notes (July 28, 2011)
+**Crowbar 1.0 Release Notes (July 28, 2011)**
 
-| *Component* | *Title* | *Comments* | *Work Around* | *Fixed In* | *Ref#* |
+| **Component** | **Title** | **Comments** | **Work Around** | **Fixed In** | **Ref#** |
 | Install | Admin node BIOS, RAID, and customization requires Keyboard/Monitor to be available | Work to apply Crowbar to Crowbar is planned, but did not make it into the initial the release. | Get a KVM for admin node setup. Refer to "Getting Started" guide for specific settings. | Not Fixed | 102 |
 | Install | Network configuration cannot be changed after Admin node is setup. Users must make any network barclamp changes PRE-Admin install | Bootstrapping issue (related to #67). Expected to add it to setup process.  | Before running "install," edit network barclamp file in <br />=/opt/dell/chef/data_bags/crowbar/bc-template-network.json=. For details, please refer to the Networking Barclamp documentation. | Not Fixed | 109, 97, 10 |
 | Crowbar UI | IE7: Attribute edit textbox translates apostrophe into web safe ' | Only on some browsers | Upgrade to IE8 (or turn off IE7 compatablity) or Change to \" to correct | Not Fixed | 143 |
