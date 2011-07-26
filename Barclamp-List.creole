@@ -1,0 +1,22 @@
+The following list includes the barclamps that have been developed for Crowbar.
+
+Background on Barclamps, see: [[http://robhirschfeld.com/2011/07/25/crowbar-modules-aka-barclamps-perform-many-functions-and-enable-multi-vendor-hardware/]]
+
+| **Barclamp**  | **Function**  | **Included** |
+| [[Crowbar Barclamp]] | The roles and recipes to set up the barclamp framework. | Yes |
+| [[Deployer  Barclamp]] | Initial classification system for the Crowbar environment (aka the state machine) | Yes |
+| [[Provisioner  Barclamp]] | The roles and recipes to set up the provisioning server and a base environment for all nodes | Yes |
+| [[Network  Barclamp]] | Instantiates network interfaces on the crowbar managed systems. Also manages the address pool. | Yes |
+| [[NTP  Barclamp]] | Common NTP service for the cluster. An NTP server or servers can be specified and all other nodes will be clients of them. | Yes |
+| [[DNS  Barclamp]] | manages the DNS subsystem for the cluste | Yes |
+| [[Logging  Barclamp]] | centralized logging system based on syslog | Yes |
+| [[IPMI  Barclamp]] | Integrates with IP management to allow direct hardware control bypassing the operating system. | Yes |
+| [[RAID  Barclamp]] | LSI Licensed components. Cannot be included in open source release at this time. | No |
+| [[BIOS Barclamp]] | PowerEdge C series: Dell License component. Cannot be included in open source release at this time. | No |
+| [[Ganglia  Barclamp]] | Optional: a common Ganglia service for the cluster that can be used by other barclamps | Yes |
+| [[Nagios  Barclamp]] | Optional : common monitoring service for the cluster that can be used by other barclamps | Yes |
+| [[Nova  Barclamp]] | OpenStack: installs and configures the Openstack Nova (Cactus Release) component. It relies upon the network and glance barclamps for normal operation. | Yes |
+| [[Swift  Barclamp]] | OpenStack: part of Openstack (Cactus Release) , and provides a distributed blob storage | Yes |
+| [[Glance  Barclamp]] | OpenStack: Glance service (Cactus Release, Nova image management) for the cloud | Yes |
+| [[Test  Barclamp]] | provides a shell for writing tests against | Yes |
+
