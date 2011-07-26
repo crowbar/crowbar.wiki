@@ -2,7 +2,7 @@ Welcome to the **Crowbar project**
 
 The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.
 
-Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]) but has evolved as a much broader function tool.  It is a wrapper for Opscode Chef Server ([[http://opscode.com])
+Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]]) but has evolved as a much broader function tool.  It is a wrapper for Opscode Chef Server ([[http://opscode.com]])
 
 Much of the design information about Crowbar has been published on Rob Hirschfeld's Blog ([[http://robhirschfeld.com]]).
 
