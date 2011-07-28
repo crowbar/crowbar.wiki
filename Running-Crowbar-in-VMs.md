@@ -2,9 +2,10 @@ It is helpful to be able run Crowbar on a virtual hardware for testing, developm
 
 For reference, we'll target VMware Workstation.  Other platforms will work equally well.
 
-1. Get the ISO as per the Crowbar build instructions
+ 1. Get the ISO as per the Crowbar build instructions
 
 THIS IS NOT COMPLETE.... DO NOT FOLLOW AS OF 7/26.
+
 1. Open up VMware Workstation ( ->n equals click Next) 
    1. Configure Network
        1. Click Edit Virtual Network (you will need local admin rights on your PC if you don't have them already)
