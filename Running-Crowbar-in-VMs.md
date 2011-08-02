@@ -43,8 +43,8 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
               12. On the Finish Page select Finish
               13. Now right click on Ubuntu and select "Settings"
               14. Click on Network Adapter
-                     1. Make Sure Device Status is Connect at power on
-                     2. Select Custom: Specific virtual network: VMnet8 (Host-only) 
+                  1. Make Sure Device Status is Connect at power on
+                  2. Select Custom: Specific virtual network: VMnet8 (Host-only) 
               15. Click on Add - Add one more Network Adapters with the same config (though more is fine).
               16. Click on Add - Add a second 20GB Hard Disk
               17. Click "Ok" and you are ready to power on
