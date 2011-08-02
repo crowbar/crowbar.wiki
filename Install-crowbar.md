@@ -7,7 +7,7 @@ After you have completed the [[Build Crowbar.ISO]] step, you are ready to instal
 1. ./install admin.openstack.org (or whatever FQDN you want your admin node to have).
 
 The rest of Crowbar will then install.  Unless you change the networking defaults, you can access the Crowbar server:
-* Crowbar UI on http://192.168.124.10:3000.  (crowbar/crowbar)
-* Chef UI on http://192.168.124.10:4040.  (admin/password)
-* Nagios on http://192.168.124.10/nagios3.  (nagiosadmin/password)
-* Ganglia on http://192.168.124.10/ganglia.  (nagiosadmin/password)
++ Crowbar UI on http://192.168.124.10:3000.  (crowbar/crowbar)
++ Chef UI on http://192.168.124.10:4040.  (admin/password)
++ Nagios on http://192.168.124.10/nagios3.  (nagiosadmin/password)
++ Ganglia on http://192.168.124.10/ganglia.  (nagiosadmin/password)
