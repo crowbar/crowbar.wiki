@@ -4,15 +4,13 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
 
  1. Get the ISO as per the Crowbar build instructions
 
-THIS IS NOT COMPLETE.... DO NOT FOLLOW AS OF 7/26.
-
 1. Open up VMware Workstation ( ->n equals click Next) 
    1. Configure Network
        1. Click Edit Virtual Network (you will need local admin rights on your PC if you don't have them already)
        1. Click on VMnet 8 set the options to:
           1. Enable Host-only (connect VMs internally in a private network)
           1. Enable connect a host virtual adapter to this network
-          1. Disable use local DHCP service to distribute IP addresses to VMs  [THIS IS VERY IMPORTANT]
+          1. Disable use local DHCP service to distribute IP addresses to VMs  **[THIS IS VERY IMPORTANT]**
           1. subnet IP 192.168.124.0/255.255.255.0 
        1. Load the Openstack Installer Machine
           1. Uncompress the installer to the directory that you want the Virtual Machine to run in.
@@ -39,7 +37,7 @@ THIS IS NOT COMPLETE.... DO NOT FOLLOW AS OF 7/26.
                6. Guest Operting System: Select Linux Version: Ubuntu ->n
                7. Virtual machine name: "you select" Locaction: "you select" ->n
                8. Processors: 1 with 2 cores ->n
-               9. Memory: Should be 2 gb
+               9. Memory: Should be 2 gb (minimum is 1 Gb or bad things happen!)
               10. Network Connection: Use Default ->n
               11. For the hard drives I create new virtual disk using LSI Logic - SCSI at 20GB
               12. On the Finish Page select Finish
@@ -51,10 +49,11 @@ THIS IS NOT COMPLETE.... DO NOT FOLLOW AS OF 7/26.
               16. Click on Add - Add a second 20GB Hard Disk
               17. Click "Ok" and you are ready to power on
               18. Power on the Virtual Machine and let it install 
-         4. While it is installing create two more machine with the following changes:(these are the Host Nodes)
-               1. Only two network adapters
-               2. Add a second 20GB Hard Disk
-               3. CD/DVD is not set to boot iso 
+         4. While it is installing create two more machines with the following changes:(these are the Host Nodes)
+               1. Two network adapters
+               2. Minimum RAM is 512 Mb.  Recommended is >1 Gb
+               3. Add a second 20GB Hard Disk
+               4. CD/DVD is not set to boot iso 
 
 Back to Crowbar
 
