@@ -2,9 +2,9 @@ It is helpful to be able run Crowbar on a virtual hardware for testing, developm
 
 For reference, we'll target VMware Workstation.  Other platforms will work equally well.
 
- 1. Get the ISO as per the Crowbar build instructions
+1. Get the ISO as per the [[Build Crowbar.ISO]] instructions
 
-1. Open up VMware Workstation ( ->n equals click Next) 
+1. Open up VMware Workstation [VMplayer will not work due to networking config] ( ->n equals click Next) 
    1. Configure Network
        1. Click Edit Virtual Network (you will need local admin rights on your PC if you don't have them already)
        1. Click on VMnet 8 set the options to:
@@ -22,19 +22,19 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
                7. Say "Copied it" when asked
                8. Once booted login with openstack/openstack
                9. Confirm eth0 is up and running
-                     1. If Not
-                           1. do a dmesg | grep eth
-                           2. Find out what eth number the OS assigned the adaptor
-                           3. Change /etc/network/interfaces to use that eth number instead of the eth0
-                           4. Change /etc/default/dhcp3-server to use eth number
-                           5. reboot 
+                 1. If Not
+                    1. do a dmesg | grep eth
+                    2. Find out what eth number the OS assigned the adaptor
+                    3. Change /etc/network/interfaces to use that eth number instead of the eth0
+                    4. Change /etc/default/dhcp3-server to use eth number
+                    5. reboot 
          3. Configure New Machine
                1. File -> New
                2. Virtual Machine
                3. Custom ->n
                4. Virtual Machine Hardware Compatibility: Best Available (I use Workstation 6.5-7.x) ->n
                5. Install from: Select -> I will installthe operating system later. ->n
-               6. Guest Operting System: Select Linux Version: Ubuntu ->n
+               6. Guest Opeating System: Select Linux Version: Ubuntu ->n
                7. Virtual machine name: "you select" Locaction: "you select" ->n
                8. Processors: 1 with 2 cores ->n
                9. Memory: Should be 2 gb (minimum is 1 Gb or bad things happen!)
@@ -55,12 +55,4 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
                3. Add a second 20GB Hard Disk
                4. CD/DVD is not set to boot iso 
 
-Back to Crowbar
-
-Updating Crowbar
-
-There is no need to recreate virtual machines to update:
-
-   1. Grab the latest ISO
-   2. Set it as the CD in the OpenStack Installer VM, and power up that VM
-   3. Power up the admin node, using F12 to select a network boot, and it should install the latest version 
+Now you need to [[Install Crowbar]].  Remember, the nodes must PXE (network) boot!
