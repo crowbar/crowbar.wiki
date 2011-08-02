@@ -1,3 +1,5 @@
+For more information, please consult: https://github.com/dellcloudedge/crowbar/blob/master/change-image/dell/openstack_manager/public/deployment_guide.pdf 
+
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
 # Boot using the ISO and it will setup Ubuntu 10.10 and stage Crowbar for install
