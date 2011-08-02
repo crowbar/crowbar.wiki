@@ -14,3 +14,5 @@ Note: You must build the discovery image (build_sledgehammer.sh) before building
 # Move the the cache location: **cd ~/.crowbar-build-cache**
 # Extract the Sledgehammer tar: **tar xzvf ~/crowbar-sledgehammer/bin/sledgehammer-tftpboot.tar.gz **
 
+
+Next Step: [[Build Crowbar.ISO]]
