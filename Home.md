@@ -15,7 +15,7 @@ This wiki maintains information about the operation of Crowbar.  Documentation f
 Please consult the [[release notes]] for known issues
 
 To [[build Crowbar.ISO]] is the first step to creating your own copy of Crowbar, consult the readme ([[https://github.com/dellcloudedge/crowbar/blob/master/README.build]]) in the crowbar repos.  Some important notes about the build process:
-   * Build _requires_ a component known as "sledgehammer" that is a CentOS based image for discovery.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer]] for details.
+   * Build _requires_ a component known as "sledgehammer" that is a CentOS based image for discovery.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer tar]] for details.
    * Build process has been tested on Ubuntu 10.10
 
 We are working to make this wiki complete, please feel free to update content.
