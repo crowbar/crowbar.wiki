@@ -1,4 +1,4 @@
-== Editing Network JSON file
+== Editing Network JSON file ==
 
 Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.  The file should be edited before the install command is run to create your admin node.
 
@@ -10,9 +10,10 @@ The information you will need:
 # Gateway for the public network and possibly the BMC ranges
 # This is a section from the json 
 
-=== Example network (admin)
+=== Example network (admin) ===
+
  <nowiki>
- "admin": { 
+ "admin": {
    "vlan": 100,
    "use_vlan": false,
    "add_bridge": false,
@@ -21,20 +22,20 @@ The information you will need:
    "broadcast": "192.168.124.255",
    "ranges": {
             "admin"
-                { "start": "192.168.124.10", "end": "192.168.124.11" }, 
+                { "start": "192.168.124.10", "end": "192.168.124.11" },
             "dhcp"
-                { "start": "192.168.124.21", "end": "192.168.124.80" }, 
+                { "start": "192.168.124.21", "end": "192.168.124.80" },
             "host"
-                { "start": "192.168.124.81", "end": "192.168.124.160" }, 
+                { "start": "192.168.124.81", "end": "192.168.124.160" },
             "switch"
-                { "start": "192.168.124.241", "end": "192.168.124.250" } 
-   } 
- } 
+                { "start": "192.168.124.241", "end": "192.168.124.250" }
+   }
+ }
  </nowiki>
 
 As you can see the section is pretty straight forward. The biggest issue that many users hit is putting a comma at the end of the section.  Other networks are specified in the same manner.  The default file contains a public network, a nova-fixed network, an admin network, and a storage network.  These are used by the various barclamps when addresses are needed.
 
-== How to add a public IP to a node
+== How to add a public IP to a node ==
 
 From a command prompt on the Admin node, you can execute the following:
 * crowbar network allocate_ip default &lt;machine name&gt; public host
