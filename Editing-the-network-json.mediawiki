@@ -1,4 +1,3 @@
-
 == Editing Network JSON file
 
 Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.  The file should be edited before the install command is run to create your admin node.
@@ -39,12 +38,10 @@ As you can see the section is pretty straight forward. The biggest issue that ma
 == How to add a public IP to a node
 
 From a command prompt on the Admin node, you can execute the following:
-
-# crowbar network allocate_ip default <machine name> public host
+# crowbar network allocate_ip default &lt;machine name&gt; public host
 
 To validate address, you can run:
-
-# crowbar machines show <machine name>
+# crowbar machines show &lt;machine name&gt;
 
 You should then have your system setup with a public IP. From the admin section above, you could do "admin switch" instead of "public host", and the IP allocated will be from the switch range of the admin network.
 
