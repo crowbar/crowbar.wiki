@@ -1,23 +1,26 @@
-Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.
+
+== Editing Network JSON file
+
+Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.  The file should be edited before the install command is run to create your admin node.
 
 The information you will need:
 
 # Vlan ID for each of the VLAN's used by crowbar.
 # Network subnet for each vlan
 # Netmask for each vlan
-# Gateway for the public network and possibly the BMC
+# Gateway for the public network and possibly the BMC ranges
 # This is a section from the json 
 
 ----
-
-"admin": { 
-  "vlan": 100,
-  "use_vlan": false,
-  "add_bridge": false,
-  "subnet": "192.168.124.0",
-  "netmask": "255.255.255.0",
-  "broadcast": "192.168.124.255",
-  "ranges": {
+ <nowiki>
+ "admin": { 
+   "vlan": 100,
+   "use_vlan": false,
+   "add_bridge": false,
+   "subnet": "192.168.124.0",
+   "netmask": "255.255.255.0",
+   "broadcast": "192.168.124.255",
+   "ranges": {
             "admin"
                 { "start": "192.168.124.10", "end": "192.168.124.11" }, 
             "dhcp"
@@ -26,20 +29,23 @@ The information you will need:
                 { "start": "192.168.124.81", "end": "192.168.124.160" }, 
             "switch"
                 { "start": "192.168.124.241", "end": "192.168.124.250" } 
-  } 
-} 
-
+   } 
+ } 
+ </nowiki>
 ----
 
-As you can see the section is pretty straight forward. The biggest issue that many users hit is putting a comma at the end of the section.
+As you can see the section is pretty straight forward. The biggest issue that many users hit is putting a comma at the end of the section.  Other networks are specified in the same manner.  The default file contains a public network, a nova-fixed network, an admin network, and a storage network.  These are used by the various barclamps when addresses are needed.
 
-How to turn up a port on the public network
+== How to add a public IP to a node
 
-From a command prompt on the Admin node you can execute the following:
+From a command prompt on the Admin node, you can execute the following:
 
-   1. crowbar network allocate_ip default "machine name" public host
-   2. knife ssh "name:'machine name'" chef-client 
+# crowbar network allocate_ip default <machine name> public host
 
-You should then have your system setup with a public IP. From teh admin section above you could do "admin switch" instead of "public host", and the IP allocated will be from the switch range of the admin network
+To validate address, you can run:
 
-To edit the DNS or NTP time server please the DNS and NTP Barclamps 
+# crowbar machines show <machine name>
+
+You should then have your system setup with a public IP. From the admin section above, you could do "admin switch" instead of "public host", and the IP allocated will be from the switch range of the admin network.
+
+To edit the DNS or NTP time server, please modify the DNS and NTP Barclamps.
