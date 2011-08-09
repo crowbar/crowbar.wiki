@@ -1,6 +1,7 @@
 Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.
 
 The information you will need:
+
 # Vlan ID for each of the VLAN's used by crowbar.
 # Network subnet for each vlan
 # Netmask for each vlan
