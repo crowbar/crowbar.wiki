@@ -1,6 +1,10 @@
 Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache
 
 Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
+
+* Ensure that you are running bash 4 or greater as your shell.
+** build_crowbar.sh uses associative arrays, which bash got in version 4.
+
 # {{{su -}}}
 # {{{cd ~}}}
 # {{{git clone git://github.com/dellcloudedge/crowbar.git}}}
