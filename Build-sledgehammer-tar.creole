@@ -5,6 +5,7 @@ Here are the steps that you should follow (cool: if you build before the prereqs
 Note: You must build the discovery image (build_sledgehammer.sh) before building Crowbar.  This image does not change very often, so it’s helpful to cache it somewhere (like in the Crowbar cache where it normally lives) and save time.
 
 # Starting from a Rackspace Cloud Ubuntu 10.10 image (512 RAM is OK, $0.03/hr)
+# cd ~
 # Get libraries for git, RPM, & Ruby: **{{{apt-get install git rpm ruby}}}**
 ** RPM based users can try: {{{yum install git rpm ruby}}}
 # Get the sledgehammer repo: **{{{git clone git://github.com/dellcloudedge/crowbar-sledgehammer.git}}}**
@@ -18,6 +19,6 @@ Note: You must build the discovery image (build_sledgehammer.sh) before building
 # Create the cache location for Sledgehammer: **{{{mkdir -p ~/.crowbar-build-cache}}}**
 # Move the the cache location: **{{{cd ~/.crowbar-build-cache}}}**
 # Extract the Sledgehammer tar: **{{{tar xzvf ~/crowbar-sledgehammer/bin/sledgehammer-tftpboot.tar.gz}}}**
-
+** You may need to change the path of the tarball depending on how closely you followed the directions above. 
 
 Next Step: [[Build Crowbar.ISO]]
