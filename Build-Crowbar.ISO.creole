@@ -1,12 +1,19 @@
 Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache
 
 Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
-# cd ~
-# git clone git://github.com/dellcloudedge/crowbar.git
-# apt-get update
-# apt-get install build-essential mkisofs debootstrap
-# crowbar/build_crowbar.sh
-  # kicks off a long download to create the cache (first time only!)
-  # look in the home directory for the openstack-dev.iso
+# {{{su -}}}
+# {{{cd ~}}}
+# {{{git clone git://github.com/dellcloudedge/crowbar.git}}}
+# {{{apt-get update}}}
+** RPM based users can run: {{{yum update}}}
+# {{{apt-get install build-essential mkisofs debootstrap}}}
+** RPM based users can try the following:
+*** {{{yum install gcc gcc-c++ kernel-devel mkisofs}}}
+*** Download a version of the dpkg and dpkg-devel RPM from: [[Fedora Project - dpkg|http://s390.koji.fedoraproject.org/koji/packageinfo?packageID=9942]]
+*** Download a version of the debootstrap RPM from: [[Fedora Project - debootstrap|http://s390.koji.fedoraproject.org/koji/packageinfo?packageID=3608]]
+*** {{{yum localinstall dpkg dpkg-devel debootstrap}}}
+# {{{crowbar/build_crowbar.sh}}}
+** kicks off a long download to create the cache (first time only!)
+** look in the home directory for the openstack-dev.iso
 
 Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
