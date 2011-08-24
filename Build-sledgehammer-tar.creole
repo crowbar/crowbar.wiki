@@ -6,7 +6,7 @@ Note: You must build the discovery image (build_sledgehammer.sh) before building
 
 # Starting from a Rackspace Cloud Ubuntu 10.10 image (512 RAM is OK, $0.03/hr)
 # cd ~
-# Get libraries for git, RPM, & Ruby: **{{{apt-get install git rpm ruby isomd5sum}}}**
+# Install git, RPM, Ruby, & isomd5sum: **{{{apt-get install git rpm ruby isomd5sum}}}**
 ** RPM based users can try: {{{yum install git rpm ruby isomd5sum}}}
 # Get the sledgehammer repo: **{{{git clone git://github.com/dellcloudedge/crowbar-sledgehammer.git}}}**
 # Go to sledgehammer: **{{{cd crowbar-sledgehammer}}}**
