@@ -2,7 +2,8 @@ For more information, please consult: https://github.com/dellcloudedge/crowbar/b
 
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
-# Boot using the ISO and it will setup Ubuntu 10.10 and stage Crowbar for install
+# Optional: Burn the ISO to a DVD
+# Boot using the ISO or physical DVD and it will setup Ubuntu 10.10 and stage Crowbar for install
 # Log in as openstack/openstack
 # sudo su - root
 # cd /tftpboot/ubuntu_dvd/extra
