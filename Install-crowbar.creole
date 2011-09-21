@@ -1,4 +1,4 @@
-For more information, please consult the [[https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/deployment_guide.pdf|Crowbar Deployment Guide]].
+For more information, please consult the [[Crowbar Deployment Guide|https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/deployment_guide.pdf]].
 
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
