@@ -7,7 +7,7 @@ Notes:
 * lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
 
-I’m putting build ISOs and Sledgehammer TARs on http:// crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the Tar & ISO daily (Sept 2011), so don’t assume that you have that latest!
+I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the Tar & ISO daily (Sept 2011), so don’t assume that you have that latest!
 
 Note: these instructions are for Ubuntu.  Please add RHEL notes!
 
