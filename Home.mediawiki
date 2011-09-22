@@ -6,7 +6,7 @@ The code and documentation is distributed under the Apache 2 license ([[http://w
 * For installation instructions, please see here: https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
 
 
-**NOTE: We are UPDATING CROWBAR in SEPTEMBER 2011 - expect changes to documentation!!**
+## NOTE: We are UPDATING CROWBAR in SEPTEMBER 2011 - expect changes to documentation!!
 
 Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]]) but has evolved as a much broader function tool.  It is a wrapper for Opscode Chef Server ([[http://opscode.com]])
 
