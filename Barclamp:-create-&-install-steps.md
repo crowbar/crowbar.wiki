@@ -62,25 +62,13 @@ A barclamp has the following core components:
 The barclamp_model has a functional layout that covers most configuration requirements. The string ==BC-MODEL== indicates places where the name of the barclamp must be substituted. It is critical to understand that the name of the barclamp is embedded into the barclamp path and file names! This is needed to avoid file collisions when the barclamp is imported.
 Crowbar.yml
 
-The crowbar.yml file is a required configuration file that gives direction to the installer. The file has the following components:
+The crowbar.yml file is a required configuration file that gives direction to the installer. The file has many components and documented on the [[Barclamp crowbar.yml]] page.
 
+The minimum components are:
 > barclamp:
 >   name: name of your barclamp (required, do not use space or hyphens) 
->
->   display: pretty name of your barclamp [optional for now]
->
->   description: information about your barclamp your barclamp [optional for now]
->
->   version: what you want to consider for versioning [optiona] 
 >
 > crowbar:
 >
 >   layout: 1 (use the # one. This is required because it tells the installer what to expect inside your barclamp)
 >
->   order: 1000 (if installing multiple barclamps in one pass, order tells the installer the, well, order) 
->
-> nav: (remove the nav section, advanced users only) 
->
-> locale_additions: (you must add UI localizations here if you have any custom UI components) 
->
->   en: (entries in this file map directly to entries in the config/locale
