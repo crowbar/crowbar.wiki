@@ -1,4 +1,4 @@
-# Change Default Crowbar Admin IP
+# Change Default Crowbar (v1.1) Admin IP 
 These notes summarise what is shown [in this video](http://www.youtube.com/watch?v=G5YEuipVJz8). Internally it is chef that manages the IP address of crowbar.
 
 ***Important**: do not run crowbar's installer until network changes are made.*
@@ -6,7 +6,7 @@ These notes summarise what is shown [in this video](http://www.youtube.com/watch
 0. [Install from crowbar iso](https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
 0. Once installed and booted, login as crowbar:crowbar
 0. `sudo -i`
-0. `cd /opt/dell/chef/data_bags/crowbar`
+0. `cd /opt/dell/barclamps/network/chef/data_bags/crowbar`
 0. `vi bc-template-network.json`
 
 0. Edit the parameters under `"admin" : {…}` (You can ignore VLAN settings currently).
