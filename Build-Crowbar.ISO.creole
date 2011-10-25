@@ -13,7 +13,7 @@ Note: these instructions are for Ubuntu.  Please add RHEL notes!
 
 **Build Crowbar (first build takes a while because components must be cached)**
 # {{{su -}}}
-# {{{apt-get install git debootstrap mkisofs}}}
+# {{{apt-get install git debootstrap mkisofs binutils}}}
 # {{{git clone git://github.com/dellcloudedge/crowbar.git}}}
 # {{{cd ~/crowbar}}}
 # {{{git submodule init}}}
