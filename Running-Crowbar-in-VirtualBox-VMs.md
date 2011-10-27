@@ -213,7 +213,7 @@ Create a new Proposal for Keystone:
 1. Click **Apply Proposal** to initiate setting up the Glance service on the selected host.
 
 #### OpenStack Dashboard Login
-The default login for the OpenStack Dashboard is:
+To access the Openstack Dashboard, go to the **System Nodes** page and click the node on which you installed the nova-dashboard.  From here, you'll see a series of **Links** available on this particular node.  Click on the one that reads, **Nova Dashboard**.  The default login for the OpenStack Dashboard is:
 
 * Username: **`admin`**
 * Password: **`secrete`**
@@ -248,17 +248,17 @@ By default a **nova** user is created.  To get the credentials zipfile, perform 
    ```
 
 ## Dev Mode
-Putting the Crowbar service in "dev mode" allows for access to the "Bulk Edit" feature which is still experimental.
+Putting the Crowbar service in **Dev Mode** activates the full functionality of the **Bulk Edit** feature which is still experimental.
 
-* To enable dev mode:
+* To enable Dev mode:
 
     ```bash
     /opt/dell/bin/dev_mode.sh
     ```
 
-* To disable dev mode:
+* To disable Dev mode:
 
-    1. Kill the running dev mode process by holding `Ctrl-C`
+    1. Kill the running Dev mode process by holding `Ctrl-C`
     1. Restart Apache:
 
         ```bash
