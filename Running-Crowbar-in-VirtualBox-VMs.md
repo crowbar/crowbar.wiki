@@ -115,7 +115,7 @@ A nice and always up to date install description can be found in the [chef knife
     
 With the virtualbox gem in place the crowbar admin instance can be created with the create_crowbar.rb script:
 
-    git clone https://ehaselwanter@github.com/iteh/crowbar-virtualbox.git
+    git clone git://github.com/iteh/crowbar-virtualbox.git
     cd crowbar-virtualbox
     ruby create_crowbar.rb
 
