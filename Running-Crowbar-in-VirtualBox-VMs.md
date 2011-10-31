@@ -33,12 +33,12 @@ This page details how Crowbar can be installed and run within VirtualBox.
 
 Virtualbox provides an extensive commandline interface. We can use that to configure every aspect of the installation. To configure the three host-only networks enter the following:
 
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet0 add
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet1 add
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet1 192.168.122.1 netmask 255.255.255.0
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 add
-    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 192.168.126.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet1 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet1 192.168.122.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet2 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet2 192.168.126.1 netmask 255.255.255.0
                                     
 ## Create a new VM for the Crowbar Server
 
@@ -77,16 +77,9 @@ Virtualbox provides an extensive commandline interface. We can use that to confi
 
 This is a starting point to automate this process or to be able to create the node on a headless environment. Use the create_crowbar.rb script to create the above server.
 
-The script uses the [virtualbox gem](https://github.com/mitchellh/virtualbox) so you first have to install ruby, rubygems and the virtualbox gem.
+The script uses the [virtualbox gem](https://github.com/mitchellh/virtualbox) so you first have to install the virtualbox gem.
 
-A nice and always up to date install description can be found in the [chef knife bootstrap scripts](https://github.com/opscode/chef/blob/master/chef/lib/chef/knife/bootstrap/ubuntu10.04-gems.erb).
-
-    apt-get install -y ruby ruby1.8-dev build-essential wget libruby-extras libruby1.8-extras
-    wget http://production.cf.rubygems.org/rubygems/rubygems-1.6.2.tgz
-    tar zxf rubygems-1.6.2.tgz
-    cd rubygems-1.6.2/
-    ruby setup.rb --no-format-executable
-    gem install virtualbox  
+    sudo gem install virtualbox  
     
 With the virtualbox gem in place the crowbar admin instance can be created with the create_crowbar.rb script:
 
