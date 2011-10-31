@@ -31,7 +31,7 @@ This page details how Crowbar can be installed and run within VirtualBox.
 
 ### Virtualbox commandline 
 
-Virtualbox provides an extensive commandline interface. We can use that to configure every aspect of the installation. To configure the three host-only networks enter the following:
+Virtualbox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
 
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 add
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
