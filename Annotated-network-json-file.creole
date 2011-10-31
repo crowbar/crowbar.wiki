@@ -1,6 +1,6 @@
 == Annotated Network JSON File
 
-This will attempt to describe each section of the network json file.  This with the [[Network barclamp]] descriptions should explain the file.
+This will attempt to describe each section of the network json file.  This with the [[Network  barclamp]] descriptions should explain the file.
 
 === Header
 This is the start of the JSON file.  All barclamp template files need their id.  The id is in the form:
