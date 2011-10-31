@@ -30,6 +30,9 @@ For remote access to the console we need the Virtualbox extension pack.
 Now we are able to move on and configure the Virtualbox environment
 
 ## Configure Three Host-Only Networks in VirtualBox
+
+### Virtualbox GUI  ###
+
 * To configure first virtual host-only `192.168.124.1/24` network (used for communication between Crowbar and Crowbar-provisioned nodes):
     * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
         * IPv4 Address: `192.168.124.1`
@@ -50,6 +53,8 @@ Now we are able to move on and configure the Virtualbox environment
         * IPv4 Network Mask: `255.255.255.0`
         * IPv6 Address:
         * IPv6 Network Mask Length: `0`
+
+### Virtualbox commandline 
 
 Virtualbox provides an extensive commandline interface. We can use that to configure every aspect of the installation. To configure the three host-only networks enter the following:
 
