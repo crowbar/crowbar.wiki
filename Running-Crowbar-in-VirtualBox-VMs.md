@@ -4,6 +4,31 @@ This page details how Crowbar can be installed and run within VirtualBox.
 * The Openstack Crowbar ISO - http://crowbar.zehicle.com/openstack111014.iso
 * VirtualBox for OS X - http://download.virtualbox.org/virtualbox/4.1.4/VirtualBox-4.1.4-74291-OSX.dmg
 
+### Install Virtualbox on a remote Ubuntu maschine ###
+
+You need to have root access to the maschine you want to install Virtualbox. There are several steps needed to install Virtualbox. You can get more information about the installation at the following location:
+
+* [http://wiki.ubuntuusers.de/virtualbox/Installation](http://wiki.ubuntuusers.de/virtualbox/Installation)
+
+Virtualbox can be downloaded from: [https://www.virtualbox.org/wiki/Linux_Downloads](https://www.virtualbox.org/wiki/Linux_Downloads)
+
+First we must add the repository key and the apt repository itself to the apt environment:
+ 
+    wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add - 
+    deb http://download.virtualbox.org/virtualbox/debian maverick contrib non-free 
+
+The second step ist to update the apt cache and install Virtualbox:
+
+    apt-get update 
+    apt-get install virtualbox-4.1       
+    
+For remote access to the console we need the Virtualbox extension pack. 
+
+    wget http://download.virtualbox.org/virtualbox/4.1.4/Oracle_VM_VirtualBox_Extension_Pack-4.1.4-74291.vbox-extpack
+    VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.1.4-74291.vbox-extpack    
+    
+Now we are able to move on and configure the Virtualbox environment
+
 ## Configure Three Host-Only Networks in VirtualBox
 * To configure first virtual host-only `192.168.124.1/24` network (used for communication between Crowbar and Crowbar-provisioned nodes):
     * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
@@ -25,6 +50,16 @@ This page details how Crowbar can be installed and run within VirtualBox.
         * IPv4 Network Mask: `255.255.255.0`
         * IPv6 Address:
         * IPv6 Network Mask Length: `0`
+
+Virtualbox provides an extensive commandline interface. We can use that to configure every aspect of the installation. To configure the three host-only networks enter the following:
+
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet0 add
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet1 add
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet1 192.168.122.1 netmask 255.255.255.0
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 add
+    /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 192.168.126.1 netmask 255.255.255.0
+                                    
 
 ## Create a new VM for the Crowbar Server
 * **Settings**
