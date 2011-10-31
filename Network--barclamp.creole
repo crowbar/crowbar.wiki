@@ -25,7 +25,7 @@ The standard CLI script has been extended to allow for the allocation of IP addr
 The barclamp has the following parameters:
 
 | **Name** | **Default** | **Description** |
-| startup_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
+| start_up_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
 | mode | single | A string value of either **single**, **dual**, or **team**. This specifies the default network interface construction model. |
 | teaming | map | A map of values specific to teaming |
 | interface_map | list | A list of map of values to help order network interfaces |
