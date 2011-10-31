@@ -1,37 +1,67 @@
 See all, [[Barclamp List]]
 
-**Overview**
+== Overview
 
 The Network barclamp provides two functions for the system. The first is a common role to instantiate network interfaces on the crowbar managed systems. The other function is address pool management.
 
-The network interfaces are controlled by the network role that is applied by the barclamp as a node transition to "installed". Based upon assigned addresses, the network recipe will create the apprioriate single, dual, or team mode interface sets.
+The network interfaces are controlled by the network role that is applied by the barclamp as a node transition to "installed". Based upon assigned addresses, the network recipe will create the appropriate single, dual, or team mode interface sets.
 
 The network assignment function is handled by the creation of an API extension of the base barclamp. The barclamp adds the allocate_ip REST API call. This function allocates an IP address from a requested network and updates the node's attributes and the network's data bag. The available networks (and their parameters) are defined in the configuration for the barclamp.
 
-**Roles**
+== Roles
 
 The Network Barclamp provides a single role: network. This role provides the recipe access to instantiate the specified interfaces for the allocated IP addresses.
 
-**Scripts**
+== Scripts
 
 The barclamp provides a single network cookbook. The cookbook is used for interface manipulation.
 
 The standard CLI script has been extended to allow for the allocation of IP addresses.
 
-**Parameters**
+== Parameters
 
 The barclamp has the following parameters:
 
-| *Name* | *Default* | *Description* |
-| mode | single | A string value of either single, dual, or team. This specifies the default network interface construction model. |
+| **Name** | **Default** | **Description** |
+| mode | single | A string value of either **single**, **dual**, or **team**. This specifies the default network interface construction model. |
 | teaming | map | A map of values specific to teaming |
+| interface_map | list | A list of map of values to help order network interfaces |
+| conduit_map | map | A map of values to define conduits into the box |
 | networks | map | A map of networks that this barclamp should manage |
 
+The mode specifies a base line goal of the system.  Single means to use the first interface (usually eth0) as the only interface for all networks.  VLANs and bridges will be added on top of this single interface.  Dual means that the first interface should be used as the admin interface and the second interface should be used for the other interfaces.  Team means that the first two interfaces should be bonded together and all VLANs run over it.
+
+With the addition of conduit and interface maps, the mode can be custom generated to meet the environments needs.  More on this below.
+
 The teaming sub-parameters are:
-| *Name* | *Default* | *Description* |
+| **Name** | **Default** | **Description** |
 | mode | 6 | The default teaming algorithm to use for the bonding driver in Linux |
 
-The networks map contains names of networks associated with a map of network parameters. Each name is unique and can be used by other barclamps or users when allocating addresses.
+**NOTE**: Do not use mode 6 with Nova.  Mode 6 and bridges do not work well.
+
+The **interface_map** is a list of maps that have a common format.  These maps help define the order of the interfaces and will build a list of interfaces where each interface is normalized to 1g1, 1g2, ....  The naming format is 1Gb network 1.  One day the system will enumerate 10Gb networks with 10g1, 10g2, and so on.
+
+Each interface_map entry has the following parameters:
+| *Name* | *Default* | *Description* |
+| pattern | None | The name of the dmidecode system product name name value.  This can be a regex expression. |
+| bus_order | list | A list of bus ids that can have network devices.  These are strings of the form: "/0/100/1" |
+
+When the system needs to configure an interface, the interface_map is searched in list order to find a pattern that matches.  If no pattern matches, the default enumeration is used.  If a pattern patches, the devices are ordered according to the bus they are part of.  This handles the case were the bios/system will enumerate devices differently based upon how many adapters are in the box.  For most systems, the ordering will be:
+| 1g1 | eth0 |
+| 1g2 | eth1 |
+| 1g3 | eth2 |
+
+This can change.  For example, a Dell PEC2100 with two 2-port 1Gb nics will have this enumeration.
+| 1g1 | eth4 | This is the first port on the motherboard |
+| 1g2 | eth5 | This is the second port on the motherboard |
+| 1g3 | eth0 | The first port on the top adapter (top left) |
+| 1g4 | eth1 |  |
+| 1g5 | eth2 |  |
+| 1g6 | eth3 | The last port on the bottom adapter (bottom right) |
+
+Once the interfaces are mapped to their normalized name, the **conduit_map** is applied.
+
+The **networks** map contains names of networks associated with a map of network parameters. Each name is unique and can be used by other barclamps or users when allocating addresses.
 
 Each network has the following parameters:
 | *Name* | *Default* | *Description* |
