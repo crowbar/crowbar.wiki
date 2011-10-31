@@ -75,18 +75,22 @@ The API extension is as follows:
 | Enable Interface | /crowbar/network/<em><strong>&lt;version&gt;</strong></em>/enable_interface/<em><strong>&lt;barclamp-instance-name&gt;</strong></em> | PUT | Putting a json document will enable the interface for that network without an IP (unless one is already assigned). |
 
 The required JSON document for allocate_ip looks like this: 
-{{{{}}}
-{{{  "name": "FQDN.node.net",}}}
-{{{  "network": "name of network",}}}
-{{{  "range": "range inside of network to allocate from"}}}
-{{{}}}}
+{{{
+{
+  "name": "FQDN.node.net",
+  "network": "name of network",
+  "range": "range inside of network to allocate from"
+}
+}}}
 
 
 The required JSON document for enable_interface looks like this: 
-{{{{}}}
-{{{  "name": "FQDN.node.net",}}}
-{{{  "network": "name of network"}}}
-{{{}}}}
+{{{
+{
+  "name": "FQDN.node.net",
+  "network": "name of network"
+}
+}}}
 
 
 **Useful Commands and Information**
