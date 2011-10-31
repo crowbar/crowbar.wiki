@@ -8,6 +8,8 @@ The network interfaces are controlled by the network role that is applied by the
 
 The network assignment function is handled by the creation of an API extension of the base barclamp. The barclamp adds the allocate_ip REST API call. This function allocates an IP address from a requested network and updates the node's attributes and the network's data bag. The available networks (and their parameters) are defined in the configuration for the barclamp.
 
+This page also describes the format of the config file and parameters in the UI, but here is an [[Annotated Network JSON File]].
+
 == Roles
 
 The Network Barclamp provides a single role: network. This role provides the recipe access to instantiate the specified interfaces for the allocated IP addresses.
@@ -163,4 +165,3 @@ The Network Barclamp does not handle IPv6.
 Prior running the install script the network json needs to be edited
 
 [[Editing the Network json]]
-[[Annotated Network JSON File]]
