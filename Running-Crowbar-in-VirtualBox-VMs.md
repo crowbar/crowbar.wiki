@@ -92,7 +92,7 @@ This will create an instance and output how to start it in headless mode. If you
 
     ssh -L 3389:localhost:3389 root@<remote host>
 
-To be able to access the maschine from a remote location you need a rdp client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
+To be able to access the machine from a remote location you need a rdp client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
 
 ## Create a new VM for use as a Client Node
 This node is used to test provisioning from the Crowbar Server.
