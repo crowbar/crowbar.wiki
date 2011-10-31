@@ -65,8 +65,10 @@ Virtualbox provides an extensive commandline interface. We can use that to confi
     /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 add
     /usr/lib/virtualbox/VBoxNetAdpCtl vboxnet2 192.168.126.1 netmask 255.255.255.0
                                     
-
 ## Create a new VM for the Crowbar Server
+
+### With Virtualbox GUI ###
+
 * **Settings**
     * **General** -> **Basic**
         * Name: `Crowbar Server`
@@ -95,6 +97,33 @@ Virtualbox provides an extensive commandline interface. We can use that to confi
         * Attached to: `NAT` (this will be eth1)
         * Adapter Type: `PCnet-FAST III (Am79C973)`
         * [X] Cable connected
+
+### With Virtualbox Command-Line ###
+
+This is a starting point to automate this process or to be able to create the node on a headless environment. Use the create_crowbar.rb script to create the above server.
+
+The script uses the [virtualbox gem](https://github.com/mitchellh/virtualbox) so you first have to install ruby, rubygems and the virtualbox gem.
+
+A nice and always up to date install description can be found in the [chef knife bootstrap scripts](https://github.com/opscode/chef/blob/master/chef/lib/chef/knife/bootstrap/ubuntu10.04-gems.erb).
+
+    apt-get install -y ruby ruby1.8-dev build-essential wget libruby-extras libruby1.8-extras
+    wget http://production.cf.rubygems.org/rubygems/rubygems-1.6.2.tgz
+    tar zxf rubygems-1.6.2.tgz
+    cd rubygems-1.6.2/
+    ruby setup.rb --no-format-executable
+    gem install virtualbox  
+    
+With the virtualbox gem in place the crowbar admin instance can be created with the create_crowbar.rb script:
+
+    git clone https://ehaselwanter@github.com/iteh/crowbar-virtualbox.git
+    cd crowbar-virtualbox
+    ruby create_crowbar.rb
+
+This will create an instance and output how to start it in headless mode. If you installed the Virtualbox extension pack you can access the instance on the default rdp port 3389. To access this from a remote host you can use a ssh tunnel connection:
+
+    ssh -L 3389:localhost:3389 root@<remote host>
+
+To be able to access the maschine from a remote location you need a rdp client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
 
 ## Create a new VM for use as a Client Node
 This node is used to test provisioning from the Crowbar Server.
