@@ -12,7 +12,7 @@ The information you will need:
 
 === Example network (admin) ===
 
- "admin": {
+ <nowiki>"admin": {
    "vlan": 100,
    "use_vlan": false,
    "add_bridge": false,
