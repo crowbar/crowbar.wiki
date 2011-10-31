@@ -11,6 +11,7 @@ The network assignment function is handled by the creation of an API extension o
 **Roles**
 
 The Network Barclamp provides a single role: network. This role provides the recipe access to instantiate the specified interfaces for the allocated IP addresses.
+
 **Scripts**
 
 The barclamp provides a single network cookbook. The cookbook is used for interface manipulation.
@@ -60,7 +61,7 @@ The system provides the following default networks.
 
 The defaults for the barclamp assume independent networks for all of them except the bmc and admin networks. They are assumed to be the same subnet.
 
----++ Operations
+**Operations**
 
 At create proposal time, the barclamp will create and initialize the IP address allocation data bags for each network from the default config package. This is WRONG and needs to move to the new pre-chef call. DE10.
 
