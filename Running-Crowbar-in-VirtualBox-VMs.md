@@ -6,7 +6,7 @@ This page details how Crowbar can be installed and run within VirtualBox.
 
 ## Configure Three Host-Only Networks in VirtualBox
 
-### Virtualbox GUI  ###
+### VirtualBox GUI  ###
 
 * To configure first virtual host-only `192.168.124.1/24` network (used for communication between Crowbar and Crowbar-provisioned nodes):
     * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
@@ -29,9 +29,9 @@ This page details how Crowbar can be installed and run within VirtualBox.
         * IPv6 Address:
         * IPv6 Network Mask Length: `0`
 
-### Virtualbox commandline 
+### VirtualBox commandline 
 
-Virtualbox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
+VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
 
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 add
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
@@ -42,7 +42,7 @@ Virtualbox provides an extensive command-line interface. The command-line interf
                                     
 ## Create a new VM for the Crowbar Server
 
-### With Virtualbox GUI ###
+### With VirtualBox GUI ###
 
 * **Settings**
     * **General** -> **Basic**
@@ -73,26 +73,26 @@ Virtualbox provides an extensive command-line interface. The command-line interf
         * Adapter Type: `PCnet-FAST III (Am79C973)`
         * [X] Cable connected
 
-### With Virtualbox Command-Line ###
+### With VirtualBox Command-Line ###
 
 This is a starting point to automate this process or to be able to create the node on a headless environment. Use the create_crowbar.rb script to create the above server.
 
-The script uses the [virtualbox gem](https://github.com/mitchellh/virtualbox) so you first have to install the virtualbox gem.
+The script uses the [`virtualbox`](https://github.com/mitchellh/virtualbox) gem.  To install this gem run:
 
     sudo gem install virtualbox  
     
-With the virtualbox gem in place the crowbar admin instance can be created with the create_crowbar.rb script:
+With the `virtualbox` gem in place the Crowbar admin instance can be created with the create_crowbar.rb script:
 
     git clone git://github.com/iteh/crowbar-virtualbox.git
     cd crowbar-virtualbox
     # fix the path on line 176 to point to your openstack-crowbar iso (starting with VBoxManage storage attach)
     ruby create_crowbar.rb
 
-This will create an instance and output how to start it in headless mode. If you installed the Virtualbox extension pack you can access the instance on the default rdp port 3389. To access this from a remote host you can use a ssh tunnel connection:
+This will create an instance and output how to start it in headless mode. If you installed the VirtualBox extension pack you can access the instance on the default rdp port 3389. To access this from a remote host you can use a ssh tunnel connection:
 
     ssh -L 3389:localhost:3389 root@<remote host>
 
-To be able to access the machine from a remote location you need a rdp client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
+To be able to access the machine from a remote location you need a RDP client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
 
 ## Create a new VM for use as a Client Node
 This node is used to test provisioning from the Crowbar Server.
