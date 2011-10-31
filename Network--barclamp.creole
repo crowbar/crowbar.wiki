@@ -42,7 +42,7 @@ The teaming sub-parameters are:
 The **interface_map** is a list of maps that have a common format.  These maps help define the order of the interfaces and will build a list of interfaces where each interface is normalized to 1g1, 1g2, ....  The naming format is 1Gb network 1.  One day the system will enumerate 10Gb networks with 10g1, 10g2, and so on.
 
 Each interface_map entry has the following parameters:
-| *Name* | *Default* | *Description* |
+| **Name** | **Default** | **Description** |
 | pattern | None | The name of the dmidecode system product name name value.  This can be a regex expression. |
 | bus_order | list | A list of bus ids that can have network devices.  These are strings of the form: "/0/100/1" |
 
@@ -59,12 +59,37 @@ This can change.  For example, a Dell PEC2100 with two 2-port 1Gb nics will have
 | 1g5 | eth2 |  |
 | 1g6 | eth3 | The last port on the bottom adapter (bottom right) |
 
-Once the interfaces are mapped to their normalized name, the **conduit_map** is applied.
+Once the interfaces are mapped to their normalized name, the **conduit_map** defines the paths the box should have configured.  This is the step that allows for generating bonds of interfaces to create a single logical interface (or conduit) for a network to be configured on.
 
-The **networks** map contains names of networks associated with a map of network parameters. Each name is unique and can be used by other barclamps or users when allocating addresses.
+The **conduit_map** is a list of maps that define the logical interfaces to expose to the **networks** map.  Each entry in list defines the conduits for the matching pattern.
+
+Each entry has the following parts:
+| **Name** | **Default** | **Description** |
+| pattern | None | A regex expression around the triple of mode, number of 1Gb networks, and node role |
+| conduit_list | map | A containing logical interfaces and who to map them to the physical interfaces |
+
+The pattern looks like this: mode/number of 1Gb interfaces/role the node has
+Since this is a regex string, the following matches all nodes: .*/.*/.*
+The default configuration file contains basic mappings like described under the mode variable above.  You can do all sorts of combinations.  
+
+Here are some examples:
+| **Pattern** | **What it would match** |
+| .*/4/nova-multi-controller | Regardless of mode, all nodes with 4 1Gb interfaces and the nova-multi-controller role |
+| team/2/.* | Regardless of the roles on the node, all nodes with 2 1Gb interfaces and the global mode is team |
+| single/.*/.* | When in single mode, all nodes. |
+
+The pattern list is processed in order and the first match is applied.
+
+The other field is the conduit_list.  It is a map with the following fields.
+| **Name** | **Default** | **Description** |
+| if_list | list | List of normalized interface names for this conduit. |
+| team_mode | optional | The team mode value for this bond if it is more than one interface.  This overrides the global team mode |
+
+The **networks** map contains names of networks associated with a map of network parameters. Each name is unique and can be used by other barclamps or users when allocating addresses.  The network contains a reference to the conduit it should run on.
 
 Each network has the following parameters:
-| *Name* | *Default* | *Description* |
+| **Name** | **Default** | **Description** |
+| conduit | String | The conduit name from the conduit map to run this network on |
 | vlan | Integer | The vlan to use on the switch and interfaces for this network |
 | use_vlan | true | A value of true indicates that the vlan should applied to the interface. A value of false assumes that the node will receive untagged traffic for this network. |
 | add_bridge | false | indicates if the network should have a bridge built on top of it. The bridge will be br<VLAN ID>. This is mostly for Nova compute. |
@@ -75,12 +100,12 @@ Each network has the following parameters:
 | ranges | map | This contains a map of strings to start and stop values for network. This allows for sub-ranges with the network for specific uses. e.g. dhcp, admin, bmc, hosts. |
 
 The range map has a string key that is the name and map defining the range.
-| *Name* | *Type* | *Description* |
+| **Name** | **Type** | **Description** |
 | start | IP Address | First address in the range, inclusive |
 | end | IP Address | Last address in the range, inclusive |
 
 The system provides the following default networks.
-| *Name* | *Usage* | *Notes* |
+| **Name** | **Usage** | **Notes** |
 | admin | Private network for node to node communication | A router, if wanted, is external to the system. This network must be owned by the crowbar system to run DHCP on. |
 | bmc | Private network for bmc communication | This can be the same as the admin network by using the ranges to limit what IP goes where. A router, if wanted, is external to the system. |
 | bmc_vlan | Private network for admin nodes on the bmc network | This must be the same as the bmc network and have the same vlan. This will be used to generate a vlan tagged interface on the admin nodes that can access the bmc lan. |
@@ -100,9 +125,9 @@ The barclamp has a transition function that listens for the "installed" state. T
 The barclamp also uses the pre-chef apply role call out to make sure that all the allocated addresses match the appropriate mode per the configuration. This will reconfigure the node's interfaces if the mode changes.
 
 The API extension is as follows:
-| *Name* | *URL* | *Method* | *Description* |
-| Allocate IP | /crowbar/network/<em><strong>&lt;version&gt;</strong></em>/allocate_ip/<em><strong>&lt;barclamp-instance-name&gt;</strong></em> | PUT | Putting a json document will allocate an IP address to the node |
-| Enable Interface | /crowbar/network/<em><strong>&lt;version&gt;</strong></em>/enable_interface/<em><strong>&lt;barclamp-instance-name&gt;</strong></em> | PUT | Putting a json document will enable the interface for that network without an IP (unless one is already assigned). |
+| **Name** | **URL** | **Method** | **Description** |
+| Allocate IP | /crowbar/network/**<version>**/allocate_ip/**<barclamp-instance-name>** | PUT | Putting a json document will allocate an IP address to the node |
+| Enable Interface | /crowbar/network/**<version>**/enable_interface/**<barclamp-instance-name>** | PUT | Putting a json document will enable the interface for that network without an IP (unless one is already assigned). |
 
 The required JSON document for allocate_ip looks like this: 
 {{{
