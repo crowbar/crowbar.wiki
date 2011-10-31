@@ -117,6 +117,7 @@ With the virtualbox gem in place the crowbar admin instance can be created with 
 
     git clone git://github.com/iteh/crowbar-virtualbox.git
     cd crowbar-virtualbox
+    # fix the path on line 176 to point to your openstack-crowbar iso (starting with VBoxManage storage attach)
     ruby create_crowbar.rb
 
 This will create an instance and output how to start it in headless mode. If you installed the Virtualbox extension pack you can access the instance on the default rdp port 3389. To access this from a remote host you can use a ssh tunnel connection:
