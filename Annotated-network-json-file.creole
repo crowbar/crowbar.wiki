@@ -88,7 +88,9 @@ These interface names in the name (e.g. intf0) are used by the networks to indic
 
 ==== Network Map
 
-The network map is just that.  A set of networks that are available for the system to pull addresses from.  The parameters are pretty straight forward.  The **conduit** is the interface from a conduit map entry.  The **vlan** is the vlan id to use for this network if we should use vlans as specified by the **use_vlan** value.  The **add_bridge** indicates if a bridge interface should be added on top of interface for this network.  The final tricky parameter is the ranges map.
+The network map is just that.  A set of networks that are available for the system to pull addresses from.  The parameters are pretty straight forward.  The **conduit** is the interface from a conduit map entry.  The **vlan** is the vlan id to use for this network if we should use vlans as specified by the **use_vlan** value.  The **add_bridge** indicates if a bridge interface should be added on top of interface for this network.  
+
+The final tricky parameter is the **ranges** map.  When asked for an IP address, the network barclamp uses the network name and a range name to pull the address from.  The range map should have at least "host", but others can be specified as well.  Each barclamp can use these ranges how they like.  The deployer barclamp uses the admin and host ranges on the admin network to assign the operational admin addresses for nodes.  The nova barclamp uses the nova_fixed network for defining the private network of the virtual machines.  It reserves the address not in the DHCP range for servers (not virtual machines).
 
 {{{
         "public": {
@@ -109,7 +111,30 @@ The network map is just that.  A set of networks that are available for the syst
 
 === Deployment Section
 
+The deployment section contains barclamp control configuration.  These parameters are more about controlling the barclamp itself than the actual thing the barclamp is managing.  It uses a similar name space separation scheme like the attributes section.
 
+{{{
+  "deployment": {
+    "network": {
+}}}
+
+The final parts define barclamp controls.  The **crowbar-revision** tracks the number of times this proposal has changed.  The **elements** map builds up a list of each node assigned to the barclamp what function it has.  The **element_order** controls how proposals are applied to the system as a whole and in what order.  This is a topic for a whole other page.  The **section** contains an environment declaration that gets filled in when the barclamp instantiated to assist in search for specific barclamp instances.  The transition variables define when the barclamp's transition function is called if at all.  In this case, any node transitioning to the "discovered" state will cause the network barclamp to be notified.  
+
+All barclamps have a section like this.
+
+{{{
+      "crowbar-revision": 0,
+      "elements": {},
+      "element_order": [
+        [ "network" ]
+      ],
+      "config": {
+        "environment": "network-base-config",
+        "mode": "full",
+        "transitions": true,
+        "transition_list": [ "discovered" ]
+      }
+}}}
 
 == Whole File As One
 
