@@ -1,4 +1,6 @@
-This page details how Crowbar can be installed and run within VirtualBox.
+This page details how Crowbar can be installed and run within VirtualBox. 
+
+_Note, currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
 
 ## The Main Prerequisites
 * The Openstack Crowbar ISO - http://crowbar.zehicle.com/openstack111014.iso
