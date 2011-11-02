@@ -180,7 +180,7 @@ The included UEC pre-built image that comes with the Crowbar ISO is not complete
 1. Download the appropriate UEC image:
 
     ```bash
-    sudo curl -o /tftpboot/ubuntu_dvd/extra/files/ami/ubuntu-11.04-server-uec-amd64.tar.gz http://uec-images.ubuntu.com/releases/11.04/release/ubuntu-11.04-server-uec-amd64.tar.gz
+    sudo curl -o /tftpboot/ubuntu_dvd/extra/files/ami/ubuntu-11.04-server-uec-amd64.tar.gz http://uec-images.ubuntu.com/releases/11.04/release/ubuntu-11.04-server-cloudimg-amd64.tar.gz
     ```
 
 ## Getting OpenStack Installed
