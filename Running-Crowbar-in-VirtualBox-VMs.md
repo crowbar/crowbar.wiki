@@ -8,21 +8,23 @@ _Note, currently this setup has been successfully ran where there is one VM for 
 
 ## Configure Three Host-Only Networks in VirtualBox
 
-VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
+VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following (can be put into a script or run from the shell prompt):
 
-    # Configure first virtual host-only 192.168.124.1/24 network (used for communication between Crowbar and Crowbar-provisioned nodes)
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 192.168.124.1 netmask 255.255.255.0
-    # Configure second virtual host-only 192.168.122.1/24 network (used for communication between nodes provisioned for use with Openstack)
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 192.168.122.1 netmask 255.255.255.0
-    # Configure third virtual host-only 192.168.126.1/24 network (used for communication to Openstack instances)
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 192.168.126.1 netmask 255.255.255.0
-                                    
+```
+#!/bin/bash
+# Configure first virtual host-only 192.168.124.1/24 network (used for communication between Crowbar and Crowbar-provisioned nodes)
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 add
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 192.168.124.1 netmask 255.255.255.0
+# Configure second virtual host-only 192.168.122.1/24 network (used for communication between nodes provisioned for use with Openstack)
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 add
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 192.168.122.1 netmask 255.255.255.0
+# Configure third virtual host-only 192.168.126.1/24 network (used for communication to Openstack instances)
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 add
+/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 192.168.126.1 netmask 255.255.255.0
+```
 ## Create a new VM for the crowbar_admin Server
 
-Just copy and paste the following in its entirety.  These commands can be run directly at the Bash prompt, or they can all be placed as-is into a shell script and made executable with `chmod +x`.
+To create and configure the crowbar_admin server (can be put into a script or run from the shell prompt):
 
 ```
 #!/bin/bash
