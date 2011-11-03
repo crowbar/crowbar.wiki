@@ -24,7 +24,7 @@ VirtualBox provides an extensive command-line interface. The command-line interf
 ```
 ## Create a new VM for the crowbar_admin Server
 
-To create and configure the crowbar_admin server (can be put into a script or run from the shell prompt):
+To create and configure the crowbar_admin server VM hardware (can be put into a script or run from the shell prompt):
 
 ```
 #!/bin/bash
