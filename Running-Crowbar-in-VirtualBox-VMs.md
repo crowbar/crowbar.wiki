@@ -3,7 +3,7 @@ This page details how Crowbar can be installed and run within VirtualBox.
 _Note, currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
 
 ## The Main Prerequisites
-* The Openstack Crowbar ISO - http://crowbar.zehicle.com/openstack111014.iso
+* The Openstack Crowbar ISO - http://crowbar.zehicle.com/openstack111014.iso (Store this in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.)
 * VirtualBox for OS X - http://download.virtualbox.org/virtualbox/4.1.4/VirtualBox-4.1.4-74291-OSX.dmg
 
 ## Configure Three Host-Only Networks in VirtualBox
@@ -35,20 +35,20 @@ _Note, currently this setup has been successfully ran where there is one VM for 
 
 VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
 
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet0 192.168.124.1 netmask 255.255.255.0
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet1 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet1 192.168.122.1 netmask 255.255.255.0
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet2 add
-    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet2 192.168.126.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 192.168.124.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 192.168.122.1 netmask 255.255.255.0
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 add
+    /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 192.168.126.1 netmask 255.255.255.0
                                     
-## Create a new VM for the Crowbar Server
+## Create a new VM for the crowbar_admin Server
 
-### With VirtualBox GUI ###
+### With VirtualBox GUI...###
 
 * **Settings**
     * **General** -> **Basic**
-        * Name: `Crowbar Server`
+        * Name: `crowbar_admin`
         * Operating System: `Linux`
         * Version: `Ubuntu (64 bit)`
     * **System** -> **Motherboard**
@@ -75,29 +75,32 @@ VirtualBox provides an extensive command-line interface. The command-line interf
         * Adapter Type: `PCnet-FAST III (Am79C973)`
         * [X] Cable connected
 
-### With VirtualBox Command-Line ###
+### ... or With the VirtualBox Command-Line Tools ###
+Just copy and paste the following in its entirety.  These commands can be run directly at the Bash prompt, or they can all be placed as-is into a shell script and made executable with `chmod +x`.
+```
+#!/bin/bash
+# Create and Register the crowbar_admin VM with VirtualBox
+VBoxManage createvm --register --name 'crowbar_admin'
 
-This is a starting point to automate this process or to be able to create the node on a headless environment. Use the create_crowbar.rb script to create the above server.
+# Configure the crowbar_admin VM Storage Controllers
+VBoxManage storagectl 'crowbar_admin' --name "IDE Controller" --add ide --controller PIIX4 --hostiocache on
+VBoxManage storagectl 'crowbar_admin' --name "SATA Controller" --add sata --controller IntelAHCI --sataportcount 1 --hostiocache off
 
-The script uses the [`virtualbox`](https://github.com/mitchellh/virtualbox) gem.  To install this gem run:
+# Create an empty Fixed-size 8GB Hard Drive VDI
+VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_admin/crowbar_admin.vdi --size 8192 --variant Fixed
 
-    sudo gem install virtualbox  
-    
-With the `virtualbox` gem in place the Crowbar admin instance can be created with the create_crowbar.rb script:
+# Configure the settings for the crowbar_admin VM
+VBoxManage modifyvm 'crowbar_admin' --nic1 hostonly --hostonlyadapter1 vboxnet99 --nictype1 Am79C973 --cableconnected1 on --nic2 nat --nictype2 Am79C973 --cableconnected2 on --memory 1024 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 floppy --boot2 dvd --boot3 disk --chipset piix3
 
-    git clone git://github.com/iteh/crowbar-virtualbox.git
-    cd crowbar-virtualbox
-    # fix the path on line 176 to point to your openstack-crowbar iso (starting with VBoxManage storage attach)
-    ruby create_crowbar.rb
+# Attach the bootable Openstack Crowbar ISO to the crowbar_admin VM
+VBoxManage storageattach 'crowbar_admin' --storagectl "IDE Controller" --device 0 --port 0 --type dvddrive --medium ~/openstack111014.iso
 
-This will create an instance and output how to start it in headless mode. If you installed the VirtualBox extension pack you can access the instance on the default rdp port 3389. To access this from a remote host you can use a ssh tunnel connection:
-
-    ssh -L 3389:localhost:3389 root@<remote host>
-
-To be able to access the machine from a remote location you need a RDP client. For OS X you can use the [client provided by Microsoft](http://www.microsoft.com/mac/remote-desktop-client). 
+# Attach the 8GB hard drive to the crowbar_admin VM
+VBoxManage storageattach 'crowbar_admin' --storagectl "SATA Controller" --port 0 --device 0 --type hdd --medium ~/VirtualBox\ VMs/crowbar_admin/crowbar_admin.vdi
+```
 
 ## Create a new VM for use as a Client Node
-This node is used to test provisioning from the Crowbar Server.
+This node is used to test provisioning from the crowbar_admin Server.
 
 * **Settings**
     * **General** -> **Basic**
@@ -197,7 +200,7 @@ Following the process outlined at http://www.youtube.com/watch?v=5r0Dh-r3XZg
         HOSTNAME=d08-00-27-cf-03-f6.crowbar.org
         NODE_STATE=false
         ```
-1. SSH into the Crowbar server (the password is `crowbar`):
+1. SSH into the crowbar_admin Server (the password is `crowbar`):
 
     ```bash
     ssh crowbar@192.168.124.10
