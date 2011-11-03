@@ -3,80 +3,27 @@ This page details how Crowbar can be installed and run within VirtualBox.
 _Note, currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
 
 ## The Main Prerequisites
-* The Openstack Crowbar ISO - http://crowbar.zehicle.com/openstack111014.iso (Store this in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.)
+* The Openstack Crowbar ISO - **NOTE: Store this ISO in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.** - http://crowbar.zehicle.com/openstack111014.iso 
 * VirtualBox for OS X - http://download.virtualbox.org/virtualbox/4.1.4/VirtualBox-4.1.4-74291-OSX.dmg
 
 ## Configure Three Host-Only Networks in VirtualBox
 
-### VirtualBox GUI  ###
-
-* To configure first virtual host-only `192.168.124.1/24` network (used for communication between Crowbar and Crowbar-provisioned nodes):
-    * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
-        * IPv4 Address: `192.168.124.1`
-        * IPv4 Network Mask: `255.255.255.0`
-        * IPv6 Address:
-        * IPv6 Network Mask Length: `0`
-
-* To configure second virtual host-only `192.168.122.1/24` network (used for communication between nodes provisioned for use with Openstack):
-    * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
-        * IPv4 Address: `192.168.122.1`
-        * IPv4 Network Mask: `255.255.255.0`
-        * IPv6 Address:
-        * IPv6 Network Mask Length: `0`
-
-* To configure third virtual host-only `192.168.126.1/24` network (used for communication to Openstack instances).
-    * In **VirtualBox** -> **Preferences** -> **Networking** add a new Host-only network:
-        * IPv4 Address: `192.168.126.1`
-        * IPv4 Network Mask: `255.255.255.0`
-        * IPv6 Address:
-        * IPv6 Network Mask Length: `0`
-
-### VirtualBox commandline 
-
 VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following:
 
+    # Configure first virtual host-only 192.168.124.1/24 network (used for communication between Crowbar and Crowbar-provisioned nodes)
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 add
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 192.168.124.1 netmask 255.255.255.0
+    # Configure second virtual host-only 192.168.122.1/24 network (used for communication between nodes provisioned for use with Openstack)
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 add
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 192.168.122.1 netmask 255.255.255.0
+    # Configure third virtual host-only 192.168.126.1/24 network (used for communication to Openstack instances)
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 add
     /Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 192.168.126.1 netmask 255.255.255.0
                                     
 ## Create a new VM for the crowbar_admin Server
 
-### With VirtualBox GUI...###
-
-* **Settings**
-    * **General** -> **Basic**
-        * Name: `crowbar_admin`
-        * Operating System: `Linux`
-        * Version: `Ubuntu (64 bit)`
-    * **System** -> **Motherboard**
-        * Base Memory: `1024` MB
-        * Boot Order:
-            * [X] Floppy
-            * [X] CD/DVD-ROM
-            * [X] Hard Disk
-            * [ ] Network
-        * Chipset: `PIIX3`
-        * Extended Features:
-            * [X] Enable IO APIC
-            * [ ] Enable EFI (special OSes only)
-            * [X] Hardware clock in UTC time
-            * [X] Enable absolute pointing device
-    * **Network** -> **Adapter 1**
-        * Attached to: `Host-only Adapter` (this will be eth0)
-        * Name: Choose the 192.168.124.1 host-only network name
-        * Adapter Type: `PCnet-FAST III (Am79C973)`
-        * Promiscuous Mode: `Deny`
-        * [X] Cable connected
-    * **Network** -> **Adapter 2**
-        * Attached to: `NAT` (this will be eth1)
-        * Adapter Type: `PCnet-FAST III (Am79C973)`
-        * [X] Cable connected
-
-### ... or With the VirtualBox Command-Line Tools ###
 Just copy and paste the following in its entirety.  These commands can be run directly at the Bash prompt, or they can all be placed as-is into a shell script and made executable with `chmod +x`.
+
 ```
 #!/bin/bash
 # Create and Register the crowbar_admin VM with VirtualBox
