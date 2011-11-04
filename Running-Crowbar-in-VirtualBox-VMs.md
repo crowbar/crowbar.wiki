@@ -9,7 +9,7 @@ _Note, currently this setup has been successfully ran where there is one VM for 
 ## Configure Three Host-Only Networks in VirtualBox
 
 VirtualBox provides an extensive command-line interface. The command-line interface can be used to configure every aspect of the installation. To configure the required three Host-only networks enter the following (can be put into a script or run from the shell prompt):
-
+**NOTE: IT IS ASSUMED THAT vboxnet0, vboxnet1, AND vboxnet2 DO NOT EXIST ON YOUR MACHINE ALREADY.  IF THEY ALREADY EXIST, THIS WILL FAIL.  CURRENTLY, DUE TO BUGS IN VIRTUALBOX, THERE IS NO GOOD WAY AROUND THIS.**
 ```
 #!/bin/bash
 # Configure first virtual host-only 192.168.124.1/24 network (used for communication between Crowbar and Crowbar-provisioned nodes)
