@@ -13,14 +13,11 @@ VirtualBox provides an extensive command-line interface. The command-line interf
 ```
 #!/bin/bash
 # Configure first virtual host-only 192.168.124.1/24 network (used for communication between Crowbar and Crowbar-provisioned nodes)
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 add
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet99 192.168.124.1 netmask 255.255.255.0
+VBoxManage hostonlyif create ipconfig vboxnet0 --ip 192.168.124.1 --netmask 255.255.255.0
 # Configure second virtual host-only 192.168.122.1/24 network (used for communication between nodes provisioned for use with Openstack)
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 add
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet98 192.168.122.1 netmask 255.255.255.0
+VBoxManage hostonlyif create ipconfig vboxnet1 --ip 192.168.122.1 --netmask 255.255.255.0
 # Configure third virtual host-only 192.168.126.1/24 network (used for communication to Openstack instances)
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 add
-/Applications/VirtualBox.app/Contents/MacOS/VBoxNetAdpCtl vboxnet97 192.168.126.1 netmask 255.255.255.0
+VBoxManage hostonlyif create ipconfig vboxnet2 --ip 192.168.126.1 --netmask 255.255.255.0
 ```
 ## Create a new VM for the crowbar_admin Server
 
@@ -39,7 +36,7 @@ VBoxManage storagectl 'crowbar_admin' --name "SATA Controller" --add sata --cont
 VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_admin/crowbar_admin.vdi --size 8192 --variant Fixed
 
 # Configure the settings for the crowbar_admin VM
-VBoxManage modifyvm 'crowbar_admin' --nic1 hostonly --hostonlyadapter1 vboxnet99 --nictype1 Am79C973 --cableconnected1 on --nic2 nat --nictype2 Am79C973 --cableconnected2 on --memory 1024 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 floppy --boot2 dvd --boot3 disk --chipset piix3
+VBoxManage modifyvm 'crowbar_admin' --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on --nic2 nat --nictype2 Am79C973 --cableconnected2 on --memory 1024 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 floppy --boot2 dvd --boot3 disk --chipset piix3 --vram 16
 
 # Attach the bootable Openstack Crowbar ISO to the crowbar_admin VM
 VBoxManage storageattach 'crowbar_admin' --storagectl "IDE Controller" --device 0 --port 0 --type dvddrive --medium ~/openstack111014.iso
