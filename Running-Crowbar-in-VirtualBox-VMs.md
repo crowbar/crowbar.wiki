@@ -46,6 +46,9 @@ VBoxManage storageattach 'crowbar_admin' --storagectl "IDE Controller" --device 
 
 # Attach the 8GB hard drive to the crowbar_admin VM
 VBoxManage storageattach 'crowbar_admin' --storagectl "SATA Controller" --port 0 --device 0 --type hdd --medium ~/VirtualBox\ VMs/crowbar_admin/crowbar_admin.vdi
+
+# Start the VM!
+VBoxManage startvm crowbar_admin
 ```
 
 ## Create a new VM for use as a Client Node
