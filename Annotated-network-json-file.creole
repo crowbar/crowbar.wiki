@@ -30,7 +30,7 @@ The attributes map is reserved for the barclamps configuration data.  This map g
       },
 }}}
 
-The start_up_delay defines the number of seconds (30 by default) that the system should pause once networks are configured.  The mode defines name space to restrict some of the other configuration options.  This allows multiple configurations to be created and switched as need on the fly.  The teaming map defines the default linux bonding mode if linux bonding is requested from the conduit maps.
+The start_up_delay defines the number of seconds (30 by default) that the system should pause once networks are configured.  The mode defines name space to restrict some of the other configuration options.  This allows multiple configurations to be created and switched as needed on the fly.  The teaming map defines the default linux bonding mode if linux bonding is requested from the conduit maps.
 
 ==== Interface Maps
 
