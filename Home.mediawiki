@@ -9,7 +9,7 @@ NOTE: CROWBAR 1.1 is now in Beta
 
 Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]]) but has evolved as a much broader function tool.  It is a wrapper for Opscode Chef Server ([[http://opscode.com]])
 
-We are trying to maintain videos to help new users (post links under [[Videos]]) and much of the design information about Crowbar has been published on Rob Hirschfeld's Blog ([[http://robhirschfeld.com]]).
+We are trying to maintain videos to help new users (post links under [[Videos]]) and much of the design information about Crowbar has been published on Rob Hirschfeld's Blog ([[http://robhirschfeld.com/crowbar]]).
 
 This wiki maintains information about the operation of Crowbar.  Documentation for users and deployment will be committed into the Git repo.  Intermediate updates are likely to surface in the wiki.
 
