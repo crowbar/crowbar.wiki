@@ -1,0 +1,79 @@
+| **Field** | **Comments** |
+| id | Name of instance or proposal. Must be unique in both the instance and proposal space |
+| attributes | A map of values specific to the barclamp - usually a map named after the barclamp is the first container, but isn't required. |
+| deployment | A map of one field named for the barclamp. This will contain barclamp specific configuartion for this instance. |
+| barclamp | A map of 4 elements for barclamp specific configuration |
+| elements | A map of roles that have lists of nodes for each role |
+| element_order | A list of lists that represent the order in which elements should be deployed. Within each sub-array, roles are applied in order, all the sub-arrays are processed in parallel. |
+| crowbar-revision | The stored revision of this proposal/role. It is incremented by the system on saves. |
+| config | A map of values used to control how and when the barclamp instance is called |
+| environment | A unique identifier for this barclamp instance. This is used in recipes to filter nodes and roles for this instance. |
+| mode | Mode of operation of the barclamp. Currently, only full is supported. |
+| transitions | A boolean value indicating that this barclamp has a transition function that should be called. |
+| transition_list | A list of strings indicating the states that this barclamp instance wants to be notified about. |
+
+{{{
+{
+  "type": "map",
+  "required": true,
+  "mapping": {
+    "id": { "type": "str", "required": true, "pattern": "/^bc-crowbar-|^bc-template-crowbar$/" },
+    "description": { "type": "str", "required": true },
+    "attributes": { "type": "map", "required": true, "mapping": {
+
+     ##### BARCLAMP SPECIFIC INFORMATION HERE #####
+
+    },
+    "deployment": {
+      "type": "map",
+      "required": true,
+      "mapping": {
+        "crowbar": {
+          "type": "map",
+          "required": true,
+          "mapping": {
+            "crowbar-revision": { "type": "int", "required": true },
+            "crowbar-committing": { "type": "bool" },
+            "crowbar-queued": { "type": "bool" },
+            "crowbar-status": { "type": "string" },
+            "crowbar-failed": { "type": "string" },
+            "elements": {
+              "type": "map",
+              "required": true,
+              "mapping": {
+                = : {
+                  "type": "seq",
+                  "required": true,
+                  "sequence": [ { "type": "str" } ]
+                }
+              }
+            },
+            "element_order": {
+              "type": "seq",
+              "required": true,
+              "sequence": [ {
+                "type": "seq",
+                "sequence": [ { "type": "str" } ]
+              } ]
+            },
+            "config": {
+              "type": "map",
+              "required": true,
+              "mapping": {
+                "environment": { "type": "str", "required": true },
+                "mode": { "type": "str", "required": true },
+                "transitions": { "type": "bool", "required": true },
+                "transition_list": {
+                  "type": "seq",
+                  "required": true,
+                  "sequence": [ { "type": "str" } ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+}}}
