@@ -1,0 +1,51 @@
+# Build the Crowbar ISO Instructions
+
+_Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache_
+
+Notes:
+
+* Ensure that you are running bash 4 or greater as your shell.
+* build_crowbar.sh uses associative arrays, which bash got in version 4.
+* lines below assume working from home directory
+* Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
+
+I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the Tar & ISO daily (Sept 2011), so don’t assume that you have that latest!
+
+Note: these instructions are for Ubuntu.  Please add RHEL notes!
+
+## Build Crowbar (first build takes a while because components must be cached)
+
+1. {su -}
+1. {apt-get install git build-essential debootstrap mkisofs binutils ruby curl}
+1. {git clone git://github.com/dellcloudedge/crowbar.git}
+1. {cd ~/crowbar}
+1. {git submodule init}
+1. {git submodule update}
+1. {./build``_crowbar}
+1. {ls *.iso}
+
+## Build OpenStack (or any specialized) version of Crowbar
+
+1. {cd ~/crowbar}
+1. {git checkout –b openstack-os-build origin/openstack-os-build}
+1. {git submodule init}
+1. {git submodule update}
+1. {./build_crowbar}
+1. {ls *.iso}
+
+To build Crowbar, you need an linux machine and access to the internet.  This video (http://www.youtube.com/watch?v=10V4wob8g3g) shows on how you can build using a Rackspace Cloud Server.   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
+
+Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
+
+## Build Options that you can set via EXPORTS
+Usage "export PARAM=VALUE"
+
+* USE_PROXY : [0] no, 1 = yes
+   * PROXY_HOST
+   * PROXY_USER
+* ALLOW_CACHE_UPDATE : [true], false
+* CACHE_DIR : ["$HOME/.crowbar-build-cache"]
+* ISO_LIBRARY : ["$CACHE_DIR/iso"]
+* SLEDGEHAMMER_PXE_DIR : [""$CACHE_DIR/tftpboot"]
+   * SLEDGEHAMMER_DIR : ["${CROWBAR_DIR}/../crowbar-sledgehammer"]
+* ... there are more...
