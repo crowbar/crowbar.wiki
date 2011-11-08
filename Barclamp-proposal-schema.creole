@@ -1,17 +1,24 @@
-| **Field** | **Comments** |
-| id | Name of instance or proposal. Must be unique in both the instance and proposal space |
-| attributes | A map of values specific to the barclamp - usually a map named after the barclamp is the first container, but isn't required. |
-| deployment | A map of one field named for the barclamp. This will contain barclamp specific configuartion for this instance. |
-| barclamp | A map of 4 elements for barclamp specific configuration |
-| elements | A map of roles that have lists of nodes for each role |
-| element_order | A list of lists that represent the order in which elements should be deployed. Within each sub-array, roles are applied in order, all the sub-arrays are processed in parallel. |
-| crowbar-revision | The stored revision of this proposal/role. It is incremented by the system on saves. |
-| config | A map of values used to control how and when the barclamp instance is called |
-| environment | A unique identifier for this barclamp instance. This is used in recipes to filter nodes and roles for this instance. |
-| mode | Mode of operation of the barclamp. Currently, only full is supported. |
-| transitions | A boolean value indicating that this barclamp has a transition function that should be called. |
-| transition_list | A list of strings indicating the states that this barclamp instance wants to be notified about. |
+| ** Start ** | ** Stop ** | **Field** | **Comments** |
+| 1 | * | id | Name of instance or proposal. Must be unique in both the instance and proposal space |
+| 1 | * | description | String of text that describe the instance of the barclamps |
+| 1 | * | attributes | A map of values specific to the barclamp - usually a map named after the barclamp is the first container, but isn't required. |
+| 1 | * | deployment | A map of one field named for the barclamp. This will contain barclamp specific configuartion for this instance. |
+| 1 | * | ===barclamp name === | A map of 4 elements for barclamp specific configuration |
+| 1 | * | elements | A map of roles that have lists of nodes for each role |
+| 1 | * | element_order | A list of lists that represent the order in which elements should be deployed. Within each sub-array, roles are applied in order, all the sub-arrays are processed in parallel. |
+| 1 | * | crowbar-revision | The stored revision of this proposal/role. It is incremented by the system on saves. |
+| 1 | * | crowbar-commiting | Flag the system uses to indicate if the proposal is being committed. |
+| 1 | * | crowbar-queued | Flag the system uses to indicated that the proposal is queued. |
+| 2 | * | crowbar-status | The status result of the last commit of this proposal (failed or success) |
+| 2 | * | crowbar-failed | The message that accompanies a failed status |
+| 1 | * | config | A map of values used to control how and when the barclamp instance is called |
+| 1 | * | environment | A unique identifier for this barclamp instance. This is used in recipes to filter nodes and roles for this instance. |
+| 1 | * | mode | Mode of operation of the barclamp. Currently, only full is supported. |
+| 1 | * | transitions | A boolean value indicating that this barclamp has a transition function that should be called. |
+| 1 | * | transition_list | A list of strings indicating the states that this barclamp instance wants to be notified about. |
 
+
+Current schema (Version 2):
 {{{
 {
   "type": "map",
@@ -28,7 +35,7 @@
       "type": "map",
       "required": true,
       "mapping": {
-        "crowbar": {
+        "===barclamp name===": {
           "type": "map",
           "required": true,
           "mapping": {
