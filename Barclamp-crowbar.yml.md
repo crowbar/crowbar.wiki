@@ -13,6 +13,8 @@ This page details the options of the barclamp required ** Crowbar.yml** file
 >   member: allows grouping of barclamps (pending feature as of Sept '11)
 >
 >   requires: determines which other barclamps are required
+>
+>   proposal_schema_version: defines the schema version for the attributes section of a proposal (missing means 1).
 
 ## Crowbar section (required)
 > crowbar:
@@ -21,6 +23,7 @@ This page details the options of the barclamp required ** Crowbar.yml** file
 >
 >   order: 1000 (if installing multiple barclamps in one pass, order tells the installer the, well, order) 
 >
+>   proposal_schema_version: defines the schema version for the deployment section of a proposal (missing means 1).
 
 ## Debs section (recommended)
 Determines which debs & repos to pull in packages for Ubuntu distros
