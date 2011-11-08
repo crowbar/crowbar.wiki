@@ -72,3 +72,12 @@ The minimum components are:
 >
 >   layout: 1 (use the # one. This is required because it tells the installer what to expect inside your barclamp)
 >
+
+## Barclamp Proposal
+
+To provide configuration information for your barclamp when handling node transitions or cookbook attributes, a proposal and its validation schema needs to be defined.  The crowbar framework defines a basic schema for all proposals.  This is required to meet basic crowbar functions.  This is versioned and controlled by the installation process to make sure the schema is up to date or updated to the latest.  The base crowbar sections are controlled by the crowbar/proposal_schema_version in the crowbar.yml file.  [[Barclamp Proposal Schema]] description and versions.
+
+The attributes section of the proposal defines the barclamp's unique configuration space.  This is versioned and controlled by the barclamp/proposal_schema_version.  The installer doesn't do anything with this currently.
+
+
+
