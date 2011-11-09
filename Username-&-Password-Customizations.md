@@ -1,0 +1,43 @@
+When deploying Crowbar and OpenStack in your environment, you may wish to change some of the default username and password settings.  This goal of this document is to define the locations where these changes can be configured, and how to properly make these changes.
+
+## Crowbar Web Interface
+
+`/opt/dell/barclamps/crowbar/chef/data_bags/crowbar/bc-template-crowbar.json`
+
+### Edit
+
+    "users": {
+      "machine-install": { "password": "machine_password" },
+      "crowbar": { "password": "crowbar" }
+    }
+
+## Chef
+
+The Chef web interface password is created during installation, based on:
+
+`crowbar/ubuntu-10.10-extra/debsel.conf`
+
+... but it can be changed upon first login to the Chef web interface.
+
+## Openstack Dashboard
+
+### To change before deploying Crowbar
+
+`/opt/dell/barclamps/keystone/chef/cookbooks/keystone/templates/default/initial_data.sh.erb`
+
+### To change on a running Crowbar admin node
+
+`/opt/dell/chef/cookbooks/keystone/templates/default/initial_data.sh.erb`
+
+## Nagios & Ganglia
+Nagios and Ganglia use databag items to define users.
+
+`/opt/dell/barclamps/nagios/chef/data_bags/users/nagiosadmin.json`
+
+## Ubuntu
+Ubuntu compute gets default user info from:
+
+`/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbarbc-template-ubuntu_install.json`
+
+## Red Hat
+Red Hat follows a similar pattern as Ubuntu
