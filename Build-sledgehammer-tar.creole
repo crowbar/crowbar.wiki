@@ -6,11 +6,11 @@ Note: You must build the discovery image (build_sledgehammer.sh) before building
 
 # Starting from a Rackspace Cloud Ubuntu 10.10 image (512 RAM is OK, $0.03/hr)
 # cd ~
-# Install git, RPM, & Ruby: **{{{apt-get install git rpm ruby}}}**
+# Install git, RPM, & Ruby: **{{{apt-get install git rpm ruby curl}}}**
 ** RPM based users can try: {{{yum install git rpm ruby}}}
 # Get the sledgehammer repo: **{{{git clone git://github.com/dellcloudedge/crowbar-sledgehammer.git}}}**
 # Go to sledgehammer: **{{{cd crowbar-sledgehammer}}}**
-# Download the CentOS image: **{{{curl -o ../CentOS-5.6-x86_64-bin-DVD-1of2.iso http://mirror.cs.vt.edu/pub/CentOS/5.6/isos/x86_64/CentOS-5.6-x86_64-bin-DVD-1of2.iso}}}**
+# Download the CentOS image: **{{{curl -o ../CentOS-5.6-x86_64-bin-DVD-1of2.iso http://mirror.chpc.utah.edu/pub/centos/5.6/isos/x86_64/CentOS-5.6-x86_64-bin-DVD-1of2.iso}}}**
 ** This takes some time (10+ mins) even in the cloud
 # Tell the build where to look for the CentOS image: **{{{CENTOS_ISO=../CentOS-5.6-x86_64-bin-DVD-1of2.iso ./build_sledgehammer.sh}}}**.  
 ** You may need to change the path of the image depending on how closely you followed the directions above.  
