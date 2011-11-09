@@ -23,11 +23,13 @@ The Chef web interface password is created during installation, based on:
 
 ### To change before deploying Crowbar
 
-`/opt/dell/barclamps/keystone/chef/cookbooks/keystone/templates/default/initial_data.sh.erb`
+`/opt/dell/barclamps/keystone/chef/data_bags/crowbar/bc-template-keystone.json`
+
+Look for the "admin" and "default" entries, that include the username, password and tenant for both a keystone admin and a simple user.
 
 ### To change on a running Crowbar admin node
 
-`/opt/dell/chef/cookbooks/keystone/templates/default/initial_data.sh.erb`
+Edit the keystone proposal for the same values as above.
 
 ## Nagios & Ganglia
 Nagios and Ganglia use databag items to define users.
