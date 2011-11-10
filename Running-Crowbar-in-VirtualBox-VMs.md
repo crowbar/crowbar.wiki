@@ -116,9 +116,9 @@ Steps taken from https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
 
 1. Reboot
 
-   ```bash
-   sudo reboot now
-   ```
+    ```bash
+    sudo reboot now
+    ```
 
 Once the VM has rebooted, a web interface should be available and accessible from the host at http://192.168.124.10:3000.
 
