@@ -41,5 +41,16 @@ Ubuntu compute gets default user info from:
 
 `/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbar/bc-template-ubuntu_install.json`
 
+### Edit
+
+    "attributes": {
+      "ubuntu_install": {
+                  "default_user" : "crowbar",
+                  "default_password" : "crowbar",
+                  "use_local_security": true,
+                  "use_serial_console": true
+      }
+    }
+
 ## Red Hat
 Red Hat follows a similar pattern as Ubuntu
