@@ -30,6 +30,8 @@ The Chef Web UI password is created during installation, but it can also be chan
 
 1. Click **Users** > **List** > and **Edit** under the account for which you wish to change the password .
 
+1. Enter a new password. 
+
 1. Click **Save User** to apply the new password.
 
 ## Openstack Dashboard
