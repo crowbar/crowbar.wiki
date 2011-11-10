@@ -13,7 +13,7 @@ When deploying Crowbar and OpenStack in your environment, you may wish to change
 
 ## Chef
 
-The Chef web interface password is created during installation, but it can be changed upon first login to the Chef web interface.  The base installation password is based on:
+The Chef Web UI password is created during installation, but it can also be changed upon first login to the Chef web interface.  The base installation password is based on:
 
 `/tftpboot/ubuntu_dvd/extra/debsel.conf`
 
@@ -23,6 +23,14 @@ The Chef web interface password is created during installation, but it can be ch
     chef-server-webui       chef-server-webui/admin_password        password        password
     # New password for the 'chef' AMQP user in the RabbitMQ vhost "/chef":
     chef-solr       chef-solr/amqp_password password        password
+
+### To change it from the web interface
+
+1. Log into the web interface
+
+1. Click **Users** > **List** > and **Edit** under the account for which you wish to change the password .
+
+1. Click **Save User** to apply the new password.
 
 ## Openstack Dashboard
 
