@@ -39,7 +39,7 @@ Nagios and Ganglia use databag items to define users.
 ## Ubuntu
 Ubuntu compute gets default user info from:
 
-`/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbarbc-template-ubuntu_install.json`
+`/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbar/bc-template-ubuntu_install.json`
 
 ## Red Hat
 Red Hat follows a similar pattern as Ubuntu
