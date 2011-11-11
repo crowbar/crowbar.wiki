@@ -1,6 +1,6 @@
 When deploying Crowbar and OpenStack in your environment, you may wish to change some of the default username and password settings.  This goal of this document is to define the locations where these changes can be configured, and how to properly make these changes.  Ultimately, it should be possible (using this document) to set or change usernames and passwords throughout the Crowbar infrastructure when needed.
 
-## Crowbar Web Interface
+## Crowbar Web Interface and REST API
 
 `/opt/dell/barclamps/crowbar/chef/data_bags/crowbar/bc-template-crowbar.json`
 
