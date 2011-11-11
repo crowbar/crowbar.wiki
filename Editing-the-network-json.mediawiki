@@ -56,7 +56,7 @@ You make up a =vlan= number since we aren't going to use it, make sure that =use
 
 Something like this for example.
 
-<nowiki>
+ <nowiki>
  "bastion": {
    "conduit": "bastion1",
    "vlan": 50,
@@ -69,12 +69,12 @@ Something like this for example.
             "admin": { "start": "192.168.235.10", "end": "192.168.235.10" }           
    }
  }
-</nowiki>
+ </nowiki>
 
 Second, you will need to update the conduit map for you mode. For this example, we will assume that you are in single mode and have a second interface to use.
 
 The normal conduit map for single mode, any role, and any interface (which is what the admin uses by default), looks like this:
-<nowiki>
+ <nowiki>
         {
           "pattern": "single/.*/.*",
           "conduit_list": {
@@ -89,15 +89,15 @@ The normal conduit map for single mode, any role, and any interface (which is wh
             }
           }
         },
-</nowiki>
+ </nowiki>
 
 You will need to add a new entry in this stanza.  It looks like this:
 
-<nowiki>
+ <nowiki>
             "bastion1": {
               "if_list": [ "1g2" ]
             },
-</nowiki>
+ </nowiki>
 
 Add it before the =intf0= definition.  This will ensure commas match and fun JSON stuff.
 
