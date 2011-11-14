@@ -2,14 +2,55 @@ When deploying Crowbar and OpenStack in your environment, you may wish to change
 
 ## Crowbar Web Interface & REST API
 
-`/opt/dell/barclamps/crowbar/chef/data_bags/crowbar/bc-template-crowbar.json`
+1. Create a working copy of the Crowbar proposal
+```bash
+/opt/dell/bin/crowbar crowbar proposal show default > file.json
+```
 
-### Edit
+1. Edit the `users` section of the working copy of the Crowbar proposal.
+```bash    
+vim file.json
+```
 
-    "users": {
-      "machine-install": { "password": "machine_password" },
-      "crowbar": { "password": "crowbar" }
-    }
+    * Example: 
+
+        ```bash
+        "users": {
+          "machine-install": { "password": "machine_password" },
+          "crowbar": { "password": "crowbar" }
+        }
+        ```
+    
+        is modified with `NEWPASSWORD`
+
+        ```bash
+        "users": {
+          "machine-install": { "password": "machine_password" },
+          "crowbar": { "password": "NEWPASSWORD" }
+        }
+        ```
+
+1. Stage the edited version of the Crowbar proposal
+```bash
+/opt/dell/bin/crowbar crowbar proposal edit default --file=file.json
+```
+
+1. Commit the edited version of the Crowbar proposal
+```bash
+/opt/dell/bin/crowbar crowbar proposal commit default
+```
+
+1. Switch to root
+```bash
+sudo -i
+```
+
+1. Run the chef-client to apply the change
+```bash
+chef-client
+```
+
+The Crowbar Web Interface and REST API should now be accessible using the new password.
 
 ## Chef
 
