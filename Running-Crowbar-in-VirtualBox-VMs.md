@@ -85,7 +85,7 @@ Steps taken from https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
 Once the VM has rebooted, a web interface should be available and accessible from the host at http://192.168.124.10:3000.
 
 ### Fix Included UEC Image
-_You do not need to do this if you have built Crowbar from source._ The included UEC pre-built image that comes with the Crowbar ISO is not complete or usable.  A proper UEC image must be copied into the Crowbar Admin node before setting up the 'nova' barclamp.
+_You do not need to do this if you have built Crowbar from source or if you used the openstack111111.iso._ The included UEC pre-built image that comes with the Crowbar ISO is not complete or usable.  A proper UEC image must be copied into the Crowbar Admin node before setting up the 'nova' barclamp.
 
 1. SSH into the Crowbar Admin node
 
