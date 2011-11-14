@@ -45,7 +45,7 @@ vim file.json
 sudo -i
 ```
 
-1. Run the chef-client to apply the change
+1. Run `chef-client` to apply the new password to the Crowbar Web UI and REST API
 ```bash
 chef-client
 ```
