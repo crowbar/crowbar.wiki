@@ -50,45 +50,7 @@ VBoxManage storageattach 'crowbar_admin' --storagectl "SATA Controller" --port 0
 VBoxManage startvm crowbar_admin
 ```
 
-## Create a new VM for use as a Client Node
-This node is used to test provisioning from the crowbar_admin Server.
 
-* **Settings**
-    * **General** -> **Basic**
-        * Name: `Crowbar Client`
-        * Operating System: `Linux`
-        * Version: `Ubuntu (64 bit)`
-    * **System** -> **Motherboard**
-        * Base Memory: `1024` MB
-        * Boot Order:
-            * [X] Network
-            * [X] Hard Disk
-            * [ ] Floppy
-            * [ ] CD/DVD-ROM
-        * Chipset: `PIIX3`
-        * Extended Features:
-            * [X] Enable IO APIC
-            * [ ] Enable EFI (special OSes only)
-            * [X] Hardware clock in UTC time
-            * [X] Enable absolute pointing device
-    * **Network** -> **Adapter 1**
-        * Attached to: `Host-only Adapter` (this will be eth0)
-        * Name: Choose the 192.168.124.1 host-only network name
-        * Adapter Type: `PCnet-FAST III (Am79C973)`
-        * Promiscuous Mode: `Deny`
-        * [X] Cable connected
-    * **Network** -> **Adapter 2**
-        * Attached to: `Host-only Adapter` (this will be eth1)
-        * Name: Choose the 192.168.122.1 host-only network name
-        * Adapter Type: `Intel PRO/1000 MT Server (82545EM)`
-        * Promiscuous Mode: `Deny`
-        * [X] Cable connected
-    * **Network** -> **Adapter 3**
-        * Attached to: `Host-only Adapter` (this will be eth2)
-        * Name: Choose the 192.168.126.1 host-only network name
-        * Adapter Type: `Intel PRO/1000 MT Server (82545EM)`
-        * Promiscuous Mode: `Deny`
-        * [X] Cable connected
 
 ## Install Crowbar
 Steps taken from https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
@@ -142,6 +104,37 @@ _You do not need to do this if you have built Crowbar from source._ The included
     ```bash
     sudo curl -o /tftpboot/ubuntu_dvd/extra/files/ami/ubuntu-11.04-server-uec-amd64.tar.gz http://uec-images.ubuntu.com/releases/11.04/release/ubuntu-11.04-server-cloudimg-amd64.tar.gz
     ```
+
+## Create a new VM for use as a Client Node
+This node is used to test provisioning from the crowbar_admin Server. To create and configure the crowbar_client server VM hardware (can be put into a script or run from the shell prompt):
+
+```
+#!/bin/bash
+
+# Create and Register the crowbar_client VM with VirtualBox
+VBoxManage createvm --register --name 'crowbar_client'
+
+# Configure the crowbar_client VM Storage Controllers
+VBoxManage storagectl 'crowbar_client' --name "IDE Controller" --add ide --controller PIIX4 --hostiocache on
+VBoxManage storagectl 'crowbar_client' --name "SATA Controller" --add sata --controller IntelAHCI --sataportcount 1 --hostiocache off
+
+# Create an empty Fixed-size 8GB Hard Drive VDI
+VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_client/crowbar_client.vdi --size 2048 --variant Fixed
+
+# Configure the settings for the crowbar_client VM
+VBoxManage modifyvm 'crowbar_client' --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on
+VBoxManage modifyvm 'crowbar_client' --nic2 hostonly --hostonlyadapter2 vboxnet1 --nictype2 82545EM --cableconnected2 on
+VBoxManage modifyvm 'crowbar_client' --memory 2048 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 net --boot2 disk --chipset piix3 --vram 16
+
+# Attach the bootable Openstack Crowbar ISO to the crowbar_client VM
+VBoxManage storageattach 'crowbar_client' --storagectl "IDE Controller" --device 0 --port 0 --type dvddrive --medium emptydrive
+
+# Attach the 2GB hard drive to the crowbar_client VM
+VBoxManage storageattach 'crowbar_client' --storagectl "SATA Controller" --port 0 --device 0 --type hdd --medium ~/VirtualBox\ VMs/crowbar_client/crowbar_client.vdi
+
+# Start the VM!
+VBoxManage startvm crowbar_client
+```
 
 ## Getting OpenStack Installed
 Following the process outlined at http://www.youtube.com/watch?v=5r0Dh-r3XZg
