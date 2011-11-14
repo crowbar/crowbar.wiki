@@ -97,16 +97,57 @@ Ubuntu compute gets default user info from:
 
 `/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbar/bc-template-ubuntu_install.json`
 
-### Edit
+1. Create a working copy of the Ubuntu Install proposal
+```bash
+/opt/dell/bin/crowbar ubuntu_install proposal show default > file.json
+```
 
-    "attributes": {
-      "ubuntu_install": {
-                  "default_user" : "crowbar",
-                  "default_password" : "crowbar",
-                  "use_local_security": true,
-                  "use_serial_console": true
-      }
-    }
+1. Edit the `ubuntu_install` section of the working copy of the Ubuntu Install proposal.
+```bash    
+vim file.json
+```
+
+    * Example: 
+
+        ```bash
+        "ubuntu_install": {
+          "default_user": "crowbar",
+          "default_password": "crowbar",
+          "use_local_security": true,
+          "use_serial_console": true
+        }
+        ```
+    
+        is modified with `NEWPASSWORD`
+
+        ```bash
+        "ubuntu_install": {
+          "default_user": "crowbar",
+          "default_password": "NEWPASSWORD",
+          "use_local_security": true,
+          "use_serial_console": true
+        }
+        ```
+
+1. Stage the edited version of the Ubuntu Install proposal
+```bash
+/opt/dell/bin/crowbar ubuntu_install proposal edit default --file=file.json
+```
+
+1. Commit the edited version of the Ubuntu Install proposal
+```bash
+/opt/dell/bin/crowbar ubuntu_install proposal commit default
+```
+
+1. Switch to root
+```bash
+sudo -i
+```
+
+1. Run `chef-client`.  Any new Ubuntu installs completed via Crowbar will get the new password (NOTE: Existing Ubuntu installs will not be updated, and will need to be updated!)
+```bash
+chef-client
+```
 
 ## Red Hat
 Red Hat follows a similar pattern as Ubuntu
