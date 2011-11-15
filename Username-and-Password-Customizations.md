@@ -97,7 +97,7 @@ Ubuntu compute gets default user info from:
 
 `/opt/dell/barclamps/provisioner/chef/data_bags/crowbar/bc-template-provisioner.json`
 
-1. The password used in this proposal is an md5 password hash. Though optionally you can specify a clear text password using `default_password`, this is less secure.  To generate a hashed password, use the md5pass command-line utility:
+1. The password used in this proposal is an md5 password hash. Though optionally you can specify a clear text password using `default_password`, this is less secure.  To generate a hashed password, use the `md5pass` command-line utility.  This will output `YOURNEWLYGENERATEDHASH`:
 ```bash
 md5pass [NEWPASSWORD]
 ```
