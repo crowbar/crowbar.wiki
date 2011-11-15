@@ -99,10 +99,10 @@ Ubuntu compute gets default user info from:
 
 1. The password used in this proposal is an md5 password hash. Though optionally you can specify a clear text password using `default_password`, this is less secure.  To generate a hashed password, use the `md5pass` command-line utility.  This will output `YOURNEWLYGENERATEDHASH`:
 ```bash
-md5pass [NEWPASSWORD]
+md5pass [NEWPLAINTEXTPASSWORD]
 ```
 
-1. Copy this hash.  It is to be used in the working copy of the Provisioner proposal.
+1. Copy this `YOURNEWLYGENERATEDHASH` hash.  It will replace the default hash in the working copy of the Provisioner proposal.
 
 1. Create a working copy of the Provisioner proposal.
 ```bash
