@@ -104,8 +104,11 @@ Add it before the **intf0** definition.  This will ensure commas match and fun J
 
 This tells the node to make a conduit logically called **bastion1** on the second physical interface.
 
-Save the network json file and install the admin node.  Once the admin node is installed, you will need to do two commands to make sure the node gets this new IP address.
+Save the network json file and install the admin node.  Once the admin node is installed, exit out & log back in.  
+
+You will need to do two commands to make sure the node gets this new IP address.
+{{{
 # crowbar network allocate_ip default <admin name> bastion admin
 # chef-client
-
+}}}
 Once the chef-client has finished, you should have access to the admin node through the new interface.
