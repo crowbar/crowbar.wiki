@@ -95,14 +95,21 @@ Nagios and Ganglia use databag items to define users.
 ## Ubuntu
 Ubuntu compute gets default user info from:
 
-`/opt/dell/barclamps/ubuntu-install/chef/data_bags/crowbar/bc-template-ubuntu_install.json`
+`/opt/dell/barclamps/provisioner/chef/data_bags/crowbar/bc-template-provisioner.json`
 
-1. Create a working copy of the Ubuntu Install proposal
+1. The password used in this proposal is an md5 password hash. Though optionally you can specify a clear text password using `default_password`, this is less secure.  To generate a hashed password, use the md5pass command-line utility:
 ```bash
-/opt/dell/bin/crowbar ubuntu_install proposal show default > file.json
+md5pass [NEWPASSWORD]
 ```
 
-1. Edit the `ubuntu_install` section of the working copy of the Ubuntu Install proposal.
+1. Copy this hash.  It is to be used in the working copy of the Provisioner proposal.
+
+1. Create a working copy of the Provisioner proposal.
+```bash
+/opt/dell/bin/crowbar provisioner proposal show default > file.json
+```
+
+1. Edit the `default_password_hash` section of the working copy of the Provisioner proposal.  Replace the default hash with your newly generated hash (the output of the `md5pass` command).
 ```bash    
 vim file.json
 ```
@@ -110,33 +117,23 @@ vim file.json
     * Example: 
 
         ```bash
-        "ubuntu_install": {
-          "default_user": "crowbar",
-          "default_password": "crowbar",
-          "use_local_security": true,
-          "use_serial_console": true
-        }
+        "default_password_hash": "$1$BDC3UwFr$/VqOWN1Wi6oM0jiMOjaPb."
         ```
     
-        is modified with `NEWPASSWORD`
+        is modified with `YOURNEWLYGENERATEDHASH`
 
         ```bash
-        "ubuntu_install": {
-          "default_user": "crowbar",
-          "default_password": "NEWPASSWORD",
-          "use_local_security": true,
-          "use_serial_console": true
-        }
+        "default_password_hash": "YOURNEWLYGENERATEDHASH"
         ```
 
-1. Stage the edited version of the Ubuntu Install proposal
+1. Stage the edited version of the Provisioner proposal
 ```bash
-/opt/dell/bin/crowbar ubuntu_install proposal edit default --file=file.json
+/opt/dell/bin/crowbar provisioner proposal edit default --file=file.json
 ```
 
-1. Commit the edited version of the Ubuntu Install proposal
+1. Commit the edited version of the Provisioner proposal
 ```bash
-/opt/dell/bin/crowbar ubuntu_install proposal commit default
+/opt/dell/bin/crowbar provisioner proposal commit default
 ```
 
 1. Switch to root
