@@ -36,9 +36,11 @@ Note: these instructions are for Ubuntu.  Please add RHEL notes!
 ### Variations
 To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
 
-* git checkout -b hadoop-os-build origin/hadoop-os-build
-* ./build_crowbar centos-5.7 
+* Also install: apt-get install rpm
+* Change branch: git checkout -b hadoop-os-build origin/hadoop-os-build
+* Add Parameter: ./build_crowbar centos-5.7 
 
+### Prerequisites
 
 To build Crowbar, you need an linux machine and access to the internet.  This video (http://www.youtube.com/watch?v=10V4wob8g3g) shows on how you can build using a Rackspace Cloud Server.   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
 
