@@ -15,29 +15,39 @@ Note: these instructions are for Ubuntu.  Please add RHEL notes!
 
 ## Build Crowbar (first build takes a while because components must be cached)
 
-1. {su -}
-1. {apt-get install git build-essential debootstrap mkisofs binutils ruby curl}
-1. {git clone git://github.com/dellcloudedge/crowbar.git}
-1. {cd ~/crowbar}
-1. {git submodule init}
-1. {git submodule update}
-1. {./build``_crowbar}
-1. {ls *.iso}
+1. su -
+1. apt-get install git build-essential debootstrap mkisofs binutils ruby curl
+1. git clone git://github.com/dellcloudedge/crowbar.git
+1. cd ~/crowbar
+1. git submodule init
+1. git submodule update
+1. ./build``_crowbar
+1. ls *.iso
 
 ## Build OpenStack (or any specialized) version of Crowbar
 
-1. {cd ~/crowbar}
-1. {git checkout –b openstack-os-build origin/openstack-os-build}
-1. {git submodule init}
-1. {git submodule update}
-1. {./build_crowbar}
-1. {ls *.iso}
+1. cd ~/crowbar
+1. git checkout –b openstack-os-build origin/openstack-os-build
+1. git submodule init
+1. git submodule updater
+1. ./build_crowbar
+1. ls *.iso
+
+### Variations
+To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
+
+* git checkout -b hadoop-os-build origin/hadoop-os-build
+* ./build_crowbar centos-5.7 
+
 
 To build Crowbar, you need an linux machine and access to the internet.  This video (http://www.youtube.com/watch?v=10V4wob8g3g) shows on how you can build using a Rackspace Cloud Server.   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
 
 Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
 
 ## Build Options that you can set via EXPORTS
+
+Note: You can store these in a ~/.build-crowbar.conf for easier reuse!
+
 Usage "export PARAM=VALUE"
 
 * USE_PROXY : [0] no, 1 = yes
