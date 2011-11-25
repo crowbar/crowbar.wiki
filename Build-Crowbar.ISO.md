@@ -38,7 +38,7 @@ To build Hadoop on CentOS 5.7 complete the steps above making the following chan
 
 * Also install: apt-get install rpm
 * Change branch: git checkout -b hadoop-os-build origin/hadoop-os-build
-* Add Parameter: ./build_crowbar centos-5.7 
+* Add Parameter: ./build_crowbar.sh centos-5.7 
 
 ### Prerequisites
 
