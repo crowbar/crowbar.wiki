@@ -21,7 +21,7 @@ Note: these instructions are for Ubuntu.  Please add RHEL notes!
 1. cd ~/crowbar
 1. git submodule init
 1. git submodule update
-1. ./build``_crowbar
+1. ./build_crowbar.sh
 1. ls *.iso
 
 ## Build OpenStack (or any specialized) version of Crowbar
