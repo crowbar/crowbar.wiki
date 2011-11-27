@@ -29,7 +29,7 @@ Note: these instructions are for Ubuntu.  Please add RHEL notes!
 1. cd ~/crowbar
 1. git checkout –b openstack-os-build origin/openstack-os-build
 1. git submodule init
-1. git submodule updater
+1. git submodule update
 1. ./build_crowbar
 1. ls *.iso
 
