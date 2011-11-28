@@ -23,6 +23,10 @@ This page details the options of the barclamp required ** Crowbar.yml** file
 >
 >   order: 1000 (if installing multiple barclamps in one pass, order tells the installer the, well, order) 
 >
+>   run_order: 1000 (Order crowbar should run the transition function for an event when compared to other barclamps.  Defaults to order if unspecified.) 
+>
+>   chef_order: 1000 (Order of chef recipes for this barclamp in a node's run_list when compared to other barclamps.  Defaults to order if unspecified.) 
+>
 >   proposal_schema_version: defines the schema version for the deployment section of a proposal (missing means 1).
 
 ## Debs section (recommended)
