@@ -6,7 +6,7 @@ The Crowbar Barclamp provides the roles and recipes to set up the barclamp frame
 
 The crowbar clamp initializes the system, creates initial instances of other barclamps defined in its configuration, and creates the users to access the crowbar API and UI. Any number of barclamp instances can be started. By default, the system starts a network, ganglia, nagios, ntp, dns, provisioner, deployer, ipmi, raid, and BIOS barclamp based upon their default configurations. The initialization function of the crowbar barclamp works exactly like the other barclamps. A proposal is created and can be committed during installation.
 
-The main post-installation function is to provide the main transition entry point for the system. All barclamps' transition functions can be called directly, but the crowbar barclamp calls these in an order specified in its config which is determined by their priority. The default unspecified priority is 100. The special cases are the provisioner, which is last, and the deployer and network, which are first and second.
+The main post-installation function is to provide the main transition entry point for the system. All barclamps' transition functions can be called directly, but the crowbar barclamp calls these in an order specified each barclamps' crowbar.yml file. The default unspecified priority is 1000. 
 
 **Roles**
 
@@ -33,9 +33,7 @@ The following scripts are also provided.
 
 The Crowbar Barclamp has a couple of list parameters.
 | **Name** | **Default** | **Description** |
-| barclamps | A list of all barclamps we ship | A list of supported barclamps. This is not used in the product currently. |
 | instances | The starting barclamps using their default configurations | A map of barclamp names that reference a list of json files (default is special to mean to take the defaults) that represent starting barclamp instances to create |
-| run_order | A map of barclamp names to integer priorities | The map is used to define the order that the barclamps are called when handling a transition request. lower is higher priority. Unspecifed items are assumed to have a priority of 100. |
 | users | A map of users - containing crowbar | This map defines the users allowed to access crowbar's UI and REST API. |
 
 The users map contains a map. The key is the user name and the rest of the required fields are:
