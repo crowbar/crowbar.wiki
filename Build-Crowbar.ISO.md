@@ -4,14 +4,15 @@ _Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache_
 
 Notes:
 
+* Please CORRECT this page if you find errors!
 * Ensure that you are running bash 4 or greater as your shell.
 * build_crowbar.sh uses associative arrays, which bash got in version 4.
 * lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
 
-I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the Tar & ISO daily (Sept 2011), so don’t assume that you have that latest!
+I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
 
-Note: these instructions are for Ubuntu.  Please add RHEL notes!
+Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7!
 
 ## Build Crowbar (first build takes a while because components must be cached)
 
@@ -39,10 +40,11 @@ To build Hadoop on CentOS 5.7 complete the steps above making the following chan
 * Also install: apt-get install rpm
 * Change branch: git checkout -b hadoop-os-build origin/hadoop-os-build
 * Add Parameter: ./build_crowbar.sh centos-5.7 
+* The CentOS & RHEL DVDs are larger (4 GB!) so you may need larger volumes (>20 GB) to build
 
 ### Prerequisites
 
-To build Crowbar, you need an linux machine and access to the internet.  This video (http://www.youtube.com/watch?v=10V4wob8g3g) shows on how you can build using a Rackspace Cloud Server.   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
+To build Crowbar, you need an linux machine and access to the internet.  These videos show on how you can build using a Rackspace Cloud Server (http://youtu.be/FsOBaAiDgYs) or on a local VM (http://youtu.be/qvsfXPH5k5Q).   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
 
 Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
 
