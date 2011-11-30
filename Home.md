@@ -2,6 +2,7 @@ Welcome to the '''Crowbar project'''
 
 The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.  
 
+* Just starting out?  The [[Getting-Started-(Newbie-Guide)]] is a good starting place.  (under development, please help!)
 * For questions, please use the Crowbar listserv ([[https://lists.us.dell.com/mailman/listinfo/crowbar]]).
 * For installation instructions, please see here: https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
 * You might find the user's guide helpful in understanding the bigger picture. See pdf document [https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf here]
