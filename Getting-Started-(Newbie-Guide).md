@@ -4,4 +4,4 @@ Some background information is on http://robhirschfeld.com/crowbar
 
 Wiki Pages for Newbies:
 
-* [[Glossary for Chef Ruby Newbies.]]
+* [[Glossary for Chef Ruby Newbies]]
