@@ -1,5 +1,3 @@
-**This is a work in progress!**
-
 ## Roadmap voting on Facebook
 http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
