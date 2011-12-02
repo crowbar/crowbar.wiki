@@ -1,12 +1,14 @@
-I found getting started with Crowbar a bit challenging as a sysadmin, since I am unfamiliar with Chef and Ruby and a lot of the naming in the ruby community is brand, not functionally, focused.
+I found [[Getting Started (Newbie Guide)]] with Crowbar a bit challenging as a sysadmin, since I am unfamiliar with Chef and Ruby and a lot of the naming in the ruby community is brand, not functionally, focused.
+
+_Please add to this page as you discover new terms_
 
 ### Deployment Architecture
-* Admin Node – Node which the Crowbar/Chef servers run on
-* node – A machine that has not been allocated and does not have a “Personality” associated to it 
-* Compute Node – Has a Nova Compute Personality, runs the Hypervisor
-* Controller Node – Has the Nova-Controller/Keystone/… personality
+* **Node **– A machine that has not been allocated and does not have a “Personality” associated to it 
+* **Admin Node** – Node which the Crowbar/Chef servers run on
+* **Compute Node** – Has a Nova Compute Personality, runs the Hypervisor
+* **Controller Node** – Has the Nova-Controller/Keystone/… personality
    * Controller Nodes – can be one or many (ie  Keystone Controller, Swift-Proxy Controller, MySQL Controller,…)
-* Swift-Proxy Node – Has the swift-proxy personality
+* **Swift-Proxy Node** – Has the swift-proxy personality
 
 ### Crowbar Install Items
 * Crowbar Installer –  Program to that is a virtual machine used to tftp a raw node that will take the Personality of the Admin Node
