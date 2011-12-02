@@ -6,7 +6,7 @@ The code and documentation is distributed under the Apache 2 license ([[http://w
 * For questions, please use the Crowbar listserv ([[https://lists.us.dell.com/mailman/listinfo/crowbar]]).
 * For installation instructions, please see here: https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
 * You might find the user's guide helpful in understanding the bigger picture. See pdf document [https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf here]
-* What coming next?  Check the [[Roadmap]] page.
+* What's coming next?  Check the [[Roadmap]] page.
 
 NOTE: CROWBAR 1.2 is now in Beta
 
