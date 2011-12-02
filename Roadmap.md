@@ -4,12 +4,18 @@
 Road map voting: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
 ## Current Objective: 
-We are working towards the 1.2 release. 
+We are working towards the 1.2 release that supports OpenStack Diablo
 
-## Sprints
+## Releases & Sprints (reverse chronological order)
 
-### v1.2
-That release is focused on supporting OpenStack but includes enhancements for upgrades, Hadoop, and additional OS support.
+### v1.2: 
+That release is focused on supporting OpenStack Diablo but includes enhancements for upgrades, Hadoop, and additional OS support.
 
-* [[Sprint 111201]]: v1.2 Release Finalization
-* [[Sprint 111111]]: v1.2 Release Candidate w/ OpenStack Diablo Final
+* [[Sprint 111201]]: Release Finalization
+* [[Sprint 111111]]: Release Candidate w/ OpenStack Diablo Final
+
+### v1.1: Hadoop Release
+The release (never officially tagged) added RHEL capabilities that were needed for the Dell | Cloudera Apache Hadoop solution.  The majority of that work was open sourced 11/29/11. 
+
+### v1.0: OpenStack Cactus
+The release was created to support OpenStack Cactus (Crowbar was integrated into it)
