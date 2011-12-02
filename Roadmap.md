@@ -1,7 +1,7 @@
 **This is a work in progress!**
 
-## Roadmap
-Road map voting: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
+## Roadmap voting on Facebook
+http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
 ## Current Objective: 
 We are working towards the 1.2 release that supports OpenStack Diablo
