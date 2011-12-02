@@ -8,8 +8,8 @@ We are working towards the 1.2 release that supports OpenStack Diablo
 
 ## Releases & Sprints (reverse chronological order)
 
-### v1.2: 
-That release is focused on supporting OpenStack Diablo but includes enhancements for upgrades, Hadoop, and additional OS support.
+### v1.2: OpenStack Diablo 
+That release is focused on supporting OpenStack Diablo but includes enhancements for upgrades, Hadoop, and additional OS support.  At this point, Crowbar is a stand alone product.
 
 * [[Sprint 111201]]: Release Finalization
 * [[Sprint 111111]]: Release Candidate w/ OpenStack Diablo Final
