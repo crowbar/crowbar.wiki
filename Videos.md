@@ -18,6 +18,7 @@ Configuration
 Development Topics
 ------------------
 * Creating Barclamps: http://www.youtube.com/watch?v=vSazhFcXd4k
+* Install Barclamps from TARs: http://youtu.be/Bd06NUkwqek
 * Dev Tricks: http://www.youtube.com/watch?v=6ZYoikaMQrs
 
 Legacy Videos
