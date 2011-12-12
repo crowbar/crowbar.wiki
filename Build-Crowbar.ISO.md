@@ -12,7 +12,7 @@ Notes:
 
 I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
 
-Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7!
+Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
 
 ## Build Crowbar (first build takes a while because components must be cached)
 
