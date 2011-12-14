@@ -51,11 +51,11 @@ Nova has 5 networking modes.  They are described in the following table.
 
 **Operations**
 
-The Nova barclamp assumes that there is a functioning MySQL, Keystone, and Glance instance.  [[Nova][http://docs.openstack.org/diablo/openstack-compute/admin/content/]] has a admin guide.  The Nova barclamp does minimal setup and uses the keystone default users for initial access.  The barlcamp also assumes that the [[Nova Dashboard Barclamp]] will be used to customize the deployment.
+The Nova barclamp assumes that there is a functioning MySQL, Keystone, and Glance instance.  The Nova barclamp does minimal setup and uses the keystone default users for initial access.  The barlcamp also assumes that the [[Nova Dashboard Barclamp]] will be used to customize the deployment.
 
 **Useful Commands and Information**
 
-See the [[Guide][[http://docs.openstack.org/diablo/openstack-compute/admin/content/]] or the Nova Dashboard.
+See the Nova guide at [[http://docs.openstack.org/diablo/openstack-compute/admin/content/]] or the Nova Dashboard.
 
 **Limitations and/or Futures**
 
