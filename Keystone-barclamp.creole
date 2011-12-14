@@ -33,7 +33,7 @@ The barclamp has the following parameters:
 | admin/password | crowbar | Password for the admin user | 
 | admin/token-expiration | "2015-02-5T00:00" | Date stamp of future time to time out the token |
 
-Once the users is created, the Nova Dashboard or command line need to be used to modify the entry.
+Once the users are created, the Nova Dashboard or command line need to be used to modify the entry.
 
 == Operations
 
