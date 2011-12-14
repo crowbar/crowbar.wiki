@@ -4,7 +4,7 @@ See all, [[Barclamp List]]
 
 == Overview
 
-The Network barclamp provides two functions for the system. The first is a common role to instantiate network interfaces on the crowbar managed systems. The other function is address pool management.
+The Nova barclamp provides two functions for the system. The first is a common role to instantiate network interfaces on the crowbar managed systems. The other function is address pool management.
 
 == Roles
 
