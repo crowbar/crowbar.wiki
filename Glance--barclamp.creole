@@ -65,10 +65,9 @@ Database - Parameters
 | SQLite Connection String | sqlite:////var/lib/glance/glance.sqlite | String for sqlite database access |
 
 
-
 == Operations
 
-
+The registry and API services run as a long-lived process.  The other sub-services are launched from cron to do their jobs.
 
 == Useful Commands and Information
 
