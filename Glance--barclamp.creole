@@ -21,123 +21,49 @@ The barclamp provides a single glance cookbook. The cookbook is used for glance 
 The barclamp has the following parameters:
 
 | **Name** | **Default** | **Description** |
-| start_up_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
+| Working Directory | /var/lib/glance | Glance's operation home directory |
+| PID Directory | /var/run/glance | Location of Glance's PID files |
+| Notification Strategy | Noop | Unsupported in Crowbar notification system.  Other strategies will one day be available. |
+| Backing Type | file | Tells Glance where to put the images.  **file** places images in the **Image Store Directory**.  **swift** uses Swift.  Swift is untested. |
+| Image Store Directory | /var/lib/glance/images | Location of images when backing type is **file** |
 
-Working Directory
+Swift Parameters (Not tested)
+| **Name** | **Default** | **Description** |
+| Glance Swift Container | glance | String name of the container glance should use to store image |
+| Swift Authentication URL | 127.0.0.1:8080/v1.0 | Connection String to access swift auth/proxy |
+| Create Container | false | Automatically create the container for glance |
+| Glance Swift User | glance | The default user for glance to use to access Swift |
+| Glance Swift Key | glance | The password of the default user to access Swift |
+| Use Keystone | true or false | The value is set based upon the prescence of an existing Keystone entry |
+| Keystone Instance | String name of proposal | The Keystone instance to use |
+| Use Syslog | false | Should glance log to syslog? |
 
-PID Directory
+Scrubber, Reaper, Pruner, Prefetcher, API, and Registry all have the common parameters.
+| **Name** | **Default** | **Description** |
+| Log File | /var/log/glance/XXX.log | The log file for that service. XXX is the name of the sub-service |
+| Config File | /etc/glance/glance-XXX.conf | The configuration file for glance.  XXX is the name of the sub-service. |
+| Debug | false | Should the service run in debug mode |
+| Verbose | true | should the service run in loud mode |
 
-Notification Strategy
+API and Registry have extra parameters
+| **Name** | **Default** | **Description** |
+| Bind to All Addresses | true | Bind address to 0.0.0.0 instead of the public address |
+| Access Port | API: 9292 Registry: 9191 | The port the service should run on |
 
-Backing Type
+Caching - Glance can cache images
+| **Name** | **Default** | **Description** |
+| Enable Caching | false | Should caching be turned on |
+| Directory | /var/lib/glance/image-cache | Where are the images cached |
+| Grace Period | 3600 | Timeout for accessing the image | 
+| Stall Timeout | 86400 | Timeout to wait for a stalled get request |
 
-Image Store Directory
+Database - Parameters
+| **Name** | **Default** | **Description** |
+| Database Type | MySQL or sqlite | Which type of database to use.  MySQL is selected if one is present. |
+| SQL Idle Timeout | 3600 | MySQL Idle time check |
+| MySQL Instance | String name of proposal | String name of proposal of a MySQL instance |
+| SQLite Connection String | sqlite:////var/lib/glance/glance.sqlite | String for sqlite database access |
 
-Swift
-
-Glance Swift Container
-
-Swift Authentication URL
-
-Create Container
-
-Glance Swift User
-
-Glance Swift Key
-
-Scrubber
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-Reaper
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-Pruner
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-Prefetcher
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-API
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-Bind to All Addresses
-
-Access Port
-
-Registry
-
-Log File
-
-Config File
-
-Debug
-
-Verbose
-
-Bind to All Addresses
-
-Access Port
-
-Caching
-
-Enable Caching
-
-Directory
-
-Grace Period
-
-Stall Timeout
-
-Database
-
-Database Type
-
-SQL Idle Timeout
-
-SQLite Connection String
-
-MySQL Instance
-
-Use Keystone
-
-Keystone Instance
-
-Use Syslog
 
 
 == Operations
