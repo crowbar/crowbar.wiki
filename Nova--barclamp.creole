@@ -33,6 +33,7 @@ The barclamp has the following parameters:
 | Number of Networks | 1 | The number of sub-networks to split the **nova-fixed** network into from the network barclamp |
 | Network Size | 256 | The number of addresses in a single network |
 
+Notes:
 # The system will build a list of barclamps and present them in the UI.  The field is the string name of the instance.
 # The **Number of Networks** times the **Network Size** should equal the total address space specified by **nova-fixed** in the Network barclamp. 
 
