@@ -33,8 +33,8 @@ The barclamp has the following parameters:
 | Number of Networks | 1 | The number of sub-networks to split the **nova-fixed** network into from the network barclamp |
 | Network Size | 256 | The number of addresses in a single network |
 
-**1** - The system will build a list of barclamps and present them in the UI.  The field is the string name of the instance.
-**2** - The **Number of Networks** times the **Network Size** should equal the total address space specified by **nova-fixed** in the Network barclamp. 
+# The system will build a list of barclamps and present them in the UI.  The field is the string name of the instance.
+# The **Number of Networks** times the **Network Size** should equal the total address space specified by **nova-fixed** in the Network barclamp. 
 
 Nova gives you the option to specify one of two hypervisors.  **kvm** is used for real hardware and will take advantage of hardware acceleration.  If Crowbar is running in virtual machines, Nova can still be used, but the **qemu** hypervisor will need to be used.
 
