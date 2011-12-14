@@ -30,16 +30,16 @@ The barclamp has the following parameters:
 | server_root_password | Random String | Dynamically created password for root access. |
 
 
-**Operations**
+== Operations
 
 Upon application of the proposal, the passwords are dynamically created for the accounts if they do not exist.  The system will make sure that the server is created first.
 
 
-**Useful Commands and Information**
+== Useful Commands and Information
 
 
 
-**Limitations and/or Futures**
+== Limitations and/or Futures
 
 A pending commit allows for backed up databases and storing it. 
 
