@@ -15,8 +15,11 @@ Background on Barclamps, see: [[http://robhirschfeld.com/2011/07/25/crowbar-modu
 | [[BIOS Barclamp]] | PowerEdge C series: Dell License component. Cannot be included in open source release at this time. | Not public |
 | [[Ganglia  Barclamp]] | Optional: a common Ganglia service for the cluster that can be used by other barclamps | https://github.com/dellcloudedge/barclamp-ganglia |
 | [[Nagios  Barclamp]] | Optional : common monitoring service for the cluster that can be used by other barclamps | https://github.com/dellcloudedge/barclamp-nagios |
-| [[Nova  Barclamp]] | OpenStack: installs and configures the Openstack Nova (Cactus Release) component. It relies upon the network and glance barclamps for normal operation. | https://github.com/dellcloudedge/barclamp-nova |
-| [[Swift  Barclamp]] | OpenStack: part of Openstack (Cactus Release) , and provides a distributed blob storage | https://github.com/dellcloudedge/barclamp-swift |
-| [[Glance  Barclamp]] | OpenStack: Glance service (Cactus Release, Nova image management) for the cloud | https://github.com/dellcloudedge/barclamp-glance |
+| [[Mysql Barclamp]] | Optional : installs and configures a MySQL database | https://github.com/dellcloudedge/barclamp-mysql |
+| [[Nova  Barclamp]] | OpenStack: installs and configures the Openstack Nova (Diablo Release) component. It relies upon the network, glance, and keystone barclamps for normal operation. | https://github.com/dellcloudedge/barclamp-nova |
+| [[Swift  Barclamp]] | OpenStack: part of Openstack (Diablo Release) , and provides a distributed blob storage. | https://github.com/dellcloudedge/barclamp-swift |
+| [[Glance  Barclamp]] | OpenStack: Glance service (Diablo Release, Nova image management) for the cloud | https://github.com/dellcloudedge/barclamp-glance |
+| [[Keystone Barclamp]] | OpenStack: Keystone service (Diablo Release, Nova image management) for the cloud | https://github.com/dellcloudedge/barclamp-keystone |
+| [[Nova Dashboard Barclamp]] | OpenStack: Horizon service (Diablo Release, Nova/Swift/Glance UI) for the cloud | https://github.com/dellcloudedge/barclamp-nova_dashboard |
 | [[Test  Barclamp]] | provides a shell for writing tests against | https://github.com/dellcloudedge/barclamp-test |
 
