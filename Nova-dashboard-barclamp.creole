@@ -26,6 +26,7 @@ The barclamp has the following parameters:
 | keystone_instance | String name of the proposal | Instance of the Keystone barclamp to use |
 | sql_engine | mysql or sqlite | MySQL uses the instance specified in **mysql_instance**.  If no MySQL is present, it will default to a local sqlite database |
 | mysql_instance | String name of the proposal | Instance of the MySQL barclamp to use |
+| show_swift | false or true | Tells Dashboard to show swift components.  Defaults to false unless a swift proposal is detected. |
 
 == Operations
 
