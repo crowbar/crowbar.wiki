@@ -8,17 +8,17 @@ This barclamp deploys Openstack Swift.
 Here are a few quick notes about what's required:
 A few quick tidbits and a warning:
 
-1)	Swift storage nodes will use all available disks (other than the first one /dev/sda) on a node.  To install swift you need to have your storage nodes w/ at least 2 disks
-2)	Swift uses the ‘storage’ and ‘public’ networks. The proxy nodes communicate with the storage nodes over the  ‘storage’ network. By default it uses vlan 200. If this network is not functional, setup will fail
-3)	You need to have at least as many storage nodes as zones (the defaults are currently setup for easy testing w/ just 2 storage nodes)
-4)	The default disk <-> zone mapping is pretty rudimentary, and uses a simple round robin scheme… 
-5)	If you choose to use keystone authentication, you must first install keystone and its dependencies
-6)	Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
+1. Swift storage nodes will use all available disks (other than the first one /dev/sda) on a node.  To install swift you need to have your storage nodes w/ at least 2 disks
+1. Swift uses the ‘storage’ and ‘public’ networks. The proxy nodes communicate with the storage nodes over the  ‘storage’ network. By default it uses vlan 200. If this network is not functional, setup will fail
+1. You need to have at least as many storage nodes as zones (the defaults are currently setup for easy testing w/ just 2 storage nodes)
+1. The default disk <-> zone mapping is pretty rudimentary, and uses a simple round robin scheme… 
+1. If you choose to use keystone authentication, you must first install keystone and its dependencies
+1.Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
 
 Once you’ve ensured the above is ok, just create a proposal for swift, choose your nodes and have at it ;)
 All that said, I’m chasing an issue where you need to run a few chef-client runs manually on the storage nodes, then the proxy nodes to get the deployment to a full working state. Should be fixed shortly.
 
-I’ll see what I can do about videos…
+
 
 
 == Roles
