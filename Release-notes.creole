@@ -33,6 +33,6 @@
 | Swift | Swift with multiple proxies breaks | Currently not supported by Swift recipes in Crowbar | Utilize single proxy | Not Fixed | 158 |
 | Swift | Not all swift ring parameters updated | Some are: # of replicas, # of zones.  While some should never been updated (e.g. cluster hash) all ring parameters should allow dynamic modifications.  | Note that manual changes to the ring do take effect. | Not Fixed | 622 |
 | Nova | Nova failed to install with specific config | Network proposal -> Nova fixed = 192.168.123.0 as a subnet and 255.255.255.0 as a mask.  Nova proposal -> num_networks =2 and network_size = 256  | The size of nova_fixed in the network proposal must be the same size as the nova proposal (num * size). | Not Fixed | 482 |
-| Nova | euca2ools not installed by default on fresh nova deploy | I had to manually install euca2ools to try to query and manipulate images and VMs via the command line. | Use alternative methods to achieve the same capabilities: • Dashboard
-• Nova-manage commands | Not Fixed | 518 |
+| Nova | euca2ools not installed by default on fresh nova deploy | I had to manually install euca2ools to try to query and manipulate images and VMs via the command line. | Use alternative methods to achieve the same capabilities: * Dashboard 
+* Nova-manage commands | Not Fixed | 518 |
 | Nova | IP address reported by knife search node 'roles:nova-multi-controller' is not constant | After running the command at different the IP address of the node that knife is reporting has changed.  I would expect it to remain the same. | Chef manages the ipAddress node information as it sees fit.  To get consistent results, use the node[crowbar][network] information for each one of the networks the node has interfaces on.  | Not Fixed | 516 |
