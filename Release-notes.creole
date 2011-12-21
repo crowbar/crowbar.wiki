@@ -31,8 +31,4 @@
 | Install | Long machine names cause failures | Long machine names cause failures related to chef-search| Use reasonably short domain names (10 characters or less)  | Not Fixed | 626 |
 | Swift | Swift does not always start after inital proposal commit. Memcachd is not starting up | Occurs occasionally after the system is first installed. This only occurs during inital instal. | Reboot the Swift Proxy node. The installation will continue sucessfully | Not Fixed | 24 |
 | Swift | Swift with multiple proxies breaks | Currently not supported by Swift recipes in Crowbar | Utilize single proxy | Not Fixed | 158 |
-| Swift | Not all swift ring parameters updated | Some are:
-* # of replicas
-* # of zones
-While some should never been updated (e.g. cluster hash) all ring parameters should allow dynamic modifications.
- | Note that manual changes to the ring do take effect. | Not Fixed | 622 |
+| Swift | Not all swift ring parameters updated | Some are: # of replicas, # of zones.  While some should never been updated (e.g. cluster hash) all ring parameters should allow dynamic modifications.  | Note that manual changes to the ring do take effect. | Not Fixed | 622 |
