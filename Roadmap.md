@@ -1,12 +1,12 @@
-# Roadmap voting on Facebook
-http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
+## Current Status
 
-# Current Objective: 
-We are working towards the 1.2 release that supports OpenStack Diablo
+* Head: 1.3 release (unstable!)
+* Stable: v1.2 tag (isos on http://crowbar.zehicle.com)
+* Roadmap voting on Facebook: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
 # Releases & Sprints (reverse chronological order)
 
-## v1.3: Crowbar Expansions
+## v1.3 [DEV PHASE, UNSTABLE]: Crowbar Expansions
 We are continuing to vet ideas for this release.  Top feature candidates include:
 
 * updating core OS (Ubuntu 11.x, RHEL 6.x)
