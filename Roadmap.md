@@ -28,6 +28,7 @@ This release is focused on supporting OpenStack Diablo but includes enhancements
 * Proposal queue and ordering
 * New UI states for nodes & barclamps (led spinner!)
 * Install includes self-testing
+* Service monitoring (bluepill)
 
 ### Sprints
 * [[Sprint 111215]]: Release 1.2
