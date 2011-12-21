@@ -16,7 +16,7 @@ We are continuing to vet ideas for this release.  Top feature candidates include
 
 ## v1.2 [LATEST STABLE]: OpenStack Diablo 
 
-**Tag: v1.2**
+Tag: **v1.2** and [[Release-notes]]
 
 This release is focused on supporting OpenStack Diablo but includes enhancements for upgrades, Hadoop, and additional OS support.  At this point, Crowbar is a stand alone product.
 
