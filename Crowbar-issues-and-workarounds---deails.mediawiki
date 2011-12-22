@@ -11,7 +11,8 @@ Two options:
 
 To increase max field size (all on the admin node)
 *  edit 
-   ** on ubuntu: /var/lib/chef/solr/conf/solrconfig.xml 
+   ** on ubuntu: /var/lib/chef/solr/conf/solrconfig.xml
+ 
    ** on redhat: /var/chef/solr/conf/solrconfig.xml
 * find the field maxFieldLength and change the value to 200000
 * repeat for both occurances
