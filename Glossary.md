@@ -22,7 +22,7 @@ and the set of machines to deploy the different roles onto.
 ### Crowbar UI & Chef Items
 * **barclamp** - ???
 * **proposal** - A combination of a barclamp and configuration which can be deployed on a Node as a role. 
-* **role** - an instance of a proposal that is active on a server.
+* **role** - an instance of a proposal that is active on a node.
 * **[chef](http://www.opscode.com/chef/)** - an automated configuration management platform.
 * **[cookbook](http://wiki.opscode.com/display/chef/Cookbooks)** - a collection of chef recipes which deploy a software stack or technology. It is the unit of distribution for chef.
 * **[recipe](http://wiki.opscode.com/display/chef/Recipes)** - a group of chef scripts (written in Chef/Ruby) and templates used by chef to deploy a unit of functionality.
