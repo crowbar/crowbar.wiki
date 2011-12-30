@@ -3,12 +3,12 @@ I found [[Getting Started (Newbie Guide)]] with Crowbar a bit challenging as a s
 _Please add to this page as you discover new terms_
 
 ### Deployment Architecture
-* **Node** – A machine that has not been allocated and does not have a “Personality” associated to it. (Is personality correct, or is proposal more accurate in the diction of crowbar?)
+* **Node** – A server which is managed by Crowbar.
 * **Admin Node** – Node which the Crowbar/Chef servers run on
-* **Compute Node** – a node which has an [OpenStack Compute (Nova)](http://openstack.org/projects/compute/) Personality.
-* **Controller Node** – Has the Nova-Controller/Keystone/… personality
+* **Compute Node** – a node which has an [OpenStack Compute (Nova)](http://openstack.org/projects/compute/) Role.
+* **Controller Node** – Has the Nova-Controller/Keystone/… Role
    * Controller Nodes – can be one or many (ie  Keystone Controller, Swift-Proxy Controller, MySQL Controller,…)
-* **Swift-Proxy Node** – Has the swift-proxy personality
+* **Swift-Proxy Node** – Has the swift-proxy role
 
 ### Crowbar Install Items
 * Crowbar Installer –  Program to that is a virtual machine used to tftp a raw node that will take the Personality of the Admin Node ( this is unclear, the grammar is poor and should be corrected)
@@ -20,7 +20,9 @@ and the set of machines to deploy the different roles onto.
 * **[rainbows](http://rainbows.rubyforge.org/)** - a ruby web/application server
 
 ### Crowbar UI & Chef Items
-* **proposal** - A crowbar construct which provides configuration for the deployment of a cluster. 
+* **barclamp** - ???
+* **proposal** - A combination of a barclamp and configuration which can be deployed on a Node as a role. 
+* **role** - an instance of a proposal that is active on a server.
 * **[chef](http://www.opscode.com/chef/)** - an automated configuration management platform.
 * **[cookbook](http://wiki.opscode.com/display/chef/Cookbooks)** - a collection of chef recipes which deploy a software stack or technology. It is the unit of distribution for chef.
 * **[recipe](http://wiki.opscode.com/display/chef/Recipes)** - a group of chef scripts (written in Chef/Ruby) and templates used by chef to deploy a unit of functionality.
