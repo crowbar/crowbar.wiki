@@ -15,6 +15,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
 * [[Getting-Started-(Newbie-Guide)]]
 * [[Videos]]
+* Installing and [[Running Crowbar in VirtualBox VMs]]
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [[Roadmap]]
