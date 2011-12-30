@@ -18,6 +18,10 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
 * [[Roadmap]]
 
+## Downloads
+
+* [Rob Hirschfeld's Builds](http://crowbar.zehicle.com)
+
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
