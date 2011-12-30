@@ -10,12 +10,13 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ## Documentation
 
-* [Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf)
-* [Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf)
+* [Dell Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf)
+* [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf)
 * [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
 * [[Getting-Started-(Newbie-Guide)]]
 * [[Videos]]
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
+* [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [[Roadmap]]
 
 ## Downloads
