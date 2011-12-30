@@ -1,5 +1,7 @@
 # Build the Crowbar ISO Instructions
 
+[[https://github.com/dellcloudedge/crowbar/blob/master/README.build]]
+
 _Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache_
 
 Notes:
@@ -9,8 +11,10 @@ Notes:
 * build_crowbar.sh uses associative arrays, which bash got in version 4.
 * lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
+* Build ''requires'' a component known as "sledgehammer" that is a CentOS based image for discovery.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer tar]] for details.
+* Build process has been tested on Ubuntu 10.10
 
-I’m putting build ISOs and Sledgehammer TARs on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
+Build ISOs and Sledgehammer TARs are available on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
 
 Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
 
