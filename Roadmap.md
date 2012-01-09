@@ -14,6 +14,9 @@ We are continuing to vet ideas for this release.  Top feature candidates include
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * upgrade & patching 
 
+### Sprints
+* [[Sprint 120105]]: Evaluation & Design
+
 ## v1.2 [LATEST STABLE]: OpenStack Diablo 
 
 Tag: **v1.2** and [[Release-notes]]
