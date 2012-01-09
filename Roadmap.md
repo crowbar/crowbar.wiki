@@ -14,6 +14,7 @@ We are continuing to vet ideas for this release.  Top feature candidates include
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * upgrade & patching 
 * Focus on Cloudera Hadoop Integration (instead of effort on Hadoop barclamps)
+* Ability to connect Crowbar admin server to external networks
 
 ### Sprints
 * [[Sprint 120105]]: Evaluation & Design
