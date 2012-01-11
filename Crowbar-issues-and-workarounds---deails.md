@@ -10,13 +10,13 @@ Two options:
 1. increase the index field size (see below)
 
 To increase max field size (all on the admin node):
-    * edit
-        + on ubuntu: /var/lib/chef/solr/conf/solrconfig.xml
-        + on redhat: /var/chef/solr/conf/solrconfig.xml
-    * find the field maxFieldLength and change the value to 200000
-    * repeat for both occurances
-    * restart chef-solr. On mesa 1.2 issue: bluepill chef-server restart chef-solr
-    * rebuild the index by issuing the following: knife index rebuild
+* edit
+    * on ubuntu: /var/lib/chef/solr/conf/solrconfig.xml
+    * on redhat: /var/chef/solr/conf/solrconfig.xml
+* find the field maxFieldLength and change the value to 200000
+* repeat for both occurances
+* restart chef-solr. On mesa 1.2 issue: bluepill chef-server restart chef-solr
+* rebuild the index by issuing the following: knife index rebuild
 
 ## 635 - rabbitmq is restarted
 
