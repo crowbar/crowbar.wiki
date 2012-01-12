@@ -14,6 +14,7 @@ Applications
 Configuration
 -------------
 * Changing Default Networking: http://www.youtube.com/watch?v=G5YEuipVJz8
+* Using Alias & Group feature in 1.3: http://youtu.be/_DG5RXSF96A
 
 Development Topics
 ------------------
