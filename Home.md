@@ -6,7 +6,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ## News 
 
-* CROWBAR 1.2 is now in Beta
+* CROWBAR 1.2 is released.   1.3 is _unstable_
 
 ## Documentation
 
