@@ -38,15 +38,15 @@ The interface map is used to generate a normalized list of interface.  On some s
 
 The map is really a list of maps.  The list is processed in order.  The first matching map is used to enumerate the interfaces.
 
-The map contains a pattern and a list of strings presenting the buses.  The pattern is a regex string that will be compared to the systems product name as returned by dmidecode.  The example below makes sure that the 4 loms on a PowerEdge R610 are the first ones listed.  If a bus is not listed or a map is not found, the current network order is used.
+The map contains a pattern and a list of strings presenting the buses.  The pattern is a regex string that will be compared to the systems product name as returned by dmidecode.  The example below makes sure that the 4 loms on a PowerEdge R610 are the first ones listed.  If a bus is not listed or a map is not found, the current network order is used.  The bus order is the path listed in the PCI for that device as derived from the /sys/class/net/<device> files.
 
 {{{
       "interface_map": [
         {
           "pattern": "PowerEdge R610",
           "bus_order": [
-            "/0/100/1",
-            "/0/100/3"
+            "0000:00/0000:00:01",
+            "0000:00/0000:00:03"
           ]
         },
 }}}
