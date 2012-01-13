@@ -1,0 +1,1 @@
+![Visio CrowbarOpenStackNetworking.png](https://mach.com.au/files/CrowbarOpenStackNetworking.png)
