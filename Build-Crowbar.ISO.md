@@ -35,7 +35,7 @@ Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build 
 1. git checkout –b openstack-os-build origin/openstack-os-build
 1. git submodule init
 1. git submodule update
-1. ./build_crowbar
+1. ./build_crowbar.sh
 1. ls *.iso
 
 ### Variations
