@@ -2,6 +2,7 @@ This page details the options of the barclamp required ** Crowbar.yml** file
 
 ##  Barclamp section (required)
 > barclamp:
+>
 >   name: name of your barclamp (required, do not use space or hyphens) 
 >
 >   display: pretty name of your barclamp [optional for now]
