@@ -18,6 +18,7 @@ We are continuing to vet ideas for this release.  Top feature candidates include
 
 ### Sprints
 * [[Sprint 120105]]: Evaluation & Design
+* [[Sprint 120119]]: Implementation Begins
 
 ## v1.2 [LATEST STABLE]: OpenStack Diablo 
 
