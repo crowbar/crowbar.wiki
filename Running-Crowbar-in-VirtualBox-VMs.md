@@ -1,6 +1,12 @@
 This page details how Crowbar can be installed and run within VirtualBox. 
 
-_Note, currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
+_Note: currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
+
+_Note: If you find your client vm coming up with an IP on the 192.168.56.0/24 network, you'll need to disable the dhcpserver that virtualbox has set up on your hostonly network - it responds faster than the crowbar dhcpserver and hence the client can never finish it's config, and will never get discovered.  Remove with something like_:
+
+```
+VBoxManage dhcpserver remove --netname HostInterfaceNetworking-vboxnet0
+```
 
 ## The Main Prerequisites
 * The Openstack Crowbar ISO - **NOTE: Store this ISO in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.** - http://crowbar.zehicle.com/openstack111014.iso 
