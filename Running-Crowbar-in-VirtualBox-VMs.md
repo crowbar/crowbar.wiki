@@ -125,7 +125,7 @@ VBoxManage storagectl 'crowbar_client' --name "IDE Controller" --add ide --contr
 VBoxManage storagectl 'crowbar_client' --name "SATA Controller" --add sata --controller IntelAHCI --sataportcount 1 --hostiocache off
 
 # Create an empty Fixed-size 8GB Hard Drive VDI
-VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_client/crowbar_client.vdi --size 2048 --variant Fixed
+VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_client/crowbar_client.vdi --size 8192 --variant Fixed
 
 # Configure the settings for the crowbar_client VM
 VBoxManage modifyvm 'crowbar_client' --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on
