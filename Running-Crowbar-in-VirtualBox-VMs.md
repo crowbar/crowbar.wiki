@@ -9,7 +9,7 @@ VBoxManage dhcpserver remove --netname HostInterfaceNetworking-vboxnet0
 ```
 
 ## The Main Prerequisites
-* The Openstack Crowbar ISO - **NOTE: Store this ISO in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.** - http://crowbar.zehicle.com/openstack111014.iso 
+* The Openstack Crowbar ISO - **NOTE: Store this ISO in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.** - http://crowbar.zehicle.com/openstack111219.iso
 * VirtualBox for OS X - http://download.virtualbox.org/virtualbox/4.1.4/VirtualBox-4.1.4-74291-OSX.dmg
 
 ## Configure Three Host-Only Networks in VirtualBox
