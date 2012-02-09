@@ -23,3 +23,4 @@ Wiki Pages for Newbies:
 External Wiki Pages for Newbies
 
 * [Understanding Flat Network](http://wiki.openstack.org/UnderstandingFlatNetworking)
+* Dell Getting Started White Paper - http://content.dell.com/us/en/corp/d/corporate~corp-comm~en/Documents~CloudTrainingInABox_Final.pdf.aspx
