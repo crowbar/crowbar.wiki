@@ -11,7 +11,7 @@ Notes:
 * build_crowbar.sh uses associative arrays, which bash got in version 4.
 * lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
-* Build ''requires'' a component known as "sledgehammer" that is a CentOS based image for discovery.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer tar]] for details.
+* Build ''requires'' a component known as "sledgehammer" that is a CentOS based image for discovery that is expected to be in the "../crowbar-sledgehammer/bin" directory.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer tar]] for details.
 * Build process has been tested on Ubuntu 10.10
 
 Build ISOs and Sledgehammer TARs are available on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
