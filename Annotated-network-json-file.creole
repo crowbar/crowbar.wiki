@@ -34,11 +34,11 @@ The start_up_delay defines the number of seconds (30 by default) that the system
 
 ==== Interface Maps
 
-The interface map is used to generate a normalized list of interface.  On some systems, the interfaces don't always enumerate the way we think they should.  This usually happens with added ethernet adapters.  The crowbar ohai plug using the output from **lshw** to determine what bus an adapter is on.  With that information and these maps, the system generates a mapping of physical interfaces to logical interfaces that the system will use for conduits.  
+The interface map is used to generate a normalized list of interface.  On some systems, the interfaces don't always enumerate the way we think they should.  This usually happens with added ethernet adapters.  The crowbar ohai plug uses the /sys/class/net files to determine bus of each adapter.  With that information and these maps, the system generates a mapping of physical interfaces to logical interfaces that the system will use for conduits.  
 
 The map is really a list of maps.  The list is processed in order.  The first matching map is used to enumerate the interfaces.
 
-The map contains a pattern and a list of strings presenting the buses.  The pattern is a regex string that will be compared to the systems product name as returned by dmidecode.  The example below makes sure that the 4 loms on a PowerEdge R610 are the first ones listed.  If a bus is not listed or a map is not found, the current network order is used.  The bus order is the path listed in the PCI for that device as derived from the /sys/class/net/<device> files.
+The map contains a pattern and a list of strings presenting the buses.  The pattern is a regex string that will be compared to the systems product name as returned by dmidecode.  The example below makes sure that the 4 loms on a PowerEdge R610 are the first ones listed.  If a bus is not listed or a map is not found, the current network order is used.  The bus order is the path listed in the PCI for that device as derived from the /sys/class/net/<device> files.  Depending upon operating system (redhat and ubuntu are different), this is either the contents of the /sys/class/net/<device>/device file or the path specified by the symbolic link of /sys/class/net/<device>.  
 
 {{{
       "interface_map": [
