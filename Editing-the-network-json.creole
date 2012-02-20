@@ -45,6 +45,8 @@ To validate address, you can run:
 
 You should then have your system setup with a public IP. From the admin section above, you could do "admin switch" instead of "public host", and the IP allocated will be from the switch range of the admin network.
 
+Making changes like this may require you to reboot your machine, especially if a bond was used.
+
 To edit the DNS or NTP time server, please modify the DNS and NTP Barclamps.
 
 == How to add an external interface for access to the admin node
