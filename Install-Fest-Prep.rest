@@ -9,7 +9,7 @@ Target and scope
 * All are welcomed, for all OS's Config mgmt systems and idioms.
 * deploy Essex-4 milestone:
    - Keystone light switch over (integ into glance, nova, swift & horizon)
-   - Nova updates
+   - Nova updates, and API extension support
    - Quantum, in some basic mode, at a minimum with:
      + Basic VLAN plugin (no OpenVSwitch)
      + multi machine deployment
@@ -24,6 +24,14 @@ Target and scope
    - Install from Tarball ? PPA?
 
 
+
+----
+Prep work and assumed knowledge
+----
+
+The intent of this get together is to have a high bandwidth integration session, aimed at getting as many issues and  problems resolved. It is not meant as a tutorial or gentle intro (think 300 level class).
+To be effective, pick 
+
 ----
 Resources
 ----
@@ -37,6 +45,20 @@ Release notes for Essex: http://wiki.openstack.org/ReleaseNotes/Essex
 Nova compute API extensions: https://github.com/openstack/nova/tree/master/nova/api/openstack/compute/contrib
 
 Canonical's Jenkins build machine: https://jenkins.qa.ubuntu.com/view/Precise%20OpenStack%20Testing/
+
+Devstack install script: http://devstack.org/stack.sh.html
+
+
+
+
+++++++
+Quantum
+++++++
+
+Quantum wiki: http://wiki.openstack.org/Quantum and github, with a great set of references: https://github.com/openstack/quantum
+
+Linux bridge plugin: http://wiki.openstack.org/Quantum-Linux-Bridge-Plugin 
+   and the excellent readme: https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge
 
 +++++
 Crowbar
@@ -53,4 +75,3 @@ Openstack with chef: http://wiki.opscode.com/display/chef/Deploying+OpenStack+wi
 Chef basics: http://wiki.opscode.com/display/chef/Chef+Basics
 
 Just enough ruby for chef: http://wiki.opscode.com/display/chef/Just+Enough+Ruby+for+Chef
-
