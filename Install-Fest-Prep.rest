@@ -1,0 +1,56 @@
+=====
+Essex install fest
+=====
+
+----------------
+Target and scope 
+----------------
+* Get deployers in the  community on the same channel, and work together to resolve deployment issues 
+* All are welcomed, for all OS's Config mgmt systems and idioms.
+* deploy Essex-4 milestone:
+   - Keystone light switch over (integ into glance, nova, swift & horizon)
+   - Nova updates
+   - Quantum, in some basic mode, at a minimum with:
+     + Basic VLAN plugin (no OpenVSwitch)
+     + multi machine deployment
+
+* My team's primary focus would be around using chef cookbooks that can be stand alone or integrated into bigger solution
+
+
+* Packages to use. Options include:
+   - Ubuntu is putting out Precise and Oneric Packages
+   - RCB is putting out packages for Oneric
+   - Fedora? Redhat? Others?
+   - Install from Tarball ? PPA?
+
+
+----
+Resources
+----
+
++++++
+Essex resources
++++++
+
+Release notes for Essex: http://wiki.openstack.org/ReleaseNotes/Essex
+
+Nova compute API extensions: https://github.com/openstack/nova/tree/master/nova/api/openstack/compute/contrib
+
+Canonical's Jenkins build machine: https://jenkins.qa.ubuntu.com/view/Precise%20OpenStack%20Testing/
+
++++++
+Crowbar
++++++
+Crowbar Wiki / Github https://github.com/dellcloudedge/crowbar/wiki/
+
+Robs blog  http://robhirschfeld.com/tag/crowbar/
+
++++++
+Chef
++++++
+Openstack with chef: http://wiki.opscode.com/display/chef/Deploying+OpenStack+with+Chef
+
+Chef basics: http://wiki.opscode.com/display/chef/Chef+Basics
+
+Just enough ruby for chef: http://wiki.opscode.com/display/chef/Just+Enough+Ruby+for+Chef
+
