@@ -3,6 +3,12 @@ Essex install fest
 =====
 
 ----------------
+Getting in touch
+----------------
+skype - ping dellcrowbar and we'll pull you into the group chat
+irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
+
+----------------
 Target and scope 
 ----------------
 * Get deployers in the  community on the same channel, and work together to resolve deployment issues 
