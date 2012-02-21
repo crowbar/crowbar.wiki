@@ -6,6 +6,7 @@ Essex install fest
 Getting in touch
 ----------------
 skype - ping dellcrowbar and we'll pull you into the group chat
+
 irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
 
 ----------------
