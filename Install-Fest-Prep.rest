@@ -64,10 +64,9 @@ Devstack install script: http://devstack.org/stack.sh.html
 Quantum
 ++++++
 
-Quantum wiki: http://wiki.openstack.org/Quantum and github, with a great set of references: https://github.com/openstack/quantum
+Quantum wiki http://wiki.openstack.org/Quantum and github, with a great set of references: https://github.com/openstack/quantum
 
-Linux bridge plugin: http://wiki.openstack.org/Quantum-Linux-Bridge-Plugin 
-   and the excellent readme: https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge
+Linux bridge plugin http://wiki.openstack.org/Quantum-Linux-Bridge-Plugin  and the excellent readme: https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge
 
 +++++
 Crowbar
