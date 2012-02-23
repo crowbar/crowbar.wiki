@@ -19,7 +19,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [[Videos]]
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
-* [[Roadmap]]
+* [[Roadmap]] (and [[Release-notes]])
 * [[Tipps and Tricks ]]
 * [[How to contribute]]
 
