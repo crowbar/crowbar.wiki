@@ -38,22 +38,28 @@ Prep work and assumed knowledge
 
 The intent of this get together is to have a high bandwidth integration session, aimed at getting as many issues and  problems resolved. It is not meant as a tutorial or gentle intro (think 300 level class).
 To be effective, before the actual day of:
+
 * pick a deployment technology (puppet, Chef, devStack, devStackPY)
-** get to know the tweaks required to deploy a multi-node environment using this technology
+
+  * get to know the tweaks required to deploy a multi-node environment using this technology
+
 * pick an area of openstack to focus on, and get familiar with it
-   - read the code, and the docs 
-   - play with it
-   - love it
+
+  * read the code, and the docs 
+  * play with it
+  * love it
 
 ++++
 What will you need
 ++++
 
 The focus of this effort is on multi-host deployments - so you would need to either:
+
 * have a 3 node (ideally isolated) hardware based setup
 * have a virtual environment (VMware, VirtualBox etc) that is capable of running:
-** at least 3 nodes, with 1GB memory each 
-** flexible networking configuration
+
+  * at least 3 nodes, with 1GB memory each 
+  * flexible networking configuration
 
 
 
