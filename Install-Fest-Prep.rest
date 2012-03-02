@@ -12,6 +12,15 @@ skype - ping dellcrowbar with the word "barclamp" and we'll pull you into the "O
 irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
 
 ----------------
+Participants
+----------------
+
+* Name | Company | Github | Skype | Twitter | Location 
+* Rob Hirschfeld | Dell | CloudEdge | DellCrowbar | @Zehicle | Austin (TechRanch) 
+* Andi Abes | Dell | 
+* Greg Althaus | Dell | 
+
+----------------
 Target and scope 
 ----------------
 * Get deployers in the  community on the same channel, and work together to resolve deployment issues 
