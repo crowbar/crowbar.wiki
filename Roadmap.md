@@ -23,8 +23,8 @@
 * TBD [[Sprint 120412]]: QA / Hardening
 * TBD [[Sprint 120329]]: Feature Complete
 * TBD [[Sprint 120315]]: Feature Freeze
-* [[Sprint 120301]]: OpenStack Essex & Cloudera Manager Barclamps
-* [[Sprint 120202]]:
+* [[Sprint 120301]]: OpenStack Essex, Ubuntu 12.04 & Cloudera Manager Barclamps
+* [[Sprint 120202]]: Development Focused (12g servers, RHEL 6.2, Cloudera)
 * [[Sprint 120105]]: Evaluation & Design
 * [[Sprint 120119]]: Implementation Begins
 
