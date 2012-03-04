@@ -10,7 +10,7 @@
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
 
-## v1.3 [BETA PHASE]: Crowbar Expansions
+## v1.3 [BETA PHASE]: OpenStack Essex, Cloudera 3.7 & Crowbar Expansions
 * updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
 * architecture design to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * upgrade & patching 
