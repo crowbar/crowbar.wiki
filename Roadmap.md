@@ -8,6 +8,7 @@
 ## v1.4 [CONCEPTUAL PHASE]
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
+* [[Barclamp Wish List]]
 
 ## v1.3 [BETA PHASE]: Crowbar Expansions
 * updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
@@ -23,6 +24,7 @@
 * TBD [[Sprint 120329]]: Feature Complete
 * TBD [[Sprint 120315]]: Feature Freeze
 * [[Sprint 120301]]: OpenStack Essex & Cloudera Manager Barclamps
+* [[Sprint 120202]]:
 * [[Sprint 120105]]: Evaluation & Design
 * [[Sprint 120119]]: Implementation Begins
 
