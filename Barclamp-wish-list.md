@@ -1,5 +1,6 @@
+Note: if you want or are working on a barclamp, please update!
 
-Note: if you want or are working on a barclamp, please update!:
+Some of these items also appear on the Crowbar [[Roadmap]]
 
 ### Active Development List
 * CloudFoundry (https://github.com/cloudedge/barclamp-cloudfoundry) work originally integrated in a Crowbar 1.0 branch to be pulled out into a 1.3 version barclamp.  Dell India is investigating.
