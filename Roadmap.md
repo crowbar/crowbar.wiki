@@ -1,22 +1,28 @@
 ## Current Status
-
-* Head: 1.3 release (unstable!)
+* Head: 1.3 release (beta!)
 * Stable: v1.2 tag (isos on http://crowbar.zehicle.com)
 * Roadmap voting on Facebook: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
 # Releases & Sprints (reverse chronological order)
 
-## v1.3 [DEV PHASE, UNSTABLE]: Crowbar Expansions
-We are continuing to vet ideas for this release.  Top feature candidates include:
-
-* updating core OS (Ubuntu 11.x, RHEL 6.x)
+## v1.4 [CONCEPTUAL PHASE]
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
+
+## v1.3 [BETA PHASE]: Crowbar Expansions
+* updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
+* architecture design to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * upgrade & patching 
-* Focus on Cloudera Hadoop Integration (instead of effort on Hadoop barclamps)
+* Focus on Cloudera Hadoop Integration (barclamp-cloudera is an alternative approach to the Hadoop barclamps)
 * Ability to connect Crowbar admin server to external networks
+* Network Visualization views
+* Barclamp Import (beginning steps for upgrades)
 
 ### Sprints
+* TBD [[Sprint 120412]]: QA / Hardening
+* TBD [[Sprint 120329]]: Feature Complete
+* TBD [[Sprint 120315]]: Feature Freeze
+* [[Sprint 120301]]: OpenStack Essex & Cloudera Manager Barclamps
 * [[Sprint 120105]]: Evaluation & Design
 * [[Sprint 120119]]: Implementation Begins
 
