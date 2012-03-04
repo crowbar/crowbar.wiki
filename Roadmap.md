@@ -19,6 +19,8 @@
 * Network Visualization views
 * Barclamp Import (beginning steps for upgrades)
 
+Note: in 1.3 we are laying the foundations for gated check-ins using the dev tool scripts (dev.sh).   We are doing internal testing on the tool now but you can review the code.  In the next sprints, we will publish tips to install and build using the new dev tool process.  Consequently, you will see members of the Dell Crowbar team submitting pull requests rather than simply pushing code directly to trunk.
+
 ### Sprints
 * TBD [[Sprint 120412]]: QA / Hardening
 * TBD [[Sprint 120329]]: Feature Complete
