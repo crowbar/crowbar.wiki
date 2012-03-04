@@ -1,4 +1,3 @@
-## Barclamp Wish List 
 
 Note: if you want or are working on a barclamp, please update!:
 
