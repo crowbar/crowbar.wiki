@@ -7,7 +7,7 @@ NOTE: This page will be updated frequently up to and during 3/8.
 ----------------
 Getting in touch
 ----------------
-skype - ping dellcrowbar with the word "barclamp" and we'll pull you into the "OpenStack Essex" group chat
+skype - ping dellcrowbar with the word "essex barclamp" and we'll pull you into the "OpenStack Essex" group chat
 
 irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
 
