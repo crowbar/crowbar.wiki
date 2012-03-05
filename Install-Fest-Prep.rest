@@ -15,6 +15,11 @@ irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
 Participants
 ----------------
 
+Please RSVP if you plan to be at a physical location (so we can order food):
+* Austin http://www.meetup.com/OpenStack-Austin/ 
+* Boston http://www.meetup.com/OpenStack-Boston/
+* Others?  Please volunteer!
+
 +------------------+-------------+------------+-------------------+-----------------+--------------------+
 | Name             | Company     | Github     | Skype             | Twitter         |  Location          |
 +==================+=============+============+===================+=================+====================+ 
