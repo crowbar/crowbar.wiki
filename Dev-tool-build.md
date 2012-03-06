@@ -6,7 +6,7 @@ As of 3/6, THESE ARE UNDER DEVELOPMENT!! PLEASE VERIFY AND UPDATE
 
 A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
 
-Steps:
+### Steps:
 
 1. make sure that your build server's public key is registered with your Github account
 1. sudo apt-get update
@@ -21,4 +21,4 @@ Steps:
    1. ./dev fetch
    1. ./dev switch [release name, likely "development"]
    1. ./dev checkout [branch, likely "master"]
-   1. 
+   1. ./dev build --release development --branch master --os ubuntu-11.10
