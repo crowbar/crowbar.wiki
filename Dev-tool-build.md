@@ -8,8 +8,11 @@ Pre-requisites:
 
 * A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
 * The sledgehammer.tar in the "../crowbar-sledgehammer/bin" directory. This TFTPboot image does not change often and is not part of the normal build steps. See [[Build Sledgehammer tar]] for details.
+* It is important to use the dev tool for managing branches & releases because it:
+   * takes care of synchronization with all the barclamp submodules
+   * builds nested tags with the release information
 
-### Steps:
+### Build Steps:
 
 1. make sure that your build server's public key is registered with your Github account
 1. sudo apt-get update
@@ -23,7 +26,25 @@ Pre-requisites:
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
    1. ./dev fetch
-   1. ./dev switch [release name such as "essex-hack", default is "development"]
-   1. ./dev checkout [branch such as "master", default is "master"]
+   1. ./dev switch essex-hack
+      1. you can see all the releases with ./dev releases
+      1. default is development
+   1. ./dev checkout master
+      1. you can see all the branches with git branch -a
+      1. default is master
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
+
+### Coding Steps
+
+We recommend you consult the ./dev command line help
+
+1. ./dev backup
+   1. makes a copy into your personal forks (if you did not have any, you do now!)
+1. ./dev sync
+1. commit your code
+   1. git add
+   1. git commit
+1. ./dev is_clean
+1. ./dev pull-requests-prep
+   1. it will give you instructions on next steps to automatically submit a push request on ALL impacted barclamps
