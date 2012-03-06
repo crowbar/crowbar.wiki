@@ -4,7 +4,10 @@ If you are planning to write code for Crowbar core or develop a barclamp, we hig
 
 **As of 3/6, THESE ARE UNDER DEVELOPMENT!! PLEASE VERIFY AND UPDATE**
 
-A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
+Pre-requisites:
+
+* A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
+* The sledgehammer.tar in the "../crowbar-sledgehammer/bin" directory. This TFTPboot image does not change often and is not part of the normal build steps. See [[Build Sledgehammer tar]] for details.
 
 ### Steps:
 
