@@ -19,11 +19,11 @@ Pre-requisites:
 1. in the ~/crowbar directory
    1. ./dev setup
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
-   1. if this is a new system, set your user information as directed 
+   1. optional, if this is a new system, set your user information as directed 
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
    1. ./dev fetch
-   1. ./dev switch [release name, likely "development"]
-   1. ./dev checkout [branch, likely "master"]
-   1. ./dev build --os ubuntu-11.10
+   1. ./dev switch [release name such as "essex-hack", default is "development"]
+   1. ./dev checkout [branch such as "master", default is "master"]
+   1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
