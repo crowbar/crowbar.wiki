@@ -1,5 +1,7 @@
 # Build the Crowbar ISO Instructions
 
+If you are planning to be **CROWBAR DEVELOPER**, please follow the [[Dev Tool Build]] instructions!  It requires that you have a github account.
+
 [[https://github.com/dellcloudedge/crowbar/blob/master/README.build]]
 
 _Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache_
