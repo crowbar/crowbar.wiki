@@ -11,6 +11,17 @@ skype - ping dellcrowbar with the word "essex barclamp" and we'll pull you into 
 
 irc.freenode.net - #crowbar (or webchat.freenode.net if IRC is blocked for you)
 
+
+We will have sessions at the top of every hour (recorded and posted).  The sessions will have 5 minutes of coordination and then dig into different topics.  The tentative order is:
+
+* 10 EST (9 C/7 P) - Setup Install Environment
+* 11 EST Kickoff & DevStack
+* 12 EST Keystone & Nova
+* 1 EST Quantum
+* 2 EST Chef
+* 3 EST Crowbar
+
+
 ----------------
 Participants
 ----------------
