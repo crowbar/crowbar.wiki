@@ -36,9 +36,10 @@ Pre-requisites:
    1.  populate your build cache. There are a few methods, depending on conditions. See sections below.
    1. ln -s  /usr/share/debootstrap/scripts/gutsy  /usr/share/debootstrap/scripts/precise
       1. This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
+   1. sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
+      1. this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
-      1. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
 
 ### Building Barclamp TARs only
 
