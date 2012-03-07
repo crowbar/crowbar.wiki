@@ -21,6 +21,10 @@ We will have sessions at the top of every hour (recorded and posted).  The sessi
 * 2 EST Chef
 * 3 EST Crowbar
 
+------------
+Stuff To Do
+------------
+There a collection of open items on [[this page][https://github.com/dellcloudedge/crowbar/wiki/Hack-Coordination]]. Feel free to add your ideas and update status!
 
 ----------------
 Participants
