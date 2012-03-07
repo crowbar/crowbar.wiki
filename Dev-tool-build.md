@@ -35,6 +35,10 @@ Pre-requisites:
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
 
+### Building Barclamp TARs only
+
+If you only want barclamps for import (Utils\Import) then you should use the "--no-iso" flag with the build command.  Note that you must still provide an operating system!
+
 ### Coding Steps
 
 We recommend you consult the ./dev command line help
