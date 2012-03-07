@@ -36,6 +36,7 @@ Pre-requisites:
    1.  populate your build cache. There are a few methods, depending on conditions. See sections below.
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
+      1. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
 
 ### Building Barclamp TARs only
 
@@ -64,14 +65,15 @@ Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can 
 
 The sections below describe how to build your initial cache.
 
-#### From scratch
-   1. mkdir ~/.crowbar-build-cache
-   1. cd ~/.crowbar-build-cache
-   1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
-   1. tar -xzvf sledgehammer-tftpboot.tar.gz
+#### From (mostly) scratch
+   1. get Sledgehammer
+      1. mkdir ~/.crowbar-build-cache
+      1. cd ~/.crowbar-build-cache
+      1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
+      1. tar -xzvf sledgehammer-tftpboot.tar.gz
+   1. build. The build process will pull down what it needs from public repos.
 
+Note - this will include the install ISO for the target operating system
 
-#### From partial downloads
-
-#### From an ISO
+#### From an existing built ISO
 
