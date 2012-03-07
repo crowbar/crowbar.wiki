@@ -1,6 +1,5 @@
 ### [[Roadmap]]
-Previous [[Sprint 120105]]
-Next [[Sprint 120301]]
+Previous [[Sprint 120105]] > Next [[Sprint 120301 Plan]]
 
 ### Completed Items:
 
