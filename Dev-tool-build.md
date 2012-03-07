@@ -33,11 +33,7 @@ Pre-requisites:
       1. you can see all the branches with git branch -a
       1. default is master
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
-   1.  populate your build cache
-      1. mkdir ~/.crowbar-build-cache
-      1. cd ~/.crowbar-build-cache
-      1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
-      1. tar -xzvf sledgehammer-tftpboot.tar.gz
+   1.  populate your build cache. There are a few methods, depending on conditions. See sections below.
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
 
@@ -60,3 +56,22 @@ We recommend you consult the ./dev command line help
 1. ./dev is_clean
 1. ./dev pull-requests-prep
    1. it will give you instructions on next steps to automatically submit a push request on ALL impacted barclamps
+
+
+### Build your cache
+A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
+Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
+
+The sections below describe how to build your initial cache.
+
+#### From scratch
+   1. mkdir ~/.crowbar-build-cache
+   1. cd ~/.crowbar-build-cache
+   1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
+   1. tar -xzvf sledgehammer-tftpboot.tar.gz
+
+
+#### From partial downloads
+
+#### From an ISO
+
