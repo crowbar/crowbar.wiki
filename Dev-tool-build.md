@@ -39,6 +39,8 @@ Pre-requisites:
 
 If you only want barclamps for import (Utils\Import) then you should use the "--no-iso" flag with the build command.  Note that you must still provide an operating system!
 
+You can find the tars in ~/.crowbar-build-cache/ubuntu-12.04/build/dell/barclamps where the OS will match the one that you choose to target.
+
 ### Coding Steps
 
 We recommend you consult the ./dev command line help
