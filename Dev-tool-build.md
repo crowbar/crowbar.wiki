@@ -66,8 +66,6 @@ We recommend you consult the ./dev command line help
 A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
 
-The sections below describe how to build your initial cache.
-
 #### From (mostly) scratch
    1. get Sledgehammer
       1. mkdir ~/.crowbar-build-cache
@@ -78,5 +76,8 @@ The sections below describe how to build your initial cache.
 
 Note - this will include the install ISO for the target operating system
 
-#### From an existing built ISO
+#### Hackfest Face-2-Face
+
+So we don't saturate local internet links, we will have handy USB keys and other media with pre-generated caches and ISO images - So if you haven't had a chance to download the Internet to your local laptop, no worries.
+
 
