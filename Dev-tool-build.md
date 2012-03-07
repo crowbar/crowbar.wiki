@@ -16,7 +16,7 @@ Pre-requisites:
 
 1. make sure that your build server's public key is registered with your Github account
 1. sudo apt-get update
-1. sudo apt-get git ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
+1. sudo apt-get install git ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
 1. gem install json
 1. git clone git@github.com:dellcloudedge/crowbar.git
 1. in the ~/crowbar directory
