@@ -53,3 +53,10 @@ Xen....
    * XCP
    * XenServer
 
+
+
+++++++++++++++
+Drupal !?!?
+++++++++++++++
+
+http://wiki.openstack.org/web-cloud-management-system
