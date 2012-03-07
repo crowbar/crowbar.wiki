@@ -17,9 +17,10 @@ We will have sessions at the top of every hour (recorded and posted).  The sessi
 * 10 EST (9 C/7 P) - Setup Install Environment
 * 11 EST Kickoff & DevStack
 * 12 EST Keystone & Nova
-* 1 EST Quantum
+* 1 EST Crowbar
 * 2 EST Chef
-* 3 EST Crowbar
+* 3 EST Demo of where we are
+* 4 EST Quantum
 
 ------------
 Stuff To Do
