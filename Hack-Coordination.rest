@@ -1,6 +1,7 @@
 
+
 ---------------
-Stuff to do and stuff to fix
+Worklist and Ideas
 ---------------
 
 You've got your setup, and you'r chomping at the bit to get some hacking under your belt... now what? This is what this page is for. The idea is to update it during the day with things that work & things that bork.
