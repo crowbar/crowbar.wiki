@@ -1,0 +1,4 @@
+## Plan
+
+* OpenStack Essex
+* ..
