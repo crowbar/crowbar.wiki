@@ -33,6 +33,11 @@ Pre-requisites:
       1. you can see all the branches with git branch -a
       1. default is master
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
+   1.  populate your build cache
+      1. mkdir ~/.crowbar-build-cache
+      1. cd ~/.crowbar-build-cache
+      1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
+      1. tar -xzvf sledgehammer-tftpboot.tar.gz
    1. ./dev build --os ubuntu-12.04
       1. you can add --release development --branch master if you did not switch or checkout
 
