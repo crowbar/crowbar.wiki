@@ -1,0 +1,55 @@
+---------------
+Stuff to do and stuff to fix
+---------------
+
+You've got your setup, and you'r chomping at the bit to get some hacking under your belt... now what? This is what this page is for. The idea is to update it during the day with things that work & things that bork.
+
+There are 2 sections:
+  * reality-check - these are the bork.
+  * mountains ahead - pick some cool new feature capability or idea to pull in.
+
+
+Feel free to add (and especially update).
+
+---------------------
+Reality check.
+---------------------
+If it works for you update the status.
+   * keystone
+      + nova
+      + glance
+      + swift
+      + quantum
+   * Dashboard
+     + keystone
+     + Nova
+     + glance
+     + swift
+     + quantum
+   
+   * Nova
+     + kvm
+     + lxc
+
+
+--------------
+Mountains
+--------------
+
+++++++++++++++
+Quantum
+++++++++++++++
+
+   * Basic Vlan
+   * OpneVSwitch Integration
+   * Melange
+   * Networking mode - DHCP
+   * Networking mode - injected
+
+++++++++++++++
+Xen....
+++++++++++++++
+
+   * XCP
+   * XenServer
+
