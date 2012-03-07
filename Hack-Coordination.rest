@@ -1,3 +1,4 @@
+
 ---------------
 Stuff to do and stuff to fix
 ---------------
@@ -47,16 +48,33 @@ Quantum
    * Networking mode - injected
 
 ++++++++++++++
-Xen....
+Nova enhancements
 ++++++++++++++
 
    * XCP
    * XenServer
+   * LXC
+   * Nova volume
 
 
+++++++++++++++
+Swift
+++++++++++++++
+
+   * Slogging / Metering info: http://wiki.openstack.org/development/swift/slogging
+   * Swift Informant: https://github.com/pandemicsyn/swift-informant
+
+
+++++++++++++++
+Crowbar
+++++++++++++++
+   * HA mySQL / DRDB
+   * Duplicate Server - make a new server like another (e.g. add to all relevant proposals)
+   * Decomission server
 
 ++++++++++++++
 Drupal !?!?
 ++++++++++++++
+Cross-Cloud portal: http://wiki.openstack.org/web-cloud-management-system
 
-http://wiki.openstack.org/web-cloud-management-system
+
