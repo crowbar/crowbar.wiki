@@ -5,6 +5,8 @@ Essex install fest on March 8th.
 NOTE: This page will be updated frequently up to and during 3/8.
 
 We're using live meeting to share screens: https://meet.dell.com/andi_abes/31T6F2FQ
+Audio on 866-335-5847  ID # 7016850829#  (international at bottom of page)
+
 ----------------
 Getting in touch
 ----------------
@@ -173,3 +175,39 @@ Openstack with chef: http://wiki.opscode.com/display/chef/Deploying+OpenStack+wi
 Chef basics: http://wiki.opscode.com/display/chef/Chef+Basics
 
 Just enough ruby for chef: http://wiki.opscode.com/display/chef/Just+Enough+Ruby+for+Chef
+
+*****
+Audio Call in
+*****
+
+Australia	1800-177-609
+Canada	(+) 1-866-3355-847
+China	800-858-0756
+India	1800-425-3101
+Japan	0800-919-3355
+Korea	080-857-0117
+Malaysia	1800-881-497
+Mexico	001-866-335-5820
+New Zealand	0800-452-256
+Russia	8800-555-0094
+Singapore	1800-395-7977
+Taiwan	0800-666-553
+USA	866-335-5847
+From within DELL dial: 	DELL101 (335-5101) 
+Chairperson passcode: 	7780792369 then # 
+Participant passcode: 	7422357231 then #
+
+
+Country	Dial-in Number		Country	Dial-in Number
+Argentina	(+) 54-11-4515-7898	 	Kuwait	(+) 965-2225-7010
+Australia	(+) 61-2-8972-5288	 	Luxembourg	(+) 352-2-630-4702
+Austria	(+) 820-2405-3026	 	Malaysia (KL)	(+) 6-03-8310-2888
+Belgium	(+) 32-2-481-9000	 	Malaysia (Penang)	(+) 6-04-633-6688
+Brazil (Hortolandia)	(+) 55-19-2118-4700	 	Mexico	(+) 52-55-5081-4217
+Brazil (Porto Alegre)	(+) 55-51-3274-4099	 	Morocco	(+) 212-522-509-708
+Canada	(+) 1-416-758-2140	 	Netherlands	(+) 31-20-674-5700
+Chile	(+) 56-2-685-6965	 	Norway	(+) 47-6-711-6849
+China (National)	400-886-5778	 	Panama	(+) 507-211-6860
+China (Shanghai)	(+) 86-21-2203-2998	 	Philippines	(+) 632-792-1999 
+China (Xiamen)	(+) 86-59-2818-5588	 	Poland	(+) 48-22-579-5719
+Colombia	(+) 57-1-524-0995	 	Portugal	(+) 351-21-423-6116
