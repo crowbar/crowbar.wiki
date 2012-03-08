@@ -33,6 +33,16 @@ If it works for you update the status.
      + kvm
      + lxc
 
+------
+Issues
+------
+This is a list of things to be aware.  Add and update as you find them.
+   * Admin install stops (sometimes) complaining about swap partition not found.
+      + WORKAROUND: Press enter (once or twice) to retry the operation.  It succeeds from there.
+   * After installation missing login prompt (admin and non-admin node)
+      + WORKAROUND: Press Alt-F1 to get to login screen
+      + Seems that Ubuntu 12.04 may have changed default screen after boot.
+      + This may be VMWare-based systems only.
 
 --------------
 Mountains
