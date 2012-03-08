@@ -51,7 +51,7 @@ Quantum
 ++++++++++++++
 Nova enhancements
 ++++++++++++++
-
+See Hypervisor selection page here: http://docs.openstack.org/trunk/openstack-compute/admin/content/hypervisor-configuration-basics.html
    * XCP
    * XenServer
    * LXC
@@ -77,5 +77,4 @@ Crowbar
 Drupal !?!?
 ++++++++++++++
 Cross-Cloud portal: http://wiki.openstack.org/web-cloud-management-system
-
 
