@@ -7,9 +7,9 @@ NOTE: This page will be updated frequently up to and during 3/8.
 We're using live meeting to share screens: https://meet.dell.com/andi_abes/31T6F2FQ
 Audio on 866-335-5847  ID # 7016850829#  (international at bottom of page)
 
-----------------
+-----------------
 Catch-up?  Videos
----------------
+-----------------
 
 * Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
 * Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
