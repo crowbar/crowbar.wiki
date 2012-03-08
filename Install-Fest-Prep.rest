@@ -8,6 +8,14 @@ We're using live meeting to share screens: https://meet.dell.com/andi_abes/31T6F
 Audio on 866-335-5847  ID # 7016850829#  (international at bottom of page)
 
 ----------------
+Catch-up?  Videos
+---------------
+
+* Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
+* Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
+* What is a Barclamp? http://youtu.be/Ef1LU5RZDDs
+
+----------------
 Getting in touch
 ----------------
 skype - ping dellcrowbar with the word "essex barclamp" and we'll pull you into the "OpenStack Essex" group chat
