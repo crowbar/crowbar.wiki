@@ -11,7 +11,7 @@ Catch-up?  Videos
 * Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
 * Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
 * What is a Barclamp? http://youtu.be/Ef1LU5RZDDs
-* Using Crowbar Dev Tool TBD
+* Using Crowbar Dev Tool http://youtu.be/9B-rLVy4DKU
 * Building Crowbar for different operating systems TBD
 * Quantum by Nicira Dave Lapsley http://youtu.be/LlBodutEMXU
 * OpenStack Knife Chef by Matt Ray http://youtu.be/SX3rnN7HEE4
