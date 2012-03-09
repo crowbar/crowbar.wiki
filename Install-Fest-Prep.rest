@@ -14,7 +14,7 @@ Catch-up?  Videos
 * Using Crowbar Dev Tool TBD
 * Building Crowbar for different operating systems TBD
 * Quantum by Nicira Dave Lapsley http://youtu.be/LlBodutEMXU
-* OpenStack Knife Chef by Matt Ray 
+* OpenStack Knife Chef by Matt Ray http://youtu.be/SX3rnN7HEE4
 * Wrap Up http://youtu.be/hdKBD2ZjmUo
 
 
