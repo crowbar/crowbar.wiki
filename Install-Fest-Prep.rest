@@ -11,9 +11,11 @@ Catch-up?  Videos
 * Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
 * Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
 * What is a Barclamp? http://youtu.be/Ef1LU5RZDDs
+* Quantum http://youtu.be/LlBodutEMXU
 * TBD...
 
-* Skype history at end of page...
+
+Note: Skype history at end of page...
 
 ----------------
 Getting in touch
