@@ -59,28 +59,30 @@ Example (using Swift):
 
 **Proposals:**
 
-   # crowbar swift proposal list 
-      # Output: Nothing or the name of the current proposals ie... default, Default, etc...
-   # crowbar swift proposal show Default &gt; swift_default.txt 
-      # Output: creates the file swift_default.txt with the settings that are currently ready for deployment
-      # Other things you can do with the file: 
-         # Edit the file and change parameters. Once done you will need to import or edit the proposal.
-   # crowbar swift proposal --file=swift_default.txt edit Default 
-      # Output: "Edited Default"
-   # Command: crowbar swift commit Default 
-      # Output: "Committed Default"
+   1. crowbar swift proposal list 
+      - Output: Nothing or the name of the current proposals ie... default, Default, etc...
+   2. crowbar swift proposal show Default &gt; swift_default.txt 
+      - Output: creates the file swift_default.txt with the settings that are currently ready for deployment
+      - Other things you can do with the file: 
+         + Edit the file and change parameters. Once done you will need to import or edit the proposal.
+   3. crowbar swift proposal --file=swift_default.txt edit Default 
+      - Output: "Edited Default"
+   4. Command: crowbar swift commit Default 
+      - Output: "Committed Default"
 
 **Working with the Running Config**
-   # crowbar swift list 
-      # List Current running configs
-   # crowbar swift show "Name" 
-      # Shows the config in question in stdout, you can use standard unix commands to send it to a file
-   # crowbar swift --file=file.txt edit "Name" 
-      # Edit and commits the current running config
-   # crowbar swift create default2 
-      # creates and commits a config using defaults
+
+   1. crowbar swift list 
+      - List Current running configs
+   2. crowbar swift show "Name" 
+      - Shows the config in question in stdout, you can use standard unix commands to send it to a file
+   3. crowbar swift --file=file.txt edit "Name" 
+      - Edit and commits the current running config
+   4. crowbar swift create default2 
+      - creates and commits a config using defaults
 
 **Usage: crowbar swift [options] <subcommands>**
+
 * --help or -h - help
 * --hostname <name or ip> or -n <name or ip> - specifies the destination server
 * --port <port> or -p <port> - specifies the destination server port
