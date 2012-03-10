@@ -21,7 +21,9 @@ The following node roles are defined:
 The shared barclamp command line library is all the is provided to interact with the barclamp.
 
 The following scripts are also provided.
+
 | **Script** | **Description** |
+|-------------|----------------|
 | crowbar | Master control script for the command line interface |
 | crowbar_crowbar | The actual control script for the crowbar barclamp |
 | crowbar_watch_status | Wrapper for script that watches the node state and node status |
@@ -32,12 +34,16 @@ The following scripts are also provided.
 **Parameters**
 
 The Crowbar Barclamp has a couple of list parameters.
+
 | **Name** | **Default** | **Description** |
+|----------|-------------|------------------|
 | instances | The starting barclamps using their default configurations | A map of barclamp names that reference a list of json files (default is special to mean to take the defaults) that represent starting barclamp instances to create |
 | users | A map of users - containing crowbar | This map defines the users allowed to access crowbar's UI and REST API. |
 
 The users map contains a map. The key is the user name and the rest of the required fields are:
+
 | *Name*  | *Description* |
+|---------|---------------|
 | password | Clear text password of the user |
 | description | A description of the user. |
 
@@ -51,7 +57,8 @@ When starting a barclamp, use the following steps.
 
 Example (using Swift):
 
-** Proposals:**
+**Proposals:**
+
    # crowbar swift proposal list 
       # Output: Nothing or the name of the current proposals ie... default, Default, etc...
    # crowbar swift proposal show Default &gt; swift_default.txt 
