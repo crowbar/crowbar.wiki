@@ -37,6 +37,7 @@ All that said, I’m chasing an issue where you need to run a few chef-client ru
 The barclamp has the following parameters:
 
 | **Name** | **Default** | **Description** |
+|----------|-------------|-----------------|
 | start_up_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
 
 
