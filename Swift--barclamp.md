@@ -13,7 +13,7 @@ A few quick tidbits and a warning:
 1. You need to have at least as many storage nodes as zones (the defaults are currently setup for easy testing w/ just 2 storage nodes)
 1. The default disk <-> zone mapping is pretty rudimentary, and uses a simple round robin scheme… 
 1. If you choose to use keystone authentication, you must first install keystone and its dependencies
-1.Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
+1. Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
 
 Once you’ve ensured the above is ok, just create a proposal for swift, choose your nodes and have at it ;)
 All that said, I’m chasing an issue where you need to run a few chef-client runs manually on the storage nodes, then the proxy nodes to get the deployment to a full working state. Should be fixed shortly.
