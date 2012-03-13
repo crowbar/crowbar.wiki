@@ -5,8 +5,12 @@ Essex install fest on March 8th.
 NOTE: This page will be updated frequently up to and during 3/8.
 
 -----------------
-Catch-up?  Videos
+Catch-up? 
 -----------------
+
+Rob Hirschfeld's Summary: http://wp.me/pF6d2-pi
+
+Videos:
 
 * Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
 * Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
@@ -192,6 +196,12 @@ Just enough ruby for chef: http://wiki.opscode.com/display/chef/Just+Enough+Ruby
 *****
 Skype IM History
 *****
+
+
+
+_Bleh, formatting on this stinks (it's ok in raw view).  Can someone clean it up???_
+
+
 
 [3/7/2012 11:57:17 PM] Rob Hirschfeld: If you are going to be participating in the OpenStack Essex deploy day then I suggest that you download the Ubuntu 12.04 base Crowbar ISO before the event (http://crowbar.zehicle.com).  
 
