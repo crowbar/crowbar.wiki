@@ -2,7 +2,7 @@ See all, [[Barclamp List]]
 
 //This is a Creole document//
 
-== Overview
+## Overview
 
 This barclamp deploys Openstack Swift.
 Here are a few quick notes about what's required:
@@ -21,18 +21,18 @@ All that said, I’m chasing an issue where you need to run a few chef-client ru
 
 
 
-== Roles
+## Roles
 
    * swift-proxy, swift-proxy-acct - The swift proxy. The -acct variant enables swauth account management api
    * swift-storage - a role which deploys the account, container and object servers on the system, using all the available disks
    * swift-ring-compute - only a single node should have this role. It's responsible for find all the disks in all swift-storage nodes and creating/updating the 3 rings for the cluster.
 
 
-== Scripts
+## Scripts
 
 
 
-== Parameters
+## Parameters
 
 The barclamp has the following parameters:
 
@@ -41,12 +41,12 @@ The barclamp has the following parameters:
 | start_up_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
 
 
-== Operations
+## Operations
 
 
-== Useful Commands and Information
+## Useful Commands and Information
 
 
 
-== Limitations and/or Futures
+## Limitations and/or Futures
 
