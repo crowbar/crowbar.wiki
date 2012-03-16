@@ -1,7 +1,3 @@
-============
-NOTICE: We are working on an OpenStack Essex Deploy Day on 3/8.  Details [[Install-Fest-Prep]]
-============
-
 ## What is Crowbar?
 
 Crowbar is a platform for server provisioning and deployment from bare metal. It provides server discovery, firmware upgrades, and operating system installation using PXE Boot. It deploys applications on top of functioning operating systems using chef. 
