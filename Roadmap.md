@@ -22,13 +22,13 @@
 Note: in 1.3 we are laying the foundations for gated check-ins using the dev tool scripts (dev.sh).   We are doing internal testing on the tool now but you can review the code.  In the next sprints, we will publish tips to install and build using the new dev tool process.  Consequently, you will see members of the Dell Crowbar team submitting pull requests rather than simply pushing code directly to trunk.
 
 ### Sprints
-* TBD [[Sprint 120412]]: QA / Hardening
-* TBD [[Sprint 120329]]: Feature Complete
-* TBD [[Sprint 120315]]: Feature Freeze
-* [[Sprint 120301]]: OpenStack Essex, Ubuntu 12.04 & Cloudera Manager Barclamps
-* [[Sprint 120202]]: Development Focused (12g servers, RHEL 6.2, Cloudera)
-* [[Sprint 120105]]: Evaluation & Design
-* [[Sprint 120119]]: Implementation Begins
+* TBD [[Sprint 120412 Plan]]: QA / Hardening
+* TBD [[Sprint 120329 Plan]]: Feature Complete
+* [[Sprint 120315 Plan]]: Feature Freeze
+* [[Sprint 120301 Plan]]: OpenStack Essex, Ubuntu 12.04 & Cloudera Manager Barclamps
+* [[Sprint 120202 Plan]]: Development Focused (12g servers, RHEL 6.2, Cloudera)
+* [[Sprint 120105 Plan]]: Evaluation & Design
+* [[Sprint 120119 Plan]]: Implementation Begins
 
 ## v1.2 [LATEST STABLE]: OpenStack Diablo 
 
