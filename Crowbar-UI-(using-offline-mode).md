@@ -1,6 +1,7 @@
 The Crowbar UI has an "offline" mode that can be used for testing and development when no Chef server is available as a back end.
 
 To activate this mode, you must:
+
 1. Set the =CHEF_ONLINE= configuration property to =false=
 1. Populate the db directory with the cache =json= files (we keep a zip with the cache files in the test directory)
 
