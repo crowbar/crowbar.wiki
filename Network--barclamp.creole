@@ -133,18 +133,21 @@ The API extension is as follows:
 | **Name** | **URL** | **Method** | **Description** |
 | Allocate IP | /crowbar/network/**<version>**/allocate_ip/**<barclamp-instance-name>** | PUT | Putting a json document will allocate an IP address to the node |
 | Enable Interface | /crowbar/network/**<version>**/enable_interface/**<barclamp-instance-name>** | PUT | Putting a json document will enable the interface for that network without an IP (unless one is already assigned). |
+| Deallocate IP | /crowbar/network/**<version>**/deallocate_ip/**<barclamp-instance-name>** | PUT | Putting a json document will deallocate an IP address from the node |
+| Disable Interface | /crowbar/network/**<version>**/disable_interface/**<barclamp-instance-name>** | PUT | Putting a json document will disable the interface for that network without an IP (unless one is already assigned). |
 
 The required JSON document for allocate_ip looks like this: 
 {{{
 {
   "name": "FQDN.node.net",
   "network": "name of network",
-  "range": "range inside of network to allocate from"
+  "range": "range inside of network to allocate from",
+  "suggestion": "Optional parameter providing a suggestion for the address as a string" 
 }
 }}}
 
 
-The required JSON document for enable_interface looks like this: 
+The required JSON document for enable_interface, disable_interface, and deallocate_ip looks like this: 
 {{{
 {
   "name": "FQDN.node.net",
