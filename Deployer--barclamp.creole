@@ -46,6 +46,7 @@ The Deployer Barclamp has a couple of parameters.
 | *Name* | *Default* | *Description* |
 | bios_map | A list of default setings for bios and raid for swift and nova | The map defines a list of patterns that would apply a configuration setting for bios and raid. |
 | use_allocate | true | A boolean value - true indicates that a pause should be injected after the discovered state to allow the admin to accept and allocate the node. |
+| ignore_address_suggestions | false | A boolean value - true indicates that a new address will be assigned the bmc during discovery phase. |
 
 The bios_map entries are maps with the following keys:
 | *Name*  | *Description* |
