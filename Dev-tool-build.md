@@ -2,8 +2,6 @@ The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barcla
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
 
-**As of 3/6, THESE ARE UNDER DEVELOPMENT!! PLEASE VERIFY AND UPDATE**
-
 Pre-requisites:
 
 * A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
@@ -47,6 +45,8 @@ If you only want barclamps for import (Utils\Import) then you should use the "--
 
 You can find the tars in ~/.crowbar-build-cache/ubuntu-12.04/build/dell/barclamps where the OS will match the one that you choose to target.
 
+See [[Packaging-Barclamps]] about building individual barclamps.
+
 ### Coding Steps
 
 We recommend you consult the ./dev command line help
@@ -75,9 +75,4 @@ Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can 
    1. build. The build process will pull down what it needs from public repos.
 
 Note - this will include the install ISO for the target operating system
-
-#### Hackfest Face-2-Face
-
-So we don't saturate local internet links, we will have handy USB keys and other media with pre-generated caches and ISO images - So if you haven't had a chance to download the Internet to your local laptop, no worries.
-
 
