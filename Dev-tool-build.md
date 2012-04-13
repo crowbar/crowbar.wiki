@@ -18,6 +18,7 @@ Pre-requisites:
 1. gem install json
 1. git clone git@github.com:dellcloudedge/crowbar.git
 1. in the ~/crowbar directory
+   1 Build Sledgehammer (./build_sledgehammer.sh)
    1. ./dev setup
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
    1. optional, if this is a new system, set your user information as directed 
