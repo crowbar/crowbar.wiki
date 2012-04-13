@@ -5,7 +5,6 @@ If you are planning to write code for Crowbar core or develop a barclamp, we hig
 Pre-requisites:
 
 * A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
-* The sledgehammer.tar in the "../crowbar-sledgehammer/bin" directory. This TFTPboot image does not change often and is not part of the normal build steps. See [[Build Sledgehammer tar]] for details.
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamp submodules
    * builds nested tags with the release information
@@ -18,7 +17,7 @@ Pre-requisites:
 1. gem install json
 1. git clone git@github.com:dellcloudedge/crowbar.git
 1. in the ~/crowbar directory
-   1 Build Sledgehammer (./build_sledgehammer.sh)
+   1 Build Sledgehammer (./build_sledgehammer.sh) - this does not change often and does not need to be repeated once it has been built.
    1. ./dev setup
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
    1. optional, if this is a new system, set your user information as directed 
