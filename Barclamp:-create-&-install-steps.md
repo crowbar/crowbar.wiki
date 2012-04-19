@@ -22,7 +22,7 @@ The following steps use the barclamp_model that included under /dell/opt and is 
 1.     Run the barclamp create script: /opt/dell/bin/barclamp_create.rb foo “Zehicle” /barclamps
    1.         “foo” is our barclamp name [required]
    1.         “Zehicle” is my company name for the copyright information [default is Dell]
-1.         “/barclamps” is the path where we are putting the barclamp [default is /opt/dell/barclamps]
+   1.         “/barclamps” is the path where we are putting the barclamp [default is /opt/dell/barclamps]
 1.         Result will be a populated barclamp. In this example: /barclamps/foo
 
 That’s it! If you want to plan ahead then you could use an initialized git repo as the target.
