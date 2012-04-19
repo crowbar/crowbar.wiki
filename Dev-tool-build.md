@@ -8,6 +8,7 @@ Pre-requisites:
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamp submodules
    * builds nested tags with the release information
+* A copy of CentOS 6.2 install DVD from bittorrent or your favortie CentOS mirror.  This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso).
 
 ### Build Steps:
 
