@@ -15,8 +15,9 @@ Pre-requisites:
 1. sudo apt-get update
 1. sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
 1. gem install json
-1. git clone git@github.com:dellcloudedge/crowbar.git
+1. git clone https://github.com/dellcloudedge/crowbar.git
 1. in the ~/crowbar directory
+   1. Read the readme now.
    1. Build Sledgehammer (./build_sledgehammer.sh) - this does not change often and does not need to be repeated once it has been built.
    1. ./dev setup
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
