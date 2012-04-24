@@ -21,7 +21,7 @@ Pre-requisites:
 1. git clone https://github.com/dellcloudedge/crowbar.git
 1. in the ~/crowbar directory
    1. Read the README.sledgehammer now.
-   1. Build Sledgehammer (./build_sledgehammer.sh) - this does not change often and does not need to be repeated once it has been built.
+   1. Build Sledgehammer (./build_sledgehammer.sh) - this does not change often and does not need to be repeated once it has been built. (See Alternate to building the Sledghammer below)
    1. ./dev setup
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
    1. optional, if this is a new system, set your user information as directed 
@@ -70,9 +70,9 @@ A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used t
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
 
 #### Altenate to building Sledgehammer
-      1. get Sledgehammer
-      1. mkdir ~/.crowbar-build-cache
-      1. cd ~/.crowbar-build-cache
-      1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
-      1. tar -xzvf sledgehammer-tftpboot.tar.gz
+   1. get Sledgehammer
+   1. mkdir ~/.crowbar-build-cache
+   1. cd ~/.crowbar-build-cache
+   1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
+   1. tar -xzvf sledgehammer-tftpboot.tar.gz
 
