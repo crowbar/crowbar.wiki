@@ -35,12 +35,11 @@ Pre-requisites:
       1. you can see all the branches with git branch -a
       1. default is master
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
-   1.  populate your build cache. There are a few methods, depending on conditions. See sections below.
    1. ln -s  /usr/share/debootstrap/scripts/gutsy  /usr/share/debootstrap/scripts/precise
       1. This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
    1. sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
       1. this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
-   1. ./dev build --os ubuntu-12.04
+   1. ./dev build --os ubuntu-12.04 (This will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time.)
       1. you can add --release development --branch master if you did not switch or checkout
 
 ### Building Barclamp TARs only
@@ -70,13 +69,10 @@ We recommend you consult the ./dev command line help
 A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
 
-#### From (mostly) scratch
-   1. get Sledgehammer
+#### Altenate to building Sledgehammer
+      1. get Sledgehammer
       1. mkdir ~/.crowbar-build-cache
       1. cd ~/.crowbar-build-cache
       1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
       1. tar -xzvf sledgehammer-tftpboot.tar.gz
-   1. build. The build process will pull down what it needs from public repos.
-
-Note - this will include the install ISO for the target operating system
 
