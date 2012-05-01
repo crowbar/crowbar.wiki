@@ -41,12 +41,42 @@ The barclamp has the following parameters:
 | start_up_delay | 30 | A number in seconds that the chef recipe should wait to let the networks settle. |
 
 
-## Operations
+## Testing it out
+
+This assumes you set up using swauth and left the admin password default (to `swauth`)
+
+    # create account a_test
+    swauth-add-account -K swauth -U '.super_admin' -A https://127.0.0.1:8080/auth/ a_test 
+    # in this account, create user test (password test)
+    swauth-add-user -K swauth -U '.super_admin' -A https://127.0.0.1:8080/auth/ -a a_test test test
+    # get authentication tokens for this user
+    curl -k -D o_hdr.txt -H "X-Auth-User: a_test:test" -H "X-Auth-Key: test" https://127.0.0.1:8080/auth/v1.0/
+
+The output of the last command will be something like: `{"storage": {"default": "local", "local": " https://192.168.124.131:8080/v1/AUTH_c0c05fb6-4d19-4b06-89d0-e58d7c325ed3" }`
+
+The file o_hdr.txt will be created to hold the returned HTTP headers, it should look like:
+
+    HTTP/1.1 200 OK
+    X-Storage-Url: https://192.168.124.131:8080/v1/AUTH_c0c05fb6-4d19-4b06-89d0-e58d7c325ed3 
+    X-Storage-Token: AUTH_tk287a53a7464d4efd9026b0c9ac97d4df
+    X-Auth-Token: AUTH_tk287a53a7464d4efd9026b0c9ac97d4df
+    Content-Length: 119
+    Date: Wed, 25 May 2011 21:15:07 GMT
+
+Using this information, you can continue:
+
+    # for your convenience, store the relevant information in variables (it'll be used in many commands):
+    # X-HTTP-Storage-URL: account specific URL. All subsequent actions will be directed at this base url
+    url=$(grep ^X-Storage-Url o_hdr.txt | cut -d ' ' -f2)
+    # X-Auth-Token: authentication token for this user. It must be included in all future requests.
+    token=$(grep ^X-Auth-Token o_hdr.txt | cut -d ' ' -f2)
+    # create container test_container (X-Auth-User header is in the format - account:user)
+    curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container -X PUT
+    # put a file into swift
+    curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file -X PUT -T /path/to/local.file
+    #read the file from swift
+    curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file
 
 
-## Useful Commands and Information
 
-
-
-## Limitations and/or Futures
 
