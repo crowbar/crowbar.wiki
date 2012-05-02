@@ -67,16 +67,15 @@ Using this information, you can continue:
 
     # for your convenience, store the relevant information in variables (it'll be used in many commands):
     # X-HTTP-Storage-URL: account specific URL. All subsequent actions will be directed at this base url
-    url=$(grep ^X-Storage-Url o_hdr.txt | cut -d ' ' -f2)
+    url=$(grep ^X-Storage-Url o_hdr.txt | cut -d ' ' -f2 | tr -d '\r')
     # X-Auth-Token: authentication token for this user. It must be included in all future requests.
-    token=$(grep ^X-Auth-Token o_hdr.txt | cut -d ' ' -f2)
+    token=$(grep ^X-Auth-Token o_hdr.txt | cut -d ' ' -f2 | tr -d '\r')
     # create container test_container (X-Auth-User header is in the format - account:user)
     curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container -X PUT
     # put a file into swift
     curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file -X PUT -T /path/to/local.file
     #read the file from swift
     curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file
-
 
 
 
