@@ -142,6 +142,46 @@ VBoxManage storageattach 'crowbar_client' --storagectl "SATA Controller" --port 
 VBoxManage startvm crowbar_client
 ```
 
+## Create a new VM for use as an Openstack Client Node
+
+this creates a numbered VM with 3 disks (all dynamically expanding as needed), /dev/sda a small system disk, /dev/sdb and /dev/sdc bigger disks which will automatically get correctly allocated by the swift barclamp.
+```
+#!/bin/bash
+if [ -z "$1" ]; then
+	echo "pass a number as \$1 (storage nodes are numbered, i.e. 1 and 2)"
+	exit 2
+fi
+name="crowbar_swift_$1"
+
+# Create and Register the VM with VirtualBox
+VBoxManage createvm --register --name "$name"
+
+# Configure the crowbar_client VM Storage Controllers
+VBoxManage storagectl "$name" --name "IDE Controller" --add ide --controller PIIX4 --hostiocache on
+VBoxManage storagectl "$name" --name "SATA Controller" --add sata --controller IntelAHCI --sataportcount 16 --hostiocache off
+
+# Create hard disks
+VBoxManage createhd --filename ~/VirtualBox\ VMs/"$name"/"$name-main.vdi" --size 5000
+VBoxManage createhd --filename ~/VirtualBox\ VMs/"$name"/"$name-stor0.vdi" --size 9000
+VBoxManage createhd --filename ~/VirtualBox\ VMs/"$name"/"$name-stor1.vdi" --size 9000
+
+# Configure the settings for the crowbar_client VM
+VBoxManage modifyvm "$name" --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on
+VBoxManage modifyvm "$name" --nic2 hostonly --hostonlyadapter2 vboxnet1 --nictype2 82545EM --cableconnected2 on
+VBoxManage modifyvm "$name" --memory 2048 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 net --boot2 disk --chipset piix3 --vram 16
+
+# Attach the bootable Openstack Crowbar ISO to the crowbar_client VM
+VBoxManage storageattach "$name" --storagectl "IDE Controller" --device 0 --port 0 --type dvddrive --medium emptydrive
+
+# Attach the hard drives to the crowbar_client VM
+VBoxManage storageattach "$name" --storagectl "SATA Controller" --port 0 --device 0 --type hdd --medium ~/VirtualBox\ VMs/"$name"/"$name-main.vdi"
+VBoxManage storageattach "$name" --storagectl "SATA Controller" --port 1 --device 0 --type hdd --medium ~/VirtualBox\ VMs/"$name"/"$name-stor0.vdi"
+VBoxManage storageattach "$name" --storagectl "SATA Controller" --port 2 --device 0 --type hdd --medium ~/VirtualBox\ VMs/"$name"/"$name-stor1.vdi"
+
+# Start the VM!
+VBoxManage startvm "$name"
+```
+
 ## Getting OpenStack Installed
 Following the process outlined at http://www.youtube.com/watch?v=5r0Dh-r3XZg
 
