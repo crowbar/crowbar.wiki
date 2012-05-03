@@ -45,6 +45,8 @@ The barclamp has the following parameters:
 
 This assumes you set up using swauth and left the admin password default (to `swauth`)
 
+    # prepare swauth (if you disabled SSL, the -A flag is not needed)
+    swauth-prep -K swauth -A https://127.0.0.1:8080/auth/
     # create account a_test
     swauth-add-account -K swauth -U '.super_admin' -A https://127.0.0.1:8080/auth/ a_test 
     # in this account, create user test (password test)
@@ -76,6 +78,5 @@ Using this information, you can continue:
     curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file -X PUT -T /path/to/local.file
     #read the file from swift
     curl -k -D - -H "X-Auth-Token: $token" -H "X-Auth-User: a_test:test" $url/test_container/file
-
 
 
