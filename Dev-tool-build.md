@@ -19,7 +19,7 @@ Pre-requisites:
 1. sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
 1. gem install json
 1. git clone https://github.com/dellcloudedge/crowbar.git
-   1. if you want to only build, you can use a read only clone: git clone git://github.com/dellcloudedge/crowbar.git
+   1. dev tool expects you to have a github account!  If you want read only, use the [[Build-Crowbar.ISO]] instructions.
 1. in the ~/crowbar directory
    1. Read the README.sledgehammer now.
    1. Build Sledgehammer (./build_sledgehammer.sh) - this does not change often and does not need to be repeated once it has been built. (See Alternate to building the Sledghammer below)
