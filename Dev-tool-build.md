@@ -5,14 +5,18 @@ If you are planning to write code for Crowbar core or develop a barclamp, we hig
 Pre-requisites:
 
 * A GitHub account (https://github.com/).  They are free for personal open source use.
-* A 40GB Ubuntu 11.10 server (VM ok) is recommended for this process!  
+* A 40GB Ubuntu 11.10 server (VM is ok) is recommended for this process!  
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamp submodules
    * builds nested tags with the release information
 * A copy of CentOS 6.2 install DVD from bittorrent or your favortie CentOS mirror.  
    * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
-   * This page uses Ubuntu 12.04 beta2 server x64 iso as the example
+   * This page uses Ubuntu 12.04 server x64 iso as the example
+* sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
+   * note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
+* sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
+   * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
 
 
 ### Build Steps:
@@ -40,10 +44,6 @@ Pre-requisites:
       1. you can see all the branches with git branch -a
       1. default is master
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
-   1. sudo ln -s  /usr/share/debootstrap/scripts/gutsy  /usr/share/debootstrap/scripts/precise
-      1. This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
-   1. sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
-      1. this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
    1. ./dev build --os ubuntu-12.04 --update-cache 
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
       1. you can add --release development --branch master if you did not switch or checkout
