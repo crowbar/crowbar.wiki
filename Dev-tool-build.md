@@ -49,6 +49,21 @@ If you are planning to write code for Crowbar core or develop a barclamp, we hig
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
       1. you can add --release development --branch master if you did not switch or checkout 
 
+### Special Notes for Using a Build VM
+If you are using VMware Worktation (or similar) then these extra tips will help you improve your build experience
+
+Tips:
+
+* VMware tools are not working on Ubuntu 12.04 at this time (5.5.2012) so use 11.10
+* To save space on your VM, you can use ISOs that are local to your host
+   * create a shared file location (e.g.: c:\isos) mounted to "isos"
+   * vi ~/.build-crowbar.conf
+   * add a reference to "ISO_LIBRARY=/mnt/hgfs/isos"
+* To make it easier to build VMs from the build ISO, have the build save it directory to your host's drive
+   * create a shared file location (e.g.: c:\temp\crowbar) mounted to "crowbar"
+   * vi ~/.build-crowbar.conf
+   * add a reference to "ISO_DEST=/mnt/hgfs/crowbar"
+
 ### Building Barclamp TARs only
 
 If you only want barclamps for import (Utils\Import) then you should use the "--no-iso" flag with the build command.  Note that you must still provide an operating system!
