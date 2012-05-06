@@ -35,8 +35,9 @@ Pre-requisites:
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
    1. ./dev fetch
-   1. ./build_sledgehammer.sh - this builds the "discovery image" called Sledgehammer.  It does not change often and does not need to be repeated once it has been built. (See Alternate to building the Sledghammer below)
-      1. Read the README.sledgehammer now.
+   1. ./build_sledgehammer.sh
+      1. this builds the "discovery image" called Sledgehammer.  
+      1. It does not change often and does not need to be repeated once it has been built.
    1. ./dev switch essex-hack
       1. you can see all the releases with ./dev releases
       1. default is development
@@ -46,7 +47,7 @@ Pre-requisites:
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
    1. ./dev build --os ubuntu-12.04 --update-cache 
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
-      1. you can add --release development --branch master if you did not switch or checkout
+      1. you can add --release development --branch master if you did not switch or checkout 
 
 ### Building Barclamp TARs only
 
