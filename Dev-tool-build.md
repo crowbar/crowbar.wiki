@@ -2,7 +2,7 @@ The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barcla
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
 
-Pre-requisites:
+### Pre-requisites:
 
 * A GitHub account (https://github.com/).  They are free for personal open source use.
 * A 40GB Ubuntu 11.10 server (VM is ok) is recommended for this process!  
