@@ -13,8 +13,8 @@ Notes:
 * build_crowbar.sh uses associative arrays, which bash got in version 4.
 * lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
-* Build ''requires'' a component known as "sledgehammer" that is a CentOS based image for discovery that is expected to be in the "../crowbar-sledgehammer/bin" directory.  This TFTPboot image does not change often and is not part of the normal build steps.  See [[Build Sledgehammer tar]] for details.
-* Build process has been tested on Ubuntu 10.10
+* Build includes a component known as "sledgehammer" that is a CentOS based image for discovery. If the build finds a pre-created image in "../crowbar-sledgehammer/bin" directory, it uses it. If it's not found, build_sledgehammer.sh is invoked to build it (this requires a Centos ISO to be available).  This TFTPboot image does not change often. See [[Build Sledgehammer tar]] for details.
+* Build process has been tested on Ubuntu 10.10 and Ubuntu 11.04
 
 Build ISOs and Sledgehammer TARs are available on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
 
@@ -26,19 +26,20 @@ Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build 
 1. apt-get install git build-essential debootstrap mkisofs binutils ruby curl
 1. git clone git://github.com/dellcloudedge/crowbar.git
 1. cd ~/crowbar
-1. git submodule init
-1. git submodule update
-1. ./build_crowbar.sh
+=switch to appropriate release and branch (see below)=
+1. ./dev build <OS> 
+1. wait a bit...
 1. ls *.iso
 
-## Build OpenStack (or any specialized) version of Crowbar
 
-1. cd ~/crowbar
-1. git checkout -b openstack-os-build origin/openstack-os-build
-1. git submodule init
-1. git submodule update
-1. ./build_crowbar.sh
-1. ls *.iso
+## Switching releases and branches.
+
+For full details about the dev tool, check the README [[https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow]]
+
+To see available releases: dev releases
+To switch to a given release (e.g. essex-hack): dev switch essex-hack
+To checkout out a particular branch for a specialized build (e.g, openstack-os-build) : dev checkout openstack-os-build
+
 
 ### Variations
 To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
