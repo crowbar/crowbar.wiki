@@ -26,7 +26,9 @@ Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build 
 1. apt-get install git build-essential debootstrap mkisofs binutils ruby curl
 1. git clone git://github.com/dellcloudedge/crowbar.git
 1. cd ~/crowbar
-=switch to appropriate release and branch (see below)=
+
+`switch to appropriate release and branch (see below)`
+
 1. ./dev build <OS> 
 1. wait a bit...
 1. ls *.iso
