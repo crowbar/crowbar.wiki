@@ -39,11 +39,14 @@ Note: these instructions are for Ubuntu-10.10, CentOS-5.7 & RHEL-5.7! The build 
 For full details about the dev tool, check the README [[https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow]]
 
 To see available releases: dev releases
+
 To switch to a given release (e.g. essex-hack): dev switch essex-hack
+
 To checkout out a particular branch for a specialized build (e.g, openstack-os-build) : dev checkout openstack-os-build
 
 
-### Variations
+
+## Variations
 To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
 
 * Also install: apt-get install rpm
