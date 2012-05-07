@@ -4,64 +4,66 @@ If you are planning to be **CROWBAR DEVELOPER**, please follow the [[Dev Tool Bu
 
 [[https://github.com/dellcloudedge/crowbar/blob/master/README.build]]
 
-_Prereq: See [[Build Sledgehammer TAR]] and results into /.crowbar-build-cache_
-
-Notes:
+###Notes:
 
 * Please CORRECT this page if you find errors!
-* Ensure that you are running bash 4 or greater as your shell.
+* Ensure that you are running **Bash 4 or greater** as your shell.
 * build_crowbar.sh uses associative arrays, which bash got in version 4.
-* lines below assume working from home directory
+* Lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
-* Build includes a component known as "sledgehammer" that is a CentOS based image for discovery. If the build finds a pre-created image in "../crowbar-sledgehammer/bin" directory, it uses it. If it's not found, build_sledgehammer.sh is invoked to build it (this requires a Centos ISO to be available).  This TFTPboot image does not change often. See [[Build Sledgehammer tar]] for details.
+* Build includes a component known as "sledgehammer" that is a CentOS based image for discovery. If the build finds a pre-created image in "../crowbar-sledgehammer/bin" directory, it uses it. If it's not found, build_sledgehammer.sh is invoked to build it (this requires a CentOS ISO to be available). This TFTPboot image does not change often.
 * Build process has been tested on Ubuntu 10.10, Ubuntu 11.04 and Ubuntu 12.04.
 
-Build ISOs and Sledgehammer TARs are available on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO.  We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
+Build ISOs and Sledgehammer TARs are available on http://crowbar.zehicle.com if you don’t want to follow these steps then download the ISO. We are updating the code daily, but Rob creates a new ISO less frequently, so don’t assume that you have that latest!
+
+## Prerequisites
+
+To build Crowbar, you need an linux machine and access to the internet.  These videos show on how you can build using a Rackspace Cloud Server (http://youtu.be/FsOBaAiDgYs) or on a local VM (http://youtu.be/qvsfXPH5k5Q).   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
+
+Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
 
 Note: these instructions are for Ubuntu-12.04, CentOS-5.7 & RHEL-5.7! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
 
+##Building Sledgehammer (if it doesn't exist)
+If you don't already have Sledgehammer, you'll need to download some ISOs before proceeding. Find the closest mirrors to you for the listed ISOs.
+
+1. `su -` (sometimes `sudo su -`)
+1. `mkdir -p ~/.crowbar-build-cache/iso`
+1. `curl -o ~/.crowbar-build-cache/iso/CentOS-6.2-x86_64-bin-DVD1.iso http://ucmirror.canterbury.ac.nz/linux/CentOS/6.2/isos/x86_64/CentOS-6.2-x86_64-bin-DVD1.iso`
+1. `curl -o ~/.crowbar-build-cache/iso/ubuntu-12.04-server-amd64.iso http://ubuntu.citylink.co.nz/precise/ubuntu-12.04-server-amd64.iso`
+
 ## Build Crowbar (first build takes a while because components must be cached)
-
-1. su -
-1. apt-get install git build-essential debootstrap mkisofs binutils ruby rubygems curl
-1. gem install json
-1. git clone git://github.com/dellcloudedge/crowbar.git
-1. cd ~/crowbar
-
-`switch to appropriate release and branch (see below)`
-
-1. ./dev build <OS> 
-1. wait a bit...
-1. ls *.iso
+1. `su -` (sometimes `sudo su -`)
+1. `apt-get install git build-essential debootstrap mkisofs binutils rpm ruby rubygems curl` (replace apt-get with your distro's package manager)
+1. `gem install json`
+1. `git clone git://github.com/dellcloudedge/crowbar.git`
+1. `cd ~/crowbar`
+<br><br>_Switch to appropriate release and branch (see below)_
+1. `./dev build --os <OS>`
+1. Grab a coffee, read a book, etc...
+1. `ls *.iso`
 
 
-## Switching releases and branches.
+## Switching releases and branches
 
 For full details about the dev tool, check the README [[https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow]]
 
-First set your GitHub username and password (ignore errors about ulimit): ./dev setup
+First set your GitHub username and password (ignore errors about ulimit): `./dev setup`
 
-To see available releases: ./dev releases
+To see available releases: `./dev releases`
 
-To switch to a given release (e.g. essex-hack): ./dev switch essex-hack
+To switch to a given release (e.g. essex-hack): `./dev switch essex-hack`
 
-To checkout out a particular branch for a specialized build (e.g, openstack-os-build): ./dev checkout openstack-os-build
+To checkout out a particular branch for a specialized build (e.g, openstack-os-build): `./dev checkout openstack-os-build`
 
 
 
 ## Variations
 To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
 
-* Also install: apt-get install rpm
-* Change branch: dev switch <release> and dev checkout &lt;branch&gt;
-* Add Parameter: ./build_crowbar.sh centos-5.7 
+* Change branch: `./dev switch <release>` and `dev checkout <branch>`
+* Add Parameter: `./build_crowbar.sh centos-5.7`
 * The CentOS & RHEL DVDs are larger (4 GB!) so you may need larger volumes (>20 GB) to build
-
-### Prerequisites
-
-To build Crowbar, you need an linux machine and access to the internet.  These videos show on how you can build using a Rackspace Cloud Server (http://youtu.be/FsOBaAiDgYs) or on a local VM (http://youtu.be/qvsfXPH5k5Q).   We build Crowbar inside our firewall on our PCs too.  No matter how you do it, Crowbar is full of fuzzily delicious cloud bits.
-
-Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
 
 ## Build Options that you can set via EXPORTS
 
