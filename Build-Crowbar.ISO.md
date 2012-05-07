@@ -47,7 +47,7 @@ To checkout out a particular branch for a specialized build (e.g, openstack-os-b
 To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
 
 * Also install: apt-get install rpm
-* Change branch: git checkout -b hadoop-os-build origin/hadoop-os-build
+* Change branch: dev switch <release> and dev checkout <branch<
 * Add Parameter: ./build_crowbar.sh centos-5.7 
 * The CentOS & RHEL DVDs are larger (4 GB!) so you may need larger volumes (>20 GB) to build
 
