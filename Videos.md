@@ -3,8 +3,8 @@ Please add videos about Crowbar to this page
 **General Content**
 ---------------
 * Install 1.2 Crowbar from ISO: [http://youtu.be/WAUKMlawrPw](http://youtu.be/WAUKMlawrPw) (prebuilt ISO)
-* Basic 1.2 ISO Build:  [http://youtu.be/FsOBaAiDgYs](http://youtu.be/FsOBaAiDgYs)
-* Advanced 1.2 ISO Build: [http://youtu.be/qvsfXPH5k5Q](http://youtu.be/qvsfXPH5k5Q)
+* DevTool 1.3 ISO Build: http://youtu.be/fWtEk1rPnHY
+
 
 **Applications**
 ------------
@@ -18,6 +18,7 @@ Please add videos about Crowbar to this page
 
 **Development Topics**
 ------------------
+* Using DevTool Building:  http://youtu.be/fWtEk1rPnHY
 * Creating Barclamps: [http://www.youtube.com/watch?v=vSazhFcXd4k](http://www.youtube.com/watch?v=vSazhFcXd4k)
 * Install Barclamps from TARs: [http://youtu.be/Bd06NUkwqek](http://youtu.be/Bd06NUkwqek)
 * Dev Tricks: [http://www.youtube.com/watch?v=6ZYoikaMQrs](http://www.youtube.com/watch?v=6ZYoikaMQrs)
@@ -26,3 +27,5 @@ Please add videos about Crowbar to this page
 -------------
 * Building 1.1 ISO: [http://www.youtube.com/watch?v=10V4wob8g3g](http://www.youtube.com/watch?v=10V4wob8g3g)
 * Intro/Installing 1.1 ISO: [http://www.youtube.com/watch?v=YhX0tEIu1eY](http://www.youtube.com/watch?v=YhX0tEIu1eY)
+* Basic 1.2 ISO Build:  [http://youtu.be/FsOBaAiDgYs](http://youtu.be/FsOBaAiDgYs)
+* Advanced 1.2 ISO Build: [http://youtu.be/qvsfXPH5k5Q](http://youtu.be/qvsfXPH5k5Q)
