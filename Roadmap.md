@@ -5,13 +5,20 @@
 
 # Releases & Sprints (reverse chronological order)
 
-## v1.4 [CONCEPTUAL PHASE]
+## v1.x [CONCEPTUAL PHASE] 
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
 
-## v1.3 [BETA PHASE]: OpenStack Essex, Cloudera 3.7 & Crowbar Expansions
+## v1.4 [Alpha PHASE] OpenStack Essex,
+* Essex Barclamps
+* Identification of 10 GbE networks in interface list
+* Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
+* Conversion from PDF help to integrated Markdown help
+
+## v1.3 [RELEASE CANDIDATE]: Cloudera 3.7 & Crowbar Expansions
 * updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
+* update discovery image to Centos6.2 (aka Sledgehammer)
 * architecture design to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * upgrade & patching 
 * Focus on Cloudera Hadoop Integration (barclamp-cloudera is an alternative approach to the Hadoop barclamps)
@@ -22,8 +29,9 @@
 Note: in 1.3 we are laying the foundations for gated check-ins using the dev tool scripts (dev.sh).   We are doing internal testing on the tool now but you can review the code.  In the next sprints, we will publish tips to install and build using the new dev tool process.  Consequently, you will see members of the Dell Crowbar team submitting pull requests rather than simply pushing code directly to trunk.
 
 ### Sprints
-* TBD [[Sprint 120412 Plan]]: QA / Hardening
-* TBD [[Sprint 120329 Plan]]: Feature Complete
+* Sprint 120425 Plan (no wiki page): QA / Hardening
+* Sprint 120412 Plan (no wiki page): QA / Hardening
+* Sprint 120329 Plan (no wiki page): Feature Complete (Cloudera 3.7 barclamp)
 * [[Sprint 120315 Plan]]: Feature Freeze
 * [[Sprint 120301 Plan]]: OpenStack Essex, Ubuntu 12.04 & Cloudera Manager Barclamps
 * [[Sprint 120202 Plan]]: Development Focused (12g servers, RHEL 6.2, Cloudera)
