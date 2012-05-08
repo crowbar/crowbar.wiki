@@ -40,6 +40,7 @@ If you don't already have Sledgehammer, you'll need to download some ISOs before
 1. `cd ~/crowbar`
 <br><br>_Switch to appropriate release and branch (see below)_
 1. `./dev build --os <OS>`
+<br><br>_If you get an error about updates disabled, run the command above again appending `--update-cache`_
 1. Grab a coffee, read a book, etc...
 1. `ls *.iso`
 
