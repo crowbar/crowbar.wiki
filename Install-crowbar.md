@@ -4,14 +4,14 @@ If you wish to [[change the default IP address|Changingdefaultipaddress]] for cr
 
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
-# Optional: Burn the ISO to a DVD (you can get them from http://crowbar.zehicle.com)
-# Boot using the ISO or physical DVD and it will setup Ubuntu 10.10 and stage Crowbar for install
-# Log in as {{{crowbar/crowbar}}}  (for v1 and pre 9/1/11 ISOs, the auth is {{{openstack/openstack}}})
-# {{{sudo -i}}}
-# Go to the install directory
-  # On Ubuntu {{{cd /tftpboot/ubuntu_dvd/extra}}}
-  # On RHEL or Centos {{{cd /tftpboot/redhat_dvd/extra}}}
-# {{{./install admin.crowbar.org}}} (or whatever FQDN you want your admin node to have).
+1. Optional: Burn the ISO to a DVD (you can get them from http://crowbar.zehicle.com)
+1. Boot using the ISO or physical DVD and it will setup Ubuntu 10.10 and stage Crowbar for install
+1. Log in as {{{crowbar/crowbar}}}  (for v1 and pre 9/1/11 ISOs, the auth is {{{openstack/openstack}}})
+1. {{{sudo -i}}}
+1. Go to the install directory
+   1. On Ubuntu {{{cd /tftpboot/ubuntu_dvd/extra}}}
+   1. On RHEL or Centos {{{cd /tftpboot/redhat_dvd/extra}}}
+1. {{{./install admin.crowbar.org}}} (or whatever FQDN you want your admin node to have).
 
 The rest of Crowbar will then install.  Unless you change the networking defaults, you can access the Crowbar server:
 * Crowbar UI on http://192.168.124.10:3000.  (crowbar/crowbar)
