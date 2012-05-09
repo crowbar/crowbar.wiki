@@ -14,7 +14,7 @@ Videos:
 
 * Getting Started http://www.youtube.com/watch?v=bLDB7o5rlWc
 * Install Essex (using Crowbar) http://youtu.be/PwCUk3HjM2k
-* What is a Barclamp? http://youtu.be/Ef1LU5RZDDs
+* What is a Barclamp? http://youtu.be/6SuuXt5Xu_A
 * Using Crowbar Dev Tool http://youtu.be/9B-rLVy4DKU
 * Building Crowbar for different operating systems http://youtu.be/5FC274lGS5E
 * Quantum by Nicira Dave Lapsley http://youtu.be/LlBodutEMXU
