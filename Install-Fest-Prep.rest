@@ -2,6 +2,8 @@
 Essex install fest on March 8th.
 =====
 
+Please see [[OpenStack-Essex-Barclamps]] for the latest about OpenStack Essex!
+
 NOTE: This page will be updated frequently up to and during 3/8.
 
 -----------------
