@@ -43,6 +43,8 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.  
 
+See what's included: [[Licenses-for-Components]]
+
 ## History
 
 Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]]) but has evolved as a much broader function tool.  It is a wrapper for Opscode Chef Server ([[http://opscode.com]])
