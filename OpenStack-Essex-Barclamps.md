@@ -13,8 +13,11 @@ This page will contain information about the OpenStack Essex Barclamps
 
 ## Known Issues:
 * No images in Horizon for deployment
-   * glance recipe doesn't upload the image.  
-   * It will if you delete all the files in /var/lib.glance/raw_images and rerun the command. 
-   * rerun chef-client. 
+   * issue: glance recipe doesn't upload the image.  
+   * solution:
+      * log into the glace server 
+      * sudo -i
+      * delete all the files in /var/lib/glance/raw_images
+      * rerun chef-client
 
 
