@@ -11,7 +11,7 @@
 * [[Barclamp Wish List]]
 
 ## v1.4 [Alpha PHASE] OpenStack Essex,
-* [[Essex Barclamps]]
+* [[OpenStack Essex Barclamps]]
 * Identification of 10 GbE networks in interface list
 * Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
 * Conversion from PDF help to integrated Markdown help
