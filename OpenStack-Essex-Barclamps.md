@@ -26,3 +26,10 @@ keystone --username admin --password crowbar --tenant=admin --os_auth_url=http:/
 ## Known Issues:
 
 * Swift is not working
+* (should be fixed >5/13) No images in Horizon for deployment
+   * issue: glance recipe doesn't upload the image.
+   * solution:
+      * log into the glace server (`ssh crowbar@[server]`)
+      * `sudo -i`
+      * `rm /var/lib/glance/raw_images/*`
+      * `chef-client`
