@@ -30,6 +30,5 @@ keystone --username admin --password crowbar --tenant=admin --os_auth_url=http:/
    * issue: glance recipe doesn't upload the image.
    * solution:
       * log into the glace server (`ssh crowbar@[server]`)
-      * `sudo -i`
-      * `rm /var/lib/glance/raw_images/*`
-      * `chef-client`
+      * `sudo rm /var/lib/glance/raw_images/*`
+      * `sudo chef-client`
