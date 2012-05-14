@@ -30,6 +30,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
+* To join our Skype Group, contact "DellCrowbar" with the word "barclamp" in the contact request.
 * irc.freenode.net #crowbar
 
 ## Development
