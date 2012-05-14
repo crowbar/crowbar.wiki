@@ -8,6 +8,7 @@ After you have completed the [[Build Crowbar.ISO]] step, you are ready to instal
 1. Boot using the ISO or physical DVD and it will setup Ubuntu 12.04 or CentOS and stage Crowbar for install
 1. Log in as `crowbar/crowbar`  (for v1 and pre 9/1/11 ISOs, the auth is `openstack/openstack`)
 1. `sudo -i`
+1. Make sure the date/time is synchronized `date MMDDHHMM'
 1. If you want to change the default IP ranges (192.168.124.x) or VLANs (100, 300, 500, etc), read [[change the default IP address|Changingdefaultipaddress]]
    1. For a VMware installation of OpenStack, we recommend using FOUR host-only networks and turn off VLANs in the network.json file
    1. For installation on physical equipment, please review the network.json file and ensure that you are matching the network VLAN maps
