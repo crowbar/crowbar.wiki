@@ -8,7 +8,7 @@ This page will contain information about the OpenStack Essex Barclamps
 * Horizon
 * Glance (requires SQL & Keystone)
 * Keystone (requires SQL)
-* Swift
+* Swift (deploy not working as of 5/13)
 * Quantum (incubated)
 
 ## Testing Installation
@@ -25,3 +25,4 @@ keystone --username admin --password crowbar --tenant=admin --os_auth_url=http:/
 
 ## Known Issues:
 
+* Swift is not working
