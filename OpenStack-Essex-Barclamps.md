@@ -11,7 +11,17 @@ This page will contain information about the OpenStack Essex Barclamps
 * Swift
 * Quantum (incubated)
 
+## Testing Installation
+To verify that you have correctly installed Keystone & the other OpenStack components, you can use the following curl request and the Crowbar default admin/password/tenant to access the "serviceCatalog."  If you get a response that includes a serviceCatalog then you should be working!"
+
+<code>
+curl -k -X 'POST' -v http://[keystoneIP]:5000/v2.0/tokens -d '{"auth":{"passwordCredentials":{"username": "admin", "password":"crowbar"}, "tenantName":"admin"}}' -H 'Content-type: application/json'
+</code>
+
+From the Keystone server, you may also explore keystone using the command:
+<code>
+keystone --username admin --password crowbar --tenant=admin --os_auth_url=http://127.0.0.1:5000/v2.0 [command]
+</code>
+
 ## Known Issues:
-
-
 
