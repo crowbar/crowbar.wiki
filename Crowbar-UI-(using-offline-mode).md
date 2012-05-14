@@ -6,9 +6,9 @@ To activate this mode, you must:
 
 1. Edit your Rails environment `vi /opt/dell/crowbar_framework/config/environment.rb`
    1. note: you may only want to change it for development mode (`environments/development.rb`)
-   1. `CHEF_ONLINE` configuration property to =false=
+   1. `CHEF_ONLINE` configuration property to `false`
    1. `OFFLINE_DOMAIN` must match the DNS top level domain (TLD) installed with Crowbar
-   1. (optional) `OFFLINE_FILES_DIR` configuration defaults to 'db' but you can change if you want
+   1. (optional) `OFFLINE_FILES_DIR` configuration defaults to `db` but you can change if you want
 1. Populate the `/opt/dell/crowbar_framework/db` directory with the cache `json` files
 
 This is a handy debugging tool because it allows developers to get a full system snapshot whenever all the files in db are deleted.
