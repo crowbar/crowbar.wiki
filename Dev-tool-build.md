@@ -76,7 +76,7 @@ See [[Packaging-Barclamps]] about building individual barclamps.
 
 ### Coding Steps
 
-We recommend you consult the ./dev command line help
+We recommend you consult the ./dev command line help, and also [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the crowbar repository.
 
 1. ./dev backup
    1. makes a copy into your personal forks (if you did not have any, you do now!)
