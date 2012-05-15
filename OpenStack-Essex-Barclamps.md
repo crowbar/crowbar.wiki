@@ -1,4 +1,6 @@
-_**UNDER DEVELOPMENT!**_
+# NEWS: OpenStack Essex World Wide Deploy Day on May 31st 
+
+YOU ARE INVITED to participate!  For more information see [[OpenStack Essex Deploy Day]]
 
 This page will contain information about the OpenStack Essex Barclamps
 
