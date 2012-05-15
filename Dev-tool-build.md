@@ -15,8 +15,6 @@ Tip: Want to watch it on video? http://youtu.be/fWtEk1rPnHY
    * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
    * This page uses Ubuntu 12.04 server x64 iso as the example
-* sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
-   * note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
 * sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
    * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
 
@@ -40,6 +38,8 @@ Tip: Want to watch it on video? http://youtu.be/fWtEk1rPnHY
    1. ./build_sledgehammer.sh
       1. this builds the "discovery image" called Sledgehammer.  
       1. It does not change often and does not need to be repeated once it has been built.
+   1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
+      1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
    1. ./dev switch essex-hack
       1. you can see all the releases with ./dev releases
       1. default is development
