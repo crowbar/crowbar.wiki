@@ -84,7 +84,7 @@ Target and scope
    - Quantum, in some basic mode, at a minimum with:
      + Basic VLAN plugin (no OpenVSwitch)
      + multi machine deployment
-* If you are following the [[Dev tool build]] instructions to create an ISO or barclamps for the install, you should use "./dev build --os ubuntu-12.04 --release essex-hack --branch openstack-os-build"
+* If you are following the [[Dev tool build]] instructions to create an ISO or barclamps for the install, you should use "./dev build --os ubuntu-12.04 --release development --branch openstack-os-build"
 * My team's primary focus would be around using chef cookbooks that can be stand alone or integrated into bigger solution
 * Packages to use. Options include:
    - Ubuntu is putting out Precise and Oneric Packages
