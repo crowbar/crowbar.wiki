@@ -1,4 +1,6 @@
-The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.  
+The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.
+
+This page documents how to use the dev tool to build the Crowbar ISO.  For more detailed documentation specifically on how to use the tool for regular development, see [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the main crowbar git repository.
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
 
@@ -93,7 +95,7 @@ We recommend you consult the ./dev command line help, and also [README.dev-and-w
 A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
 
-#### Altenate to building Sledgehammer
+#### Alternative to building Sledgehammer
    1. get Sledgehammer
    1. mkdir ~/.crowbar-build-cache
    1. cd ~/.crowbar-build-cache
