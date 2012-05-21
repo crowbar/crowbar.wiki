@@ -1,4 +1,4 @@
-OpenStack Essex Deploy Day is scheduled for May 31st.
+[[OpenStack Essex][OpenStack-Essex-Barclamps]] Deploy Day is scheduled for May 31st.
 
 Planned Sites:
    * Internet: 
