@@ -34,3 +34,4 @@ keystone --username admin --password crowbar --tenant=admin --os_auth_url=http:/
       * log into the glace server (`ssh crowbar@[server]`)
       * `sudo rm /var/lib/glance/raw_images/*`
       * `sudo chef-client`
+   * On my installation I had to tweak the glance-api.conf.erb to set the bind address to 0.0.0.0 as the address being bound wasn't used by the installer to upload the images.
