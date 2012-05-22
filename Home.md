@@ -1,3 +1,7 @@
+# NEWS FLASH - ESSEX HACKDAY 5/31!
+
+On 5/31, the Dell team is organizing an [[OpenStack Essex Deploy Day]] for both intro & deep engineering discussions around our OpenStack Essex Release Candidate.  Please visit the event page and sign-up.
+
 ## What is Crowbar?
 
 Crowbar is a platform for server provisioning and deployment from bare metal. It provides server discovery, firmware upgrades, and operating system installation using PXE Boot. It deploys applications on top of functioning operating systems using chef. 
@@ -6,7 +10,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ## News 
 
-[[Roadmap]]: CROWBAR 1.2 is released.   1.3 is in Release Candidate
+[[Roadmap]]: CROWBAR 1.3 is released.   1.4 is in Beta
 
 ## Documentation
 
