@@ -1,11 +1,13 @@
 [[OpenStack-Essex-Barclamps]] Deploy Day is scheduled for May 31st.
 
 Planned Sites:
-   * Internet: 
+   * **Internet**: 
       * Twitter - Follow @DellCrowbar on Twitter
       * Skype - ping dellcrowbar with the word "essex barclamp" and we'll pull you into the "OpenStack Essex" group 
-   * Austin, Location TBD
-   * Boston, Location TBD
+   * **Austin**, Location TBD
+
+   * **Boston**, Location TBD
+
    * **Sunnyvale, CA** : Silicon Valley Cloud Center, 222 Caspian Dr., Sunnyvale, CA 94089 [map](http://maps.google.com/maps?q=222+Caspian+Dr.,+Sunnyvale,+CA+94089&hl=en&sll=37.0625,-95.677068&sspn=41.139534,85.957031&t=h&hnear=222+Caspian+Dr,+Sunnyvale,+California+94089&z=16&iwloc=A)
 
    * **New York City**, Location is in process - but we're open to large, well connected locations - contact judd_maltin@dell.com
