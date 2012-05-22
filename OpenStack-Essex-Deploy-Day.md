@@ -7,7 +7,7 @@ Planned Sites:
    * Austin, Location TBD
    * Boston, Location TBD
    * Santa Clara, Location TBD
-   * New York, Location TBD
+   * New York, Location is in process - but we're open to large, well connected locations - contact judd_maltin@dell.com
    * others?  Contact Rob Hirschfeld to volunteer.
 
 TO BE UPDATED......
