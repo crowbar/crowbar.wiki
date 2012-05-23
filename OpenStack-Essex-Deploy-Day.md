@@ -21,8 +21,8 @@ Join us on-line:
 * For audio and live meeting use ([phone numbers](EssexDeployDayPhoneNumbers)):
 <table cellspacing="5" id="table1" cellpadding="3" class="twikiTable" border="0">
   <tr><td></td><td>*Participant Code* </td><td>*Online meeting* </td></tr>
-  <tr><td>Newbies </td><td>7771 </td><td>[[https://meet.dell.com/andi_abes/C8JRZVYC][Join online meeting]] </td></tr>
-  <tr><td>Experts </td><td>337331 </td><td>[[https://meet.dell.com/andi_abes/TFN91N95][Join online meeting]] </td></tr>
+  <tr><td>Newbies </td><td>7771 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC) </td></tr>
+  <tr><td>Experts </td><td>337331 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td></tr>
 </table>
 
 **or** Join us at locations across the country (registration closes 5/29):
