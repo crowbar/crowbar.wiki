@@ -1,4 +1,4 @@
-OpenStack Essex Deploy Day - 5-31-2012
+## 5-31-2012
 
 The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying OpenStack Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
 
