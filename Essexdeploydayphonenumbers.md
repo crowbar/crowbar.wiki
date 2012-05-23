@@ -53,9 +53,10 @@ Dial in numbers
   <tr><td>USA </td><td></td><td>1-517-466-2084 </td></tr>
 </table>
 
-* Restrictions may exist when accessing freephone/toll free numbers using a mobile telephone. Country freephone numbers cannot be used outside of the country listed. Please provide the appropriate in-country toll access numbers to your participants as a back-up in the event of any freephone restrictions being encountered.
+*Restrictions may exist when accessing freephone/toll free numbers using a mobile telephone. Country freephone numbers cannot be used outside of the country listed. Please provide the appropriate in-country toll access numbers to your participants as a back-up in the event of any freephone restrictions being encountered.
 
 **Joining a conference**
+
 1. You must use a touch-tone phone to participate in an Instant Meeting conference.
 1. Dial the appropriate access number. 
 	* Participants Enter your numeric participant passcode followed by a # sign.
