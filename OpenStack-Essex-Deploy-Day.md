@@ -37,6 +37,6 @@ Join us on-line:
 * **Your local site?**: You can host a location for your OpenStack user group. We are trying to get EXTENDED TIME ZONE coverage in Europe, Asia, & South America - please contact us!
 
 **Even Contact Info:**
-* Skype: [DellCrowbar](DellCrowbar.html) (request contact with phrase "OpenStack")
+* Skype: DellCrowbar (request contact with phrase "OpenStack")
 * Twitter: @DellCrowbar
 * Email: Join the [list](http://bit.ly/crowbarlist).
