@@ -1,17 +1,17 @@
-[OpenStack](OpenStack.html) Deploy Day - Spring 2012
+OpenStack Deploy Day - Spring 2012
 =====================================================
 
-The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying [OpenStack](OpenStack.html) Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
+The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying OpenStack Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
 
-[OpenStack](OpenStack.html) is the fastest growing open source cloud infrastructure project with broad market adoption from major hardware and software vendors. Crowbar is an Apache 2 licensed, open infrastructure deployment tool and is one of the leading multi-node deployers for [OpenStack](OpenStack.html) and Hadoop.
+OpenStack is the fastest growing open source cloud infrastructure project with broad market adoption from major hardware and software vendors. Crowbar is an Apache 2 licensed, open infrastructure deployment tool and is one of the leading multi-node deployers for OpenStack and Hadoop.
 
-Learn first-hand how [OpenStack](OpenStack.html) and Crowbar can make it easy to deploy and operate your own cloud environments.
+Learn first-hand how OpenStack and Crowbar can make it easy to deploy and operate your own cloud environments.
 
 The Deploy day will offer two individual parallel tracks for Newbies and Experts:
-* Newbies will learn the basics of [OpenStack](OpenStack.html), Crowbar and [DevOps](DevOps.html) and how they can benefit your organization. We'll also have time for ecosystem vendors to discuss how they are leveraging [OpenStack](OpenStack.html).
-* Experts will take a deep dive into new features of [OpenStack](OpenStack.html) Essex and Crowbar, and learn how Crowbar works under the hood, which will enable them to extend the product using Crowbar Barclamps.
+* Newbies will learn the basics of OpenStack, Crowbar and DevOps and how they can benefit your organization. We'll also have time for ecosystem vendors to discuss how they are leveraging OpenStack.
+* Experts will take a deep dive into new features of OpenStack Essex and Crowbar, and learn how Crowbar works under the hood, which will enable them to extend the product using Crowbar Barclamps.
 
-Why now? We've validated our deployment against the latest release of [OpenStack](OpenStack.html). Now it's time to reach out to the [OpenStack](OpenStack.html) and Crowbar communities for training, testing and collaborative development.
+Why now? We've validated our deployment against the latest release of OpenStack. Now it's time to reach out to the OpenStack and Crowbar communities for training, testing and collaborative development.
 
 Join the event! We'd love to get you up to speed on the basics and dive deep into the core.
 
@@ -34,7 +34,7 @@ Join us on-line:
 * **New York:** TBD 
 	* Contact us [here](http://www.meetup.com/OpenStack-New-York-Meetup/events/65887462/).
 * **Sunnyvale, CA:** [Silicon Valley Cloud Center](http://maps.google.com/maps?q=222+Caspian+Dr.,+Sunnyvale,+CA,+94089,+United+States), 222 Caspian Dr., Sunnyvale, CA 94089
-* **Your local site?**: You can host a location for your [OpenStack](OpenStack.html) user group. We are trying to get EXTENDED TIME ZONE coverage in Europe, Asia, & South America - please contact us!
+* **Your local site?**: You can host a location for your OpenStack user group. We are trying to get EXTENDED TIME ZONE coverage in Europe, Asia, & South America - please contact us!
 
 **Even Contact Info:**
 * Skype: [DellCrowbar](DellCrowbar.html) (request contact with phrase "OpenStack")
