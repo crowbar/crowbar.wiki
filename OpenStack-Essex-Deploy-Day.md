@@ -25,7 +25,7 @@ Join us on-line:
 </table>
 
 **or** Join us at locations across the country (registration closes 5/29):
-* **Austin**: TBD 
+* **Austin**: Tech Ranch Austin (9111 Jollyville Rd #100, Austin, TX)
 	* Register [here](http://www.meetup.com/OpenStack-Austin/).
 * **Boston:** [Maxwell Dworkin Building](http://maps.google.com/maps?q=Harvard+University,+Cambridge,+MA) 
 	* Room #123, Harvard University, 33 Oxford St, Cambridge MA 02138
