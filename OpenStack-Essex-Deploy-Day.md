@@ -11,20 +11,23 @@ The Deploy day will offer two individual parallel tracks for Newbies and Experts
 * Experts will take a deep dive into new features of OpenStack Essex and Crowbar, and learn how Crowbar works under the hood, which will enable them to extend the product using Crowbar Barclamps.
 
 Why now? We've validated our deployment against the latest release of OpenStack. Now it's time to reach out to the OpenStack and Crowbar communities for training, testing and collaborative development.
+We'd love to get you up to speed on the basics and dive deep into the core, so join the event! 
 
-Join the event! We'd love to get you up to speed on the basics and dive deep into the core.
+**We have simultaneous online and physical locations all day.**
 
-Join us on-line:
+**Join us on-line:**
 * Login to the #crowbar channel on [irc.freenode.net](http://webchat.freenode.net/) for chat.
-* Registration is not required, but requested: [Online attendee registration](http://openstack-essex-crowbar.eventbrite.com/).
-* For audio and live meeting use ([phone numbers](EssexDeployDayPhoneNumbers)):
+* Registration is [not required, but requested:](http://openstack-essex-crowbar.eventbrite.com/) (so we can plan phone lines.)
+* For audio and live meeting use 
 <table cellspacing="5" id="table1" cellpadding="3" class="twikiTable" border="0">
-  <tr><td></td><td>*Participant Code* </td><td>*Online meeting* </td></tr>
-  <tr><td>Newbies </td><td>7771 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC) </td></tr>
-  <tr><td>Experts </td><td>337331 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td></tr>
+  <tr><td></td><td>*Participant Code* </td><td>*Online meeting* </td><td>*Audio*</td></tr>
+  <tr><td>Newbies </td><td>7771   </td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
+  <tr><td>Experts </td><td>337331 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
 </table>
 
-**or** Join us at locations across the country (registration closes 5/29):
+*or* 
+
+**Join us at locations across the country (registration closes 5/29):**
 * **Austin**: Tech Ranch Austin (9111 Jollyville Rd #100, Austin, TX)
 	* Register [here](http://www.meetup.com/OpenStack-Austin/).
 * **Boston:** [Maxwell Dworkin Building](http://maps.google.com/maps?q=Harvard+University,+Cambridge,+MA) 
@@ -35,7 +38,8 @@ Join us on-line:
 * **Sunnyvale, CA:** [Silicon Valley Cloud Center](http://maps.google.com/maps?q=222+Caspian+Dr.,+Sunnyvale,+CA,+94089,+United+States), 222 Caspian Dr., Sunnyvale, CA 94089
 * **Your local site?**: You can host a location for your OpenStack user group. We are trying to get EXTENDED TIME ZONE coverage in Europe, Asia, & South America - please contact us!
 
-**Even Contact Info:**
+**Event Contact Info:**
 * Skype: DellCrowbar (request contact with phrase "OpenStack")
 * Twitter: @DellCrowbar
-* Email: Join the [list](http://bit.ly/crowbarlist).
+* Short link for this page:  http://bit.ly/crowbarOSED 
+* Email: Join the [Crowbar list](http://bit.ly/crowbarlist).
