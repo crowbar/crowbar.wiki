@@ -1,6 +1,6 @@
 ## 5/31/2012
 
-![OpenStack Banner](http://robhirschfeld.files.wordpress.com/2012/05/2012-04-19_09-39-48_388.jpg?align=right&w=101&h=180)The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying OpenStack Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
+The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying OpenStack Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
 
 OpenStack is the fastest growing open source cloud infrastructure project with broad market adoption from major hardware and software vendors. Crowbar is an Apache 2 licensed, open infrastructure deployment tool and is one of the leading multi-node deployers for OpenStack and Hadoop.
 
