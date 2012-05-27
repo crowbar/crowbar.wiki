@@ -22,7 +22,7 @@ To build Crowbar, you need an linux machine and access to the internet.  These v
 
 Of course, you still need to run the ISO to build a staged OS that can [[Install Crowbar]].
 
-Note: these instructions are for Ubuntu-12.04, CentOS-5.7 & RHEL-5.7! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
+Note: these instructions are for Ubuntu-12.04, CentOS-6.2 & RHEL-6.2! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
 
 ##Building Sledgehammer (if it doesn't exist)
 If you don't already have Sledgehammer, you'll need to download some ISOs before proceeding. Find the closest mirrors to you for the listed ISOs.
@@ -53,17 +53,17 @@ First set your GitHub username and password (ignore errors about ulimit): `./dev
 
 To see available releases: `./dev releases`
 
-To switch to a given release (e.g. essex-hack): `./dev switch essex-hack`
+To switch to a given release (e.g. development): `./dev switch development`
 
 To checkout out a particular branch for a specialized build (e.g, openstack-os-build): `./dev checkout openstack-os-build`
 
 
 
 ## Variations
-To build Hadoop on CentOS 5.7 complete the steps above making the following changes:
+To build Cloudera Hadoop on CentOS 6.2 complete the steps above making the following changes:
 
-* Change branch: `./dev switch <release>` and `dev checkout <branch>`
-* Add Parameter: `./build_crowbar.sh centos-5.7`
+* Change branch: `./dev switch elefante` and `./dev checkout cloudera-os-build`
+* Add Parameter: `./build_crowbar.sh centos-6.2`
 * The CentOS & RHEL DVDs are larger (4 GB!) so you may need larger volumes (>20 GB) to build
 
 ## Build Options that you can set via EXPORTS
