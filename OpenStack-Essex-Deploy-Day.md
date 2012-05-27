@@ -56,13 +56,13 @@ the physical locations, please regster so we can manage the logistics.
 
 **Schedule**
 
-Check the [Deploy Day Schedule](http://github.com/dellcloudedge/crowbar/wiki/EssexDeployDaySchedule)
+Check the [Deploy Day Schedule](http://github.com/dellcloudedge/crowbar/wiki/Essex Deploy Day Schedule)
 to see what times work best for you. 
 
 **Preparation**
 
 To get the most out of this event, especially for the expert track, see the recommended [homework assignments]
-(http://github.com/dellcloudedge/crowbar/wiki/EssexDeployDayHomework) so you can be ready to go and productive.
+(http://github.com/dellcloudedge/crowbar/wiki/Essex Deploy Day Homework) so you can be ready to go and productive.
 
 **Join us on-line:**
 * Login to the #crowbar channel on [irc.freenode.net](http://webchat.freenode.net/) for chat.
