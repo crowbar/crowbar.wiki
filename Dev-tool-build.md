@@ -42,12 +42,12 @@ Tip: Want to watch it on video? http://youtu.be/fWtEk1rPnHY
       1. It does not change often and does not need to be repeated once it has been built.
    1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
       1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
-   1. ./dev switch essex-hack
+   1. ./dev switch development
       1. you can see all the releases with ./dev releases
-      1. default is development
+      1. choices trunk (default, trunk), 1.2 = fledermaus, 1.3 Cloudera = elefante
    1. ./dev checkout openstack-os-build
       1. you can see all the branches with git branch -a
-      1. default is master
+      1. choices are master (default, trunk), openstack-os-build (OpenStack), cloudera-os-build (Hadoop)
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
    1. ./dev build --os ubuntu-12.04 --update-cache 
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
