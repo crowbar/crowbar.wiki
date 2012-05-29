@@ -14,14 +14,15 @@ Crowbar development environment set up.
 
 Before the event, make sure you have:
 
-   * skype or an irc client installed for the online collaboration
-   * A github login to log issues and access code
+   * Skype or an irc client installed for the online collaboration (contact DellCrowbar with "essex barclamp" to join the online chat group)
+   * A Github login to log issues and access code (not required for Newbies)
    * Batteries charged, and a power adapter ready - installs will burn some processor cycles!
 
 ## Homework for Newbies
 
    * Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=6&feature=plcp)
    * Watch the [OpenStack overview](http://www.youtube.com/watch?v=J4BpqwMuIc8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=5&feature=plcp)
+   * If you want to attempt an install, download the OpenStack Essex ISO from http://crowbar.zehicle.com
    * Take a look at the [OpenStack Reference Architecture](http://www.referencearchitecture.org/)
     and get a feel for what is involved in production deployments of OpenStack.
 
@@ -52,5 +53,6 @@ deploy day, since it takes takes time do download everything, and do the initial
    * The easiest way to get up and running with Crowbar is to [set up a test
      environment](https://github.com/dellcloudedge/crowbar/blob/master/test_framework/README.testing)
    * Follow the [build directions](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO)
-
+   * Install OpenStack using the ISO that you built!
+   * Learn how to [change and commit Crowbar code](http://youtu.be/T31tQbKhLL8)
 
