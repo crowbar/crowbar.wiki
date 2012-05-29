@@ -1,5 +1,7 @@
 # Prerequisites
 
+**This is a supplement for the [[OpenStack Essex Deploy Day]] page.**
+
 Note: if you have suggestions or corrections, please _update this page_!
 
 Newbies should have some familiarity with OpenStack - you don't need
