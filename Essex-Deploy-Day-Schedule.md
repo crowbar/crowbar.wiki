@@ -25,10 +25,10 @@ We’re planning FOUR introductory sessions throughout the day ([[Essex-Deploy-D
 
 | Session | Start | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
 |:--------|:-----:|:------------:|:------------:|:------------:|:------------:|
-| 1 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
-| 2 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
-| 3 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
-| 4 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
+| 1 | Deploying Essex with Crowbar | Q & A | Suse | enStratus | Q & A |
+| 2 | Deploying Essex with Crowbar | Q & A | MorphLabs | OpsCode | Q & A |
+| 3 | Deploying Essex with Crowbar | Q & A | OpsCode | InkTank | Q & A |
+| 4 | Deploying Essex with Crowbar | Q & A | MorphLabs | Suse | Q & A |
 
 ## Expert Track
 
