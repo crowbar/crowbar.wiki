@@ -1,5 +1,7 @@
 # Prerequisites
 
+Note: if you have suggestions or corrections, please _update this page_!
+
 Newbies should have some familiarity with OpenStack - you don't need
 to be an OpenStack user or developer, but should be familiar with cloud
 computing and OpenStack concepts and terminology to get the most out of
@@ -20,7 +22,7 @@ Before the event, make sure you have:
 
 ## Homework for Newbies
 
-   * Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=6&feature=plcp)
+   * Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=6&feature=plcp) and [Essex Install video]( http://youtu.be/t_hnfYL8xYU)
    * Watch the [OpenStack overview](http://www.youtube.com/watch?v=J4BpqwMuIc8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=5&feature=plcp)
    * If you want to attempt an install, download the OpenStack Essex ISO from http://crowbar.zehicle.com
    * Take a look at the [OpenStack Reference Architecture](http://www.referencearchitecture.org/)
