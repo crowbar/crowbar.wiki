@@ -1,8 +1,11 @@
-**This is a supplement for the [[OpenStack Essex Deploy Day]] page.**
-
 ..
 .. This page uses restructured text markup
 ..
+
+**This is a supplement for the [[OpenStack Essex Deploy Day]] page.**
+
+Note: Advanced track will be participant driven (see list below).  We will return to Essex at the start of every loop.  All advanced topics will be managed on a Google Hangout so dialog can continue even if the main line moves to another item.
+
 +-------------------------------------+--------------------------------+----------+----------+----------+-------------+------------+------------+----------+
 +            Advanced Track           +          Newbie Track          + Duration +   UTC    +  London  + US Eastern  + US Central + US Pacific +  Tokyo   +
 +=====================================+================================+==========+==========+==========+=============+============+============+==========+
@@ -54,3 +57,9 @@
 +-------------------------------------+--------------------------------+----------+----------+----------+-------------+------------+------------+----------+
 +       Break / Open Discussion       +    Break / Open Discussion     +  30 min  + 3:30 AM  + 4:30 AM  +   11:30 PM  +  10:30 PM  +  8:30 PM   + 12:30 PM +
 +-------------------------------------+--------------------------------+----------+----------+----------+-------------+------------+------------+----------+
+
+Advanced Topic List (tentative):
+   * OpenStack Essex Core 
+   * OpenStack Quantum
+   * Deploy Documentation
+   * Heterogeneous Operating Systems
