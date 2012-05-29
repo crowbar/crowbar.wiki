@@ -19,8 +19,18 @@ The Session start times:
 
 * There are no planned live venues at this time/region. You are always welcome to join online!
 
-
 ## Introduction Track
+
+Each Introduction will :
+   1 0:00 - 1:00 Deploying Essex with Crowbar
+   1 1:00 - 1:30 Q+A
+
+| Session | 0:00 - 1:00 | 1:00 - 1:30 | 1:30 - 2:00 | 2:00 - 2:30 | 2:30 - 3:00 |
+|:--------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| 1 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
+| 2 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
+| 3 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
+| 4 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
 
 ## Expert Track
 
