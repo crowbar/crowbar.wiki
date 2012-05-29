@@ -20,6 +20,8 @@ the core, so join the event!
 Tracks
 --------------
 
+Note: both tracks have recommended [[homework][Essex-Deploy-Day-Homework]]
+
 The Deploy day will offer two parallel tracks for Newbies and Experts:
 
 **The Newbie Track** 
