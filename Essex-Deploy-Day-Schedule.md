@@ -36,10 +36,10 @@ Note: Advanced track will be participant driven (see list below).  We will retur
 
 | Session | Start | Start + 0:30 | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
 |:--------|:-----:|:------------:|:------------:|:------------:|:------------:|:------------:|
-| 1 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
-| 2 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
-| 3 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
-| 4 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 1 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 2 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 3 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 4 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
 
 Advanced Topic List (tentative):
    * OpenStack Essex Core 
