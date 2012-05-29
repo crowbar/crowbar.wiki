@@ -9,6 +9,8 @@ Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&li
 
 ## Network Configuration for VMs that are host addressable and have internet access
 
+The following steps MUST be run before you install Crowbar.
+
 Information you need from your system:
 * VMware NAT Gateway: 192.168.[subnet].1
 * VMware NAT DHCP Range: 192.168.[subnet].128 - 255
@@ -23,8 +25,21 @@ Information you need from your system:
 | Public Network broadcast| attributes\networks\public\broadcast | 192.168.122.255 | 192.168.[subnet].255 | move to NAT |
 | Public Network host| attributes\networks\public\ranges\host | { "start": "192.168.122.3", "end": "192.168.122.49" }, | { "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, | Lowest free block from NAT |
 | Public Network dhcp| attributes\networks\public\ranges\dhcp | { "start": "192.168.122.50", "end": "192.168.122.127" }, | { "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, | move to NAT |
-| Public Network Subnet | - | 192.168.[subnet].1 | - | - |
-| Nova Floating | - | 192.168.[subnet].1 | - | - |
+| Nova Floating vlan | attributes\networks\nova_floating\vlan | true | false | all NAT to route traffic |
+| Nova Floating subnet | attributes\networks\nova_floating\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
+| Nova Floating subnet | attributes\networks\nova_floating\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
+| Nova Floating broadcast| attributes\networks\nova_floating\broadcast | 192.168.122.255 | 192.168.[subnet].255 | move to NAT |
+| Nova Floating host| attributes\networks\nova_floating\ranges\host | { "start": "192.168.122.3", "end": "192.168.122.49" }, | { "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, | Lowest free block from NAT |
+| Nova Floating dhcp| attributes\networks\nova_floating\ranges\dhcp | { "start": "192.168.122.50", "end": "192.168.122.127" }, | { "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, | move to NAT |
+
+The new configuration will have the following blocks defined from the NAT subnet:
+1 .1 = NAT router
+1 .2 = Host IP
+1 .3-.25 = Available Static Host IPs for Crowbar 
+1 .26-.49 = Public DHCP addresses (not used)
+1 .50-64 = unused range
+1 .65-.126 = Nova Floating IP Allocation
+1 .127 = Broadcast
 
 The following configuration is required for host & outbound access from the VMs.
 
