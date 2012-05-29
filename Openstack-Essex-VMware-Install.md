@@ -17,6 +17,12 @@ Information you need from your system:
 
 | configuration | network.json key | default value | updated value | comments |
 |:-------------:|:----------------:|:-------------:|:-------------:|:--------:|
+| Network Mode | attributes\network\mode | single | dual | determines the conduit map |
+| Public Network vlan | attributes\networks\public\vlan | true | false | turn off vlan for public |
+| Public Network subnet | attributes\networks\public\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
+| Public Network broadcast| attributes\networks\public\broadcast | 192.168.122.255 | 192.168.[subnet].255 | move to NAT |
+| Public Network host| attributes\networks\public\ranges\host | { "start": "192.168.122.3", "end": "192.168.122.49" }, | { "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, | Lowest free block from NAT |
+| Public Network dhcp| attributes\networks\public\ranges\dhcp | { "start": "192.168.122.50", "end": "192.168.122.127" }, | { "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, | move to NAT |
 | Public Network Subnet | - | 192.168.[subnet].1 | - | - |
 | Nova Floating | - | 192.168.[subnet].1 | - | - |
 
