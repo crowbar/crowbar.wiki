@@ -1,3 +1,5 @@
+**This is a supplement for the [[OpenStack Essex Deploy Day]] page.**
+
 ..
 .. This page uses restructured text markup
 ..
