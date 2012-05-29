@@ -10,13 +10,13 @@ The Session start times:
 
 | Region | EDT | Session 1 | Session 2 | Session 3 | Session 4 |
 |:-------|----:|:---------:|:---------:|:---------:|:---------:|
+| Europe (-5) | -5 | 3pm | 6pm | * | * |
+| Americas Eastern | 0 | 10am | 1pm | 4pm | * |
+| Americas Central | +1 | 9am | Noon | 3pm | * |
+| Americas Mtn | +2 | *	| 11am | 2pm | 7pm | * |
+| Americas West | +3 | * | 10am | 1pm | 6pm |
+|Asia (Toyko)| +10 |* | * | * | 6/1 10 am |
 
-Europe (-5)	-5	3pm	6pm	*	*
-Americas Eastern	0	10am	1pm	4pm	*
-Americas Central	+1	9am	Noon	3pm	*
-Americas Mtn	+2	*	11am	2pm	7pm
-Americas West	+3	*	10am	1pm	6pm
-Asia (Toyko)	+10	*	*	*	6/1 10 am
 * There are no planned live venues at this time/region. You are always welcome to join online!
 
 
