@@ -22,11 +22,9 @@ The Session start times:
 ## Introduction Track
 
 Each Introduction will :
-   1 0:00 - 1:00 Deploying Essex with Crowbar
-   1 1:00 - 1:30 Q+A
 
-| Session | 0:00 - 1:00 | 1:00 - 1:30 | 1:30 - 2:00 | 2:00 - 2:30 | 2:30 - 3:00 |
-|:--------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| Session | Start | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
+|:--------|:-----:|:------------:|:------------:|:------------:|:------------:|
 | 1 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
 | 2 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
 | 3 | Deploying Essex with Crowbar | Q & A | TBD | TBD | Q & A |
@@ -36,7 +34,12 @@ Each Introduction will :
 
 Note: Advanced track will be participant driven (see list below).  We will return to Essex at the start of every loop.  All advanced topics will be managed on a Google Hangout so dialog can continue even if the main line moves to another item.
 
-[updating table]
+| Session | Start | Start + 0:30 | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
+|:--------|:-----:|:------------:|:------------:|:------------:|:------------:|:------------:|
+| 1 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 2 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 3 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 4 | Set Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
 
 Advanced Topic List (tentative):
    * OpenStack Essex Core 
