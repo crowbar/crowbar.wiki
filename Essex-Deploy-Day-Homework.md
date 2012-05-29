@@ -52,7 +52,6 @@ deploy day, since it takes takes time do download everything, and do the initial
    * Start with the Crowbar wiki https://github.com/dellcloudedge/crowbar/wiki
    * The easiest way to get up and running with Crowbar is to [set up a test
      environment](https://github.com/dellcloudedge/crowbar/blob/master/test_framework/README.testing)
-   * Follow the [build directions](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO)
+   * Follow the [build directions](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) and [video](http://youtu.be/fWtEk1rPnHY)
    * Install OpenStack using the ISO that you built!
    * Learn how to [change and commit Crowbar code](http://youtu.be/T31tQbKhLL8)
-
