@@ -77,17 +77,11 @@ To get the most out of this event, especially for the expert track, see the reco
 </table>
 
 **Join us at locations across the country (registration closes 5/29):**
-* **Austin**: Tech Ranch Austin (9111 Jollyville Rd #100, Austin, TX)
-	* [Register here](http://www.meetup.com/OpenStack-Austin/).
-* **Boston:** [Maxwell Dworkin Building](http://maps.google.com/maps?q=Harvard+University,+Cambridge,+MA) 
-	* Room #123, Harvard University, 33 Oxford St, Cambridge MA 02138
-	* [Register here](http://www.meetup.com/Openstack-Boston/).
-* **New York:** Dell Cloud Solutions Center - 1 Penn Plaza
-	* Access by Registration ONLY: [here](http://www.meetup.com/OpenStack-New-York-Meetup/events/65887462/).
-* **Sunnyvale, CA:** [Silicon Valley Cloud Center](http://maps.google.com/maps?q=222+Caspian+Dr.,+Sunnyvale,+CA,+94089,+United+States), 222 Caspian Dr., Sunnyvale, CA 94089
-	* [Register here](http://www.meetup.com/openstack/events/66262632/).
-
-* **Your local site?**: You can host a location for your OpenStack user group. We are trying to get EXTENDED TIME ZONE coverage in Europe, Asia, & South America - please contact us!
+* **Austin**: http://www.meetup.com/OpenStack-Austin
+* **Boston:** http://www.meetup.com/Openstack-Boston
+* **New York:** http://www.meetup.com/OpenStack-New-York-Meetup/events/65887462/
+* **Sunnyvale, CA:** http://www.meetup.com/openstack/events/66262632/
+* **Your local site?**: You can host a location for your OpenStack user group. We have EXTENDED TIME ZONE coverage for Europe & Asia
 
 Event Contact Info
 -----------------------
