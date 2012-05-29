@@ -21,7 +21,7 @@ The Session start times:
 
 ## Introduction Track
 
-Each Introduction will :
+We’re planning FOUR introductory sessions throughout the day ([[Essex-Deploy-Day-Homework]]). Each session should be approximately 3 hours. The first hour of the sessions will be about OpenStack Essex and installing it using Crowbar. After some Q&A, we’re going to highlight the OpenStack ecosystem. The schedule for the ecosystem is in flux and will likely shift even during the event.
 
 | Session | Start | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
 |:--------|:-----:|:------------:|:------------:|:------------:|:------------:|
@@ -41,8 +41,12 @@ Note: Advanced track will be participant driven (see list below).  We will retur
 | 3 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
 | 4 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
 
-Advanced Topic List (tentative):
-   * OpenStack Essex Core 
-   * OpenStack Quantum
-   * Deploy Documentation
-   * Heterogeneous Operating Systems
+Expected (tentative):
+
+| Topic | Leader | Hangout Link | 
+|:-----:|:------:|:------------:|
+| OpenStack Essex Core | Greg A | TBD |
+| OpenStack Quantum | Greg A | TBD |
+| Deploy Documentation | Rob H | TBD |
+| Heterogeneous Operating Systems | TBD | TBD |
+| Rabbit MQ / Create Barclamps | Greg A | TBD |
