@@ -5,16 +5,19 @@
 
 # Releases & Sprints (reverse chronological order)
 
-## v1.x [CONCEPTUAL PHASE] 
+## vNext [CONCEPTUAL PHASE] 
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
 
-## v1.4 [Alpha PHASE] OpenStack Essex,
+## v1.5 [Alpha PHASE] Cloudera v4
+* [[Cloudera Apache Hadoop Barclamps]]
+
+## v1.4 [Beta PHASE] OpenStack Essex,
 * [[OpenStack Essex Barclamps]]
 * Identification of 10 GbE networks in interface list
-* Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
-* Conversion from PDF help to integrated Markdown help
+* Dev Mode Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
+* Dev Mode Conversion from PDF help to integrated Markdown help
 
 ## v1.3 [RELEASE CANDIDATE]: Cloudera 3.7 & Crowbar Expansions
 * updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
