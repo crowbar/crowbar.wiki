@@ -1,0 +1,35 @@
+# Essex Deploy Day Schedule
+
+**This is a supplement for the [[OpenStack Essex Deploy Day]] page.**
+
+## Basic Schedule
+
+The day is split into four sessions.  For the introduction track, the sessions are mostly the same with some changes for the ecosystem presentations.  For the expert track, we start each session with OpenStack Essex specifics and then will reset the agenda based on participant input.
+
+The Session start times:
+
+| Region | EDT | Session 1 | Session 2 | Session 3 | Session 4 |
+|:-------|----:|:---------:|:---------:|:---------:|:---------:|
+
+Europe (-5)	-5	3pm	6pm	*	*
+Americas Eastern	0	10am	1pm	4pm	*
+Americas Central	+1	9am	Noon	3pm	*
+Americas Mtn	+2	*	11am	2pm	7pm
+Americas West	+3	*	10am	1pm	6pm
+Asia (Toyko)	+10	*	*	*	6/1 10 am
+* There are no planned live venues at this time/region. You are always welcome to join online!
+
+
+## Introduction Track
+
+## Expert Track
+
+Note: Advanced track will be participant driven (see list below).  We will return to Essex at the start of every loop.  All advanced topics will be managed on a Google Hangout so dialog can continue even if the main line moves to another item.
+
+[updating table]
+
+Advanced Topic List (tentative):
+   * OpenStack Essex Core 
+   * OpenStack Quantum
+   * Deploy Documentation
+   * Heterogeneous Operating Systems
