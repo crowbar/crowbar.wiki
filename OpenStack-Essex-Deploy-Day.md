@@ -35,27 +35,6 @@ This track will be a live, 2 1/2 hour screencast, broadcast globally. The newbie
 
 Here’s the schedule for the Newbie track (all times in in EST)
 
-> Session#1
-> 10:00 - 11:30 : Crowbar/OpenStack intro/Demo Live from Boston
-> 11:30 - 12:00 : Suse
-> 12:00 - 12:30 : enStratus 
-
-> Session#2
-> 1:00 - 2:30   : Crowbar/OpenStack Intro/Demo Live from Boston
-> 2:30 - 3:00   : MorphLabs
-> 3:00 - 3:30   : Opscode
-
-> Session#3
-> 4:00 - 5:30   : Crowbar/OpenStack Intro/Demo Live from Bay Area
-> 5:30 - 6:00   : OpsCode
-> 6:00 - 6:30   : InkTank
-
-> Session#4
-> 7:00 - 8:30   : Crowbar/OpenStack Intro/Demo Live from Bay Area
-> 8:30 - 9:00   : MorphLabs
-> 9:00 - 9:30   : Suse
-
-
 
 **The Experts Track**
 
