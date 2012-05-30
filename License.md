@@ -11,7 +11,7 @@ We are planning to move this into /crowbar_framework/doc/default/[barclamp]/lice
 We will accept small pushes and bug fixes; however, we ask that you sign a Contributor License Agreement (CLA) if you plan to make regular or substantial code contributions.  The CLA is based upon the Apache 2 CLA.
 
 CLAs:
-   * Individual: https://github.com/dellcloudedge/crowbar/blob/master/license/Corporate%20Contributor License%20Agreement.pdf
+   * Individual: https://github.com/dellcloudedge/crowbar/blob/master/license/Corporate%20Contributor%20License%20Agreement.pdf
    * Corporate: https://github.com/dellcloudedge/crowbar/blob/master/license/Individual%20License%20Agreement.pdf
 
 # Guidelines for Pull Requests
