@@ -6,7 +6,7 @@ On 5/31, the Dell team is organizing an [[OpenStack Essex Deploy Day]] for both 
 
 Crowbar is a platform for server provisioning and deployment from bare metal. It provides server discovery, firmware upgrades, and operating system installation using PXE Boot. It deploys applications on top of functioning operating systems using chef. 
 
-[[release notes]]
+[[release notes]] & [[license]]
 
 ## News 
 
