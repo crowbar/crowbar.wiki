@@ -109,8 +109,8 @@ To get the most out of this event, especially for the expert track, see the reco
 * For audio and live meeting use 
 <table cellspacing="5" id="table1" cellpadding="3" class="twikiTable" border="0">
   <tr><td></td><td>*Participant Code* </td><td>*Online meeting* </td><td>*Audio*</td></tr>
-  <tr><td>Newbies </td><td>7771   </td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
-  <tr><td>Experts </td><td>337331 </td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
+  <tr><td>Newbies </td><td>7106950</td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
+  <tr><td>Experts </td><td>3329019</td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
 </table>
 
 **Join us at locations across the country (registration closes 5/29):**
