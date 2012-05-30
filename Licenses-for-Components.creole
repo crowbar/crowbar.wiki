@@ -1,3 +1,6 @@
+Please review [[License]] page for more legals!
+
+
 This page is designed to track licenses conveyed by components used by Crowbar.  If you add a component, please add to this table.
 
 **Components needed for Installs**
