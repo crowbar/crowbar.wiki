@@ -33,21 +33,22 @@ Information you need from your system:
 | Nova Floating dhcp| attributes\networks\nova_floating\ranges\dhcp | { "start": "192.168.122.50", "end": "192.168.122.127" }, | { "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, | move to NAT |
 
 The new configuration will have the following blocks defined from the NAT subnet:
-1 .1 = NAT router
-1 .2 = Host IP
-1 .3-.25 = Available Static Host IPs for Crowbar 
-1 .26-.49 = Public DHCP addresses (not used)
-1 .50-64 = unused range
-1 .65-.126 = Nova Floating IP Allocation
-1 .127 = Broadcast
+
+1. .1 = NAT router
+1. .2 = Host IP
+1. .3-.25 = Available Static Host IPs for Crowbar 
+1. .26-.49 = Public DHCP addresses (not used)
+1. .50-64 = unused range
+1. .65-.126 = Nova Floating IP Allocation
+1. .127 = Broadcast
 
 The following configuration is required for host & outbound access from the VMs.
 
-1 Open VMware Virtual Network Editor and record values:
-   1 Record the subnet for this environment
-      1 E.g. 192.168.47.0/24
-b.	Record the gateway address for this NAT
-i.	E.g. 192.168.47.1
+1. Open VMware Virtual Network Editor and record values:
+   1. Record the subnet for this environment
+      E.g. 192.168.47.0/24
+   1. Record the gateway address for this NAT
+      E.g. 192.168.47.1
 ii.	It is under the NAT settings
 c.	Record the DHCP range used by the NAT
 i.	192.168.47.128-254
