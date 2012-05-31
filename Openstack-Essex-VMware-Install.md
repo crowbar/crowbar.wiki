@@ -23,10 +23,10 @@ Information you need from your system:
 | Public Network vlan | attributes\networks\public\vlan | true | false | turn off vlan for public |
 | Public Network subnet | attributes\networks\public\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
 | Public Network broadcast| attributes\networks\public\broadcast | 192.168.122.255 | 192.168.[subnet].255 | move to NAT |
+| Public Network router(gateway)| attributes\networks\public\router | 192.168.122.2 | 192.168.[subnet].1 | move to NAT |
 | Public Network host| attributes\networks\public\ranges\host | { "start": "192.168.122.3", "end": "192.168.122.49" }, | { "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, | Lowest free block from NAT |
 | Public Network dhcp| attributes\networks\public\ranges\dhcp | { "start": "192.168.122.50", "end": "192.168.122.127" }, | { "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, | move to NAT |
 | Nova Floating vlan | attributes\networks\nova_floating\vlan | true | false | all NAT to route traffic |
-| Nova Floating subnet | attributes\networks\nova_floating\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
 | Nova Floating subnet | attributes\networks\nova_floating\subet | 192.168.122.0 | 192.168.[subnet].0 | move to NAT |
 | Nova Floating broadcast| attributes\networks\nova_floating\broadcast | 192.168.122.255 | 192.168.[subnet].255 | move to NAT |
 | Nova Floating host| attributes\networks\nova_floating\ranges\host | { "start": "192.168.122.3", "end": "192.168.122.49" }, | { "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, | Lowest free block from NAT |
