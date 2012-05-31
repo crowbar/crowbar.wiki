@@ -7,6 +7,16 @@ Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&li
 
 5/29: New Video Pending!!
 
+## Special VMWare config needed
+
+The virtual machines that OpenStackis being deployed to need to have the setting 
+
+    vcpu.hotadd = FALSE   
+
+added to their configuration files (*.vmx) Without this setting, libvirt
+will hang.  You can do this with a text editor.  This change should be
+made before PXE booting them.
+
 ## Network Configuration for VMs that are host addressable and have internet access
 
 The following steps MUST be run before you install Crowbar.
