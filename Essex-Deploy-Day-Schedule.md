@@ -39,9 +39,9 @@ Note: Advanced track will be participant driven (see list below).  We will retur
 
 | Session | Start | Start + 0:30 | Start + 1:00 | Start + 1:30 | Start + 2:00 | Start + 2:30 |
 |:--------|:-----:|:------------:|:------------:|:------------:|:------------:|:------------:|
-| 1 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
-| 2 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
-| 3 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
+| 1 | Create Session Agenda | Essex Barclamps | Late Start | Late Start | OpenStack & Volume | Documentation |
+| 2 | Create Session Agenda | Essex Barclamps | Knife OpenStack | TBD | TBD | TBD |
+| 3 | Create Session Agenda | Essex Barclamps | Networking | TBD | TBD | TBD |
 | 4 | Create Session Agenda | Essex Barclamps | TBD | TBD | TBD | TBD |
 
 Expected (tentative):
