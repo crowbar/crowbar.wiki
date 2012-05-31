@@ -32,7 +32,7 @@ We’re planning FOUR introductory sessions throughout the day ([[Essex-Deploy-D
 
 ## Expert Track
 
-Google Hangout: https://plus.google.com/hangouts/_/b6717facda49458687066a3c2706c5abff012683?authuser=0&hl=en-US
+Google Hangout: https://plus.google.com/hangouts/_/28ede2b7d4580885ec6925fcac4b801a5db1e11d?authuser=0&hl=en-US
 
 
 Note: Advanced track will be participant driven (see list below).  We will return to Essex at the start of every loop.  All advanced topics will be managed on a Google Hangout so dialog can continue even if the main line moves to another item.
