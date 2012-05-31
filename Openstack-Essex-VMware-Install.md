@@ -99,8 +99,8 @@ vi.	Netmask needs to be: 255.255.255.192
 vii.	Broadcast needs to be the 127 address: 192.168.47.127
 viii.	Host range need to be 65-126.  E.g. start => 192.168.47.65 end end => 192.168.47.126
 8.	Run: cd /tftpboot/ubuntu_dvd/extra
-9.	Run: ./install fqdn of admin node
-10.	Run: crowbar network allocate_ip default <fqdn of admin node> public host 192.168.47.10
+9.	Run: ./install (fqdn of admin node)
+10.	Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10
 a.	Address allows you to force the ip for the admin node.
 b.	I used the 10 address to match the admin 10 address
 11.	Run: chef-client
