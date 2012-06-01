@@ -20,7 +20,7 @@ and the set of machines to deploy the different roles onto.
 * **[rainbows](http://rainbows.rubyforge.org/)** - a ruby web/application server
 
 ### Crowbar UI & Chef Items
-* **barclamp** - ???
+* **barclamp** - A set of Chef cookbooks, templates and other necessary logic for applying a particular role to a node, or to some set of nodes.
 * **proposal** - A combination of a barclamp and configuration which can be deployed on a Node as a role. 
 * **role** - an instance of a proposal that is active on a node.
 * **[chef](http://www.opscode.com/chef/)** - an automated configuration management platform.
