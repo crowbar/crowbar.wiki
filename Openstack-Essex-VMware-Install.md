@@ -1,11 +1,13 @@
 ## Objective
 This page is designed to help users who want to run a _complete_ OpenStack environment in a virtualized environment (VMware Workstatation 8 target) for pilot, testing or development.
 
+_ THIS CONFIGURATION IS PRELIMINARY! _
+
 *Please update as needed!*
 
 Watch the [Crowbar Overview video](http://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=6&feature=plcp) and [Essex Install video]( http://youtu.be/t_hnfYL8xYU)
 
-5/29: New Video Pending!!
+New Video showing setup: http://www.youtube.com/watch?v=JTrtVU0f9ek 
 
 ## Special VMWare config needed
 
