@@ -1,4 +1,4 @@
-# NEWS FLASH - ESSEX HACKDAY 5/31! Was a Great Success!!
+## NEWS FLASH - ESSEX HACKDAY 5/31! Was a Great Success!!
 
 On 5/31, the Dell team organized an [[OpenStack Essex Deploy Day]] for both intro & deep engineering discussions around our OpenStack Essex Release Candidate.  Please visit the event page and sign-up.
 
