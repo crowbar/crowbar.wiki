@@ -72,7 +72,7 @@ Note: You can store these in a ~/.build-crowbar.conf for easier reuse!
 
 Usage "export PARAM=VALUE"
 
-* USE_PROXY : [0] no, 1 = yes
+* USE_PROXY : [0] = no, 1 = yes
    * PROXY_HOST
    * PROXY_USER
 * ALLOW_CACHE_UPDATE : [true], false
