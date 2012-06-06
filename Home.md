@@ -1,6 +1,8 @@
 ## NEWS FLASH - ESSEX HACKDAY 5/31! Was a Great Success!!
 
-On 5/31, the Dell team organized an [[OpenStack Essex Deploy Day]] for both intro & deep engineering discussions around our OpenStack Essex Release Candidate.  Please visit the event page and sign-up.
+On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
+
+(original event-time landing page here:  [[OpenStack Essex Deploy Day]] )
 
 ## What is Crowbar?
 
