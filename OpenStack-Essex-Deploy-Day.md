@@ -1,5 +1,22 @@
 Looking for the Schedule?  Check out [[Essex Deploy Day Schedule]]
 
+## Recordings from Event
+
+_please add notes/topics to this list_
+
+* Introduction (split into 15 minute segments)
+   * Session 1: OpenStack - http://youtu.be/sDUuRWz-0GI
+   * Session 2: DevOps - http://youtu.be/K9GekE72TfM
+   * Session 3: Crowbar - http://youtu.be/Hu5W1XLGZ4o
+   * Session 4: Q & A - http://youtu.be/PVtdbw9ncHA
+   * Session 5: Nova Dashboard - http://youtu.be/DZ_q3Rl-y08
+* Ecosystem
+   * SuSE - http://youtu.be/4yGWSxo2o34
+   * enStratus - http://youtu.be/cRQrnrAJWrg
+   * Morphlabs - http://youtu.be/act1GeCeMYE
+   * Opscode - http://youtu.be/rDseNQUICtc
+   * Inktank / Ceph - missing
+
 ## 5/31/2012
 
 The [OpenStack](http://openstack.org/) Deploy hack-a-thon focuses on automation for deploying OpenStack Essex with [Dell Crowbar](http://content.dell.com/us/en/gen/d/cloud-computing/crowbar-software-framework) and Opscode Chef. This is a day-long, world-wide event bringing together developers, operators, users, ecosystem vendors and the open source cloud curious. (read below: We are looking for global sites and leaders to extend the event hours!)
