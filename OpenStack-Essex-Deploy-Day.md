@@ -124,20 +124,12 @@ To get the most out of this event, especially for the expert track, see the reco
 
 **Join us on-line:**
 * Login to the #crowbar channel on [irc.freenode.net](http://webchat.freenode.net/) for chat.
-* Registration is [not required, but requested:](http://openstack-essex-crowbar.eventbrite.com/) (so we can plan phone lines.)
-* For audio and live meeting use 
-<table cellspacing="5" id="table1" cellpadding="3" class="twikiTable" border="0">
-  <tr><td></td><td>*Participant Code* </td><td>*Online meeting* </td><td>*Audio*</td></tr>
-  <tr><td>Newbies </td><td>7106950</td><td>[Join online meeting](https://meet.dell.com/andi_abes/C8JRZVYC)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
-  <tr><td>Experts </td><td>3329019</td><td>[Join online meeting](https://meet.dell.com/andi_abes/TFN91N95)</td><td>[dial in phone numbers](EssexDeployDayPhoneNumbers)</td></tr>
-</table>
 
 **Join us at locations across the country (registration closes 5/29):**
 * **Austin**: http://www.meetup.com/OpenStack-Austin
 * **Boston:** http://www.meetup.com/Openstack-Boston
 * **New York:** http://www.meetup.com/OpenStack-New-York-Meetup/events/65887462/
 * **Sunnyvale, CA:** http://www.meetup.com/openstack/events/66262632/
-* **Your local site?**: You can host a location for your OpenStack user group. We have EXTENDED TIME ZONE coverage for Europe & Asia
 
 Event Contact Info
 -----------------------
