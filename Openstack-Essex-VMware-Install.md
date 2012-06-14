@@ -32,29 +32,29 @@ Information you need from your system:
 
 <table>
 <tr><th>configuration <th>	network.json key 	<th>default value <th>	updated value <th>	comments
-<tr><td>Network Mode 	attributes\network\mode 	single 	dual 	determines the conduit map
+<tr><td>Network Mode<td> 	attributes\network\mode<td> 	single 	<td>dual<td> 	determines the conduit map
 
-<tr><td>Public Network vlan 	attributes\networks\public\vlan 	true 	false 	turn off vlan for public
+<tr><td>Public Network vlan<td> 	attributes\networks\public\vlan<td> 	true<td> 	false<td> 	turn off vlan for public
 
-<tr><td>Public Network subnet 	attributes\networks\public\subet 	192.168.122.0 	192.168.[subnet].0 	move to NAT
+<tr><td>Public Network subnet<td> 	attributes\networks\public\subnet<td> 	192.168.122.0<td> 	192.168.[subnet].0<td> 	move to NAT
 
-<tr><td>Public Network broadcast 	attributes\networks\public\broadcast 	192.168.122.255 	192.168.[subnet].255 	move to NAT
+<tr><td>Public Network broadcast<td> 	attributes\networks\public\broadcast<td> 	192.168.122.255<td> 	192.168.[subnet].255<td> 	move to NAT
 
-<tr><td>Public Network router(gateway) 	attributes\networks\public\router 	192.168.122.2 	192.168.[subnet].1 	move to NAT
+<tr><td>Public Network router(gateway)<td> 	attributes\networks\public\router<td> 	192.168.122.2<td> 	192.168.[subnet].1<td> 	move to NAT
 
-<tr><td>Public Network host 	attributes\networks\public\ranges\host 	{ "start": "192.168.122.3", "end": "192.168.122.49" }, 	{ "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, 	Lowest free block from NAT
+<tr><td>Public Network host<td> 	attributes\networks\public\ranges\host<td> 	{ "start": "192.168.122.3", "end": "192.168.122.49" },<td> 	{ "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" },<td> 	Lowest free block from NAT
 
-<tr><td>Public Network dhcp 	attributes\networks\public\ranges\dhcp 	{ "start": "192.168.122.50", "end": "192.168.122.127" }, 	{ "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, 	move to NAT
+<tr><td>Public Network dhcp<td> 	attributes\networks\public\ranges\dhcp<td> 	{ "start": "192.168.122.50", "end": "192.168.122.127" },<td> 	{ "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" },<td> 	move to NAT
 
-<tr><td>Nova Floating vlan 	attributes\networks\nova_floating\vlan 	true 	false 	all NAT to route traffic
+<tr><td>Nova Floating vlan<td> 	attributes\networks\nova_floating\vlan<td> 	true<td> 	false<td> 	all NAT to route traffic
 
-<tr><td>Nova Floating subnet 	attributes\networks\nova_floating\subet 	192.168.122.0 	192.168.[subnet].0 	move to NAT
+<tr><td>Nova Floating subnet<td> 	attributes\networks\nova_floating\subet<td> 	192.168.122.0<td> 	192.168.[subnet].0<td> 	move to NAT
 
-<tr><td>Nova Floating broadcast 	attributes\networks\nova_floating\broadcast 	192.168.122.255 	192.168.[subnet].255 	move to NAT
+<tr><td>Nova Floating broadcast<td> 	attributes\networks\nova_floating\broadcast<td> 	192.168.122.255<td> 	192.168.[subnet].255<td> 	move to NAT
 
-<tr><td>Nova Floating host 	attributes\networks\nova_floating\ranges\host 	{ "start": "192.168.122.3", "end": "192.168.122.49" }, 	{ "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" }, 	Lowest free block from NAT
+<tr><td>Nova Floating host<td> 	attributes\networks\nova_floating\ranges\host<td> 	{ "start": "192.168.122.3", "end": "192.168.122.49" },<td> 	{ "start": "192.168.[subnet].3", "end": "192.168.[subnet].25" },<td> 	Lowest free block from NAT
 
-<tr><td>Nova Floating dhcp 	attributes\networks\nova_floating\ranges\dhcp 	{ "start": "192.168.122.50", "end": "192.168.122.127" }, 	{ "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" }, 	move to NAT
+<tr><td>Nova Floating dhcp<td> 	attributes\networks\nova_floating\ranges\dhcp<td> 	{ "start": "192.168.122.50", "end": "192.168.122.127" },<td> 	{ "start": "192.168.[subnet].26", "end": "192.168.[subnet].49" },<td> 	move to NAT
 
 </table>
 
