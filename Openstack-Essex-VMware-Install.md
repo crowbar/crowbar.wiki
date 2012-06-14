@@ -92,9 +92,16 @@ The following configuration is required for host & outbound access from the VMs.
   1. Change broadcast to figured out value from the two above -> 192.168.47.255  
   1. Change Router to the value from 1.b -> 192.168.47.1  
   1. Change the range for hosts to not overlap with the NAT DHCP range, but leave a hole for floating 
- Current default range is 2-49. Change it to not include the statics. A reasonable setup would be 3-25  E.g. start => 192.168.47.3 end => 192.168.47.25
+<pre>
+Current default range is 2-49. Change it to not include the statics. 
+A reasonable setup would be 3-25  
+E.g. start => 192.168.47.3 end => 192.168.47.25
+</pre>
   1. Change the range for dhcp to not overlap with the NAT DHCP range, but leave a hole for floating
-   1. Current default range is 50-127 Change it not include the statics. A reasonable setup would be 26-49
+<pre>
+Current default range is 50-127 Change it not include the statics. 
+A reasonable setup would be 26-49
+</pre>
   1. Edit the nova_floating network – line 176 
    1. Turn off vlans: use_vlan => false 
    1. nova_floating is a subnet mask based subset of the public network. 
