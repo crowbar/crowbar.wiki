@@ -25,7 +25,7 @@ The branches are:
 * hadoop-os-build - The Hadoop Open Source Solution (master is merged into this by dev tool).  Mostly defunct.
 
 These branches are seen in github as simple branches.  The naming convention allows dev tool and developers to identify the release from the branch.  The branches that match the table are for the development release.  The other release follow this naming convention:
-* release/**<release name>**/**<branch name>**
+* release/**release name**/**branch name**
 Where:
 * **release name** is the name of the release (other than development)
 * **branch name** is the name of the branch from the branch list above.
