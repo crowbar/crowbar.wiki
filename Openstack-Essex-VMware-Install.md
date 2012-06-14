@@ -84,16 +84,30 @@ The following configuration is required for host & outbound access from the VMs.
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
  1. Edit bc-template-network.json
-  1. Change the network node from single to dual – about line 7 b. Edit the public network stanza – line 146 i. Turn off vlans: use_vlan => false – line 149 ii. Change subnet to the values from 1.a. -> 192.168.47.0 iii. Change mask to the values from 1.a -> 255.255.255.0 iv. Change broadcast to figured out value from the two above -> 192.168.47.255 v. Change Router to the value from 1.b -> 192.168.47.1 vi. Change the range for hosts to not overlap with the NAT DHCP range, but leave a hole for floating
-    Current default range is 2-49.
-    Change it to not include the statics. A reasonable setup would be 3-25
-    E.g. start => 192.168.47.3 end => 192.168.47.25 vii. Change the range for dhcp to not overlap with the NAT DHCP range, but leave a hole for floating
-    Current default range is 50-127
-    Change it not include the statics. A reasonable setup would be 26-49 c. Edit the nova_floating network – line 176 i. Turn off vlans: use_vlan => false ii. nova_floating is a subnet mask based subset of the public network. iii. The default uses the 3rd quarter but that overlaps with the NAT default. iv. Change the network to the 2nd quarter if you followed the suggestions above. v. Subnet needs to be the 64. E.g 192.168.47.64 vi. Netmask needs to be: 255.255.255.192 vii. Broadcast needs to be the 127 address: 192.168.47.127 viii. Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
-    Run: cd /tftpboot/ubuntu_dvd/extra
-    Run: ./install (fqdn of admin node)
-    Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 a. Address allows you to force the ip for the admin node. b. I used the 10 address to match the admin 10 address
-    Run: chef-client
-    Deploy applications like normal.
+  1. Change the network node from single to dual – about line 7 
+  1. Edit the public network stanza – line 146 
+  1. Turn off vlans: use_vlan => false – line 149 
+  1. Change subnet to the values from 1.a. -> 192.168.47.0  
+  1. Change mask to the values from 1.a -> 255.255.255.0  
+  1. Change broadcast to figured out value from the two above -> 192.168.47.255  
+  1. Change Router to the value from 1.b -> 192.168.47.1  
+  1. Change the range for hosts to not overlap with the NAT DHCP range, but leave a hole for floating 
+   1. Current default range is 2-49. Change it to not include the statics. A reasonable setup would be 3-25  E.g. start => 192.168.47.3 end => 192.168.47.25 vii. Change the range for dhcp to not overlap with the NAT DHCP range, but leave a hole for floating
+   1.  Current default range is 50-127 Change it not include the statics. A reasonable setup would be 26-49
+  1. Edit the nova_floating network – line 176 
+   1. Turn off vlans: use_vlan => false 
+   1. nova_floating is a subnet mask based subset of the public network. 
+   1. The default uses the 3rd quarter but that overlaps with the NAT default. 
+   1. Change the network to the 2nd quarter if you followed the suggestions above. 
+   1. Subnet needs to be the 64. E.g 192.168.47.64
+   1. Netmask needs to be: 255.255.255.192 
+   1. Broadcast needs to be the 127 address: 192.168.47.127 
+   1. Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
+ 1. Run: cd /tftpboot/ubuntu_dvd/extra
+ 1. Run: ./install (fqdn of admin node)
+ 1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 
+  1. Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address
+ 1. Run: chef-client
+ 1. Deploy applications like normal.
 
 Last edited by juddmaltin-dell, 3 minutes ago 
