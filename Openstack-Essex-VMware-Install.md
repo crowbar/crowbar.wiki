@@ -83,9 +83,9 @@ The following configuration is required for host & outbound access from the VMs.
  1. Log in and get to root access
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
- 1. Edit bc-template-network.json
-  * Change the network node from single to dual – about line 7 
-  * Edit the public network stanza – line 146 
+1. Edit bc-template-network.json
+  1. Change the network node from single to dual – about line 7 
+  1. Edit the public network stanza – line 146 
   1. Turn off vlans: use_vlan => false – line 149 
   1. Change subnet to the values from 1.a. -> 192.168.47.0  
   1. Change mask to the values from 1.a -> 255.255.255.0  
