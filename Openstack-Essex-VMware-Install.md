@@ -57,12 +57,12 @@ The new configuration will have the following blocks defined from the NAT subnet
 The following configuration is required for host & outbound access from the VMs.
 
 1. Open VMware Virtual Network Editor and record values:
-   1. Record the subnet for this environment
+ 1. Record the subnet for this environment
       E.g. 192.168.47.0/24
-   1. Record the gateway address for this NAT
+ 1. Record the gateway address for this NAT
       E.g. 192.168.47.1
-ii.	It is under the NAT settings
-c.	Record the DHCP range used by the NAT
+     It is under the NAT settings
+ 1.	Record the DHCP range used by the NAT
 i.	192.168.47.128-254
 ii.	It is under the DHCP settings
 d.	Record the other nodes that are static on the NAT network
