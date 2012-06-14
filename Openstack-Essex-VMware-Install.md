@@ -123,6 +123,7 @@ Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.
 ## Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
  1. Run: ./install (fqdn of admin node)
+<pre>You will lose network connectivity at this point.  You'd better have a console attached.
  1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 
 <pre> Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address</pre>
  1. Run: chef-client
