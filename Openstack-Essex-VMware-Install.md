@@ -79,11 +79,14 @@ The following configuration is required for host & outbound access from the VMs.
 1. Make sure that all VMs have at least two interfaces
  1. First interface is a host-only network 
  1. Second interface is the NAT network
-1. Install the admin node VM.
- 1. Log in and get to root access
+
+1.Install the admin node VM.
+ 1. Boot from the ISO and allow it to install the OS and basics.
+
+1. Change the Crowbar Network Configuration by editing bc-template-network.json 
+ 1. Log in to your new Crowbar Admin and get to root access
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
-1. Edit bc-template-network.json
   1. Change the network node from single to dual – about line 7 
   1. Edit the public network stanza – line 146 
   1. Turn off vlans: use_vlan => false – line 149 
@@ -112,10 +115,12 @@ Netmask needs to be: 255.255.255.192
 Broadcast needs to be the 127 address: 192.168.47.127 
 Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
 </pre>
+
+1. Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
  1. Run: ./install (fqdn of admin node)
  1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 
-  1. Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address
+  <pre> Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address</pre>
  1. Run: chef-client
  1. Deploy applications like normal.
 
