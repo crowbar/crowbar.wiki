@@ -118,7 +118,7 @@ Netmask needs to be: 255.255.255.192
 Broadcast needs to be the 127 address: 192.168.47.127 
 Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
 </pre> 
-
+ 1. Save and close the file
 
 ## Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
