@@ -14,15 +14,15 @@ New Video showing setup: http://www.youtube.com/watch?v=JTrtVU0f9ek
 
 ## Special VMWare config needed
 
-The virtual machines that OpenStackis being deployed to need to have the setting
+The virtual machines that OpenStack is being deployed to need to have the setting
 
 `vcpu.hotadd = FALSE`
 
 added to their configuration files (*.vmx) Without this setting, libvirt will hang. You can do this with a text editor. This change should be made before PXE booting them.
 
-## Network Configuration for VMs that are host addressable and have internet access
+## Network Configuration for VMs that are host addressable and have Internet access
 
-The following steps MUST be run before you install Crowbar.
+*The following steps MUST be run before you install Crowbar.*
 
 Information you need from your system:
 
@@ -89,7 +89,9 @@ The following configuration is required for host & outbound access from the VMs.
  1. Log in to your new Crowbar Admin and get to root access
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
+### network.json - general
   1. Change the network node from single to dual – about line 7 
+### network.json - public network
   1. Edit the public network stanza – line 146 
   1. Turn off vlans: use_vlan => false – line 149 
   1. Change subnet to the values from above -> 192.168.47.0  
@@ -107,6 +109,7 @@ E.g. start => 192.168.47.3 end => 192.168.47.25
 Current default range is 50-127 Change it not include the statics. 
 A reasonable setup would be 26-49
 </pre>
+### network.json - nova_floating
   1. Edit the nova_floating network – line 176 
    1. Turn off vlans: use_vlan => false 
    1. nova_floating is a subnet mask based subset of the public network. 
@@ -118,14 +121,13 @@ Netmask needs to be: 255.255.255.192
 Broadcast needs to be the 127 address: 192.168.47.127 
 Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
 </pre> 
+### network.json - done
  1. Save and close the file
 
 ## Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
- 1. Run: ./install (fqdn of admin node)
-<pre>You will lose network connectivity at this point.  You'd better have a console attached.
+ 1. Run: ./install (fqdn of admin node)  This takes a long time.  Use: screen -r to watch progress.
  1. Run: cd /opt/dell/bin
-
  1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 -U crowbar -P crowbar
 <pre> Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address</pre>
  1. Run: chef-client
