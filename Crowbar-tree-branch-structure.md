@@ -31,6 +31,8 @@ Where:
 * **branch name** is the name of the branch from the branch list above.
 For example, release/fred/master is the master branch in the fred release.  release/elefante/cloudera-os-build references the Cloudera Hadoop Solution of the Elefante release.
 
+Barclamps are not as complex as the crowbar tree itself.  All work done a barclamp is done in master or the release specific version of master.  For example, the nagios barclamp has a master branch with corresponds with work done in the development release.  It also has a release/fred/master branch that represent the specific code that deals with the Fred release.  The dev tool will maintain and update these values as you go forward.  There is a special branch called empty.  This branch is used by the dev tool to allow for a checkout point for barclamps that aren't in a specific crowbar repo branch.  For example, the nova barclamp is not in master or cloudera-os-build branches.  Dev tool will set the nova barclamp branch to empty to indicate that while a branch uses the nova barclamp, the current branch of this release does not.
+
 ## Features
 
 Features are similar to releases, but are intended to be a single branch of a release for feature development.  Though they don't have to be restricted that way.  The follow the same pattern as releases except **feature **is prepended to the branch name instead of **release**.
