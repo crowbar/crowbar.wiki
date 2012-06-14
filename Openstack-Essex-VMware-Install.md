@@ -108,19 +108,21 @@ A reasonable setup would be 26-49
   1. Edit the nova_floating network – line 176 
    1. Turn off vlans: use_vlan => false 
    1. nova_floating is a subnet mask based subset of the public network. 
+
 <pre>The default uses the 3rd quarter but that overlaps with the NAT default. 
 Change the network to the 2nd quarter if you followed the suggestions above. 
 Subnet needs to be the 64. E.g 192.168.47.64
 Netmask needs to be: 255.255.255.192 
 Broadcast needs to be the 127 address: 192.168.47.127 
 Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
-</pre>
+</pre> 
+
 
 1. Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
  1. Run: ./install (fqdn of admin node)
  1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 
-  <pre> Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address</pre>
+<pre> Address allows you to force the ip for the admin node. I used the 10 address to match the admin 10 address</pre>
  1. Run: chef-client
  1. Deploy applications like normal.
 
