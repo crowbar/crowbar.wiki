@@ -71,17 +71,20 @@ The new configuration will have the following blocks defined from the NAT subnet
 
 The following configuration is required for host & outbound access from the VMs.
 
-1.    Open VMware Virtual Network Editor and record values:
- 1.        Record the subnet for this environment 
-    E.g. 192.168.47.0/24
- 1.        Record the gateway address for this NAT E.g. 192.168.47.1 It is under the NAT settings
-        Record the DHCP range used by the NAT i. 192.168.47.128-254 ii. It is under the DHCP settings d. Record the other nodes that are static on the NAT network i. My host system has a static IP on this network. ii. This can be seen by looking vmnetX (e.g. vmnet8) iii. My host is: 192.168.47.2
-    Make sure that all VMs have at least two interfaces a. First interface is a host-only network b. Second interface is the NAT network
-    Install the admin node VM.
-    Log in and get to root access
-    Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
-    Run: cp bc-template-network.json /root/network.json.backup
-    Edit bc-template-network.json a. Change the network node from single to dual – about line 7 b. Edit the public network stanza – line 146 i. Turn off vlans: use_vlan => false – line 149 ii. Change subnet to the values from 1.a. -> 192.168.47.0 iii. Change mask to the values from 1.a -> 255.255.255.0 iv. Change broadcast to figured out value from the two above -> 192.168.47.255 v. Change Router to the value from 1.b -> 192.168.47.1 vi. Change the range for hosts to not overlap with the NAT DHCP range, but leave a hole for floating
+1. Open VMware Virtual Network Editor and record values:
+ 1. Record the subnet for this environment  E.g. 192.168.47.0/24
+ 1. Record the gateway address for this NAT, it is under the NAT settings E.g. 192.168.47.1 
+ 1. Record the DHCP range used by the NAT, it is under the DHCP settings. E.g.: 192.168.47.128-254 
+ 1. Record the other nodes that are static on the NAT network. This can be seen by looking vmnetX (e.g. vmnet8) My host system has a static IP on this network. My host is: 192.168.47.2
+1. Make sure that all VMs have at least two interfaces
+ 1. First interface is a host-only network 
+ 1. Second interface is the NAT network
+1. Install the admin node VM.
+ 1. Log in and get to root access
+ 1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
+ 1. Run: cp bc-template-network.json /root/network.json.backup
+ 1. Edit bc-template-network.json
+  1. Change the network node from single to dual – about line 7 b. Edit the public network stanza – line 146 i. Turn off vlans: use_vlan => false – line 149 ii. Change subnet to the values from 1.a. -> 192.168.47.0 iii. Change mask to the values from 1.a -> 255.255.255.0 iv. Change broadcast to figured out value from the two above -> 192.168.47.255 v. Change Router to the value from 1.b -> 192.168.47.1 vi. Change the range for hosts to not overlap with the NAT DHCP range, but leave a hole for floating
     Current default range is 2-49.
     Change it to not include the statics. A reasonable setup would be 3-25
     E.g. start => 192.168.47.3 end => 192.168.47.25 vii. Change the range for dhcp to not overlap with the NAT DHCP range, but leave a hole for floating
