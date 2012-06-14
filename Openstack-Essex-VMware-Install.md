@@ -30,7 +30,8 @@ Information you need from your system:
     VMware NAT DHCP Range: 192.168.[subnet].128 - 255
     Host IP on NAT network: 192.168.[subnet].2
 
-configuration 	network.json key 	default value 	updated value 	comments
+| configuration |	network.json key 	|default value |	updated value |	comments|
+
 Network Mode 	attributes\network\mode 	single 	dual 	determines the conduit map
 Public Network vlan 	attributes\networks\public\vlan 	true 	false 	turn off vlan for public
 Public Network subnet 	attributes\networks\public\subet 	192.168.122.0 	192.168.[subnet].0 	move to NAT
