@@ -71,6 +71,8 @@ The new configuration will have the following blocks defined from the NAT subnet
 
 The following configuration is required for host & outbound access from the VMs.
 
+## Prep for Installation
+
 1. Open VMware Virtual Network Editor and record values:
  1. Record the subnet for this environment  E.g. 192.168.47.0/24
  1. Record the gateway address for this NAT, it is under the NAT settings E.g. 192.168.47.1 
@@ -80,10 +82,10 @@ The following configuration is required for host & outbound access from the VMs.
  1. First interface is a host-only network 
  1. Second interface is the NAT network
 
-1.Install the admin node VM.
+## Install the admin node VM.
  1. Boot from the ISO and allow it to install the OS and basics.
 
-1. Change the Crowbar Network Configuration by editing bc-template-network.json 
+## Change the Crowbar Network Configuration by editing bc-template-network.json 
  1. Log in to your new Crowbar Admin and get to root access
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
@@ -118,7 +120,7 @@ Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.
 </pre> 
 
 
-1. Complete the Crowbar Admin Installation
+## Complete the Crowbar Admin Installation
  1. Run: cd /tftpboot/ubuntu_dvd/extra
  1. Run: ./install (fqdn of admin node)
  1. Run: crowbar network allocate_ip default (fqdn of admin node) public host 192.168.47.10 
