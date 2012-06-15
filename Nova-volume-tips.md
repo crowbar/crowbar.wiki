@@ -5,7 +5,8 @@ For Essex, the OpenStack dashboard requires a nova-volume service to function an
 
 The nova barclamp has the following options for controlling the nova-volume used for the deployment.  
 
-| Attribute | Default | Range | Description |
+|Attribute|Default|Range|Description|
+|---------|---|-------|----------|
 | Name of Volume | nova-volumes | String | The name of the volume-group created on the nova-volume node. |
 | Type of Volume | raw | raw, local | This field indicates the type of volume to create. If raw is specified, the system attempts to use the remaining unused disks to create a volume group.  If the system doesn’t have additional free drives, the system will switch to local.  Local uses a local file in the existing filesystem based upon other parameters. |
 | Volume File Name | /var/lib/nova/volume.raw | Path | When local type is chosen or fallen back to, this field is the name of the file in the file system to use. |
@@ -19,7 +20,8 @@ Once the nova_dashboard and nova proposals are applied, the OpenStack Dashboard 
 
 The system uses volume groups in linux.  These will be on a local file or raw disks.  On the node running the volume service, the normal linux commands can be used.
 
-| Command | Data returned |
+|Command|Data returned|
+|----|-----|
 | losetup -a | Returns the loop devices.  This can be used to find the loop device mounted on the local file |
 | vgs | Returns the volume groups on the system.  This can be used to see about the nova volume group |
 | vgdisplay <nova volume group> | Detailed information about the volumes.  The name is optional. |
@@ -28,7 +30,9 @@ The system uses volume groups in linux.  These will be on a local file or raw di
 | pvs | Returns a list of physical volumes that can have volume groups.  This shows the physical drives under the volume group.  It will show the loop device from losetup |
 
 When debugging Nova volume, the following logs can be helpful.
-| Log | Machine | Data |
+
+|Log|Machine|Data|
+|----|----|----|
 | /var/log/nova/nova-volume.log | Nova Volume Service (controller usually) | Contains log info around the volume service itself. |
 | /var/log/nova/nova-api.log | Nova API Service (controller usually) | Contains log about api requests.  Can see if attach and other calls are being received |
 | /var/log/nova/nova-scheduler.log | Nova Scheduler Service (controller usually) | Contains log about scheduler requests for volume operations |
