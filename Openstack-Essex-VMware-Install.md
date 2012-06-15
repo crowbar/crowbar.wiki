@@ -89,8 +89,10 @@ The following configuration is required for host & outbound access from the VMs.
  1. Log in to your new Crowbar Admin and get to root access
  1. Run: cd /opt/dell/barclamps/network/chef/data_bags/crowbar
  1. Run: cp bc-template-network.json /root/network.json.backup
+
 ### network.json - general
   1. Change the network node from single to dual – about line 7 
+
 ### network.json - public network
   1. Edit the public network stanza – line 146 
   1. Turn off vlans: use_vlan => false – line 149 
@@ -109,6 +111,7 @@ E.g. start => 192.168.47.3 end => 192.168.47.25
 Current default range is 50-127 Change it not include the statics. 
 A reasonable setup would be 26-49
 </pre>
+
 ### network.json - nova_floating
   1. Edit the nova_floating network – line 176 
    1. Turn off vlans: use_vlan => false 
@@ -121,6 +124,7 @@ Netmask needs to be: 255.255.255.192
 Broadcast needs to be the 127 address: 192.168.47.127 
 Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.126
 </pre> 
+
 ### network.json - done
  1. Save and close the file
 
