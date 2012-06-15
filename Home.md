@@ -23,6 +23,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [Barclamp List] (https://github.com/dellcloudedge/crowbar/wiki/Barclamp-List)
 * Installing and [[Running Crowbar in VirtualBox VMs]]
 * [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
+* [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
 * [[Getting-Started-(Newbie-Guide)]]
 * [[Videos]]
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
