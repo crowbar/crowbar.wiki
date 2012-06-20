@@ -39,6 +39,48 @@ Gems updated: excon, net-scp, fog
 root@admin:~/.chef# 
 </pre>
 
-Now, grab all that API keys and whatevers..
+Setup your keystone command line environment for getting  API keys and endpoints from keystone.
 
+<pre>
+crowbar@d08-00-27-c7-e9-f4:~$ cat .openstack 
+export OS_USERNAME=admin
+export OS_PASSWORD=crowbar
+export OS_TENANT_NAME=openstack
+export OS_AUTH_URL=http://192.168.124.81:5000/v2.0
+export KEYSTONE_VERSION=2.0
+
+export SERVICE_ENDPOINT=http://192.168.124.81:35357/v2.0
+
+export SERVICE_TOKEN=980239800212
+</pre>
+
+Get the crowbar user's id:
+
+<pre>
+crowbar@d08-00-27-c7-e9-f4:~$ keystone user-list
++----------------------------------+---------+---------------------------+---------+
+|                id                | enabled |           email           |   name  |
++----------------------------------+---------+---------------------------+---------+
+| 34177f436e994d7196f6509426def1e7 | True    |                           | nova    |
+| 4eb83d126bd5496fb33619d8f40bf2df | True    |                           | admin   |
+| 6a6f15a0f97e42cdb81fd1a1a63d5e6f | True    | crowbar@admin.crowbar.org | crowbar |
+| c9d0dbd6d018427ab0d97d56f9183c21 | True    |                           | glance  |
++----------------------------------+---------+---------------------------+---------+
+</pre>
+
+Get the crowbar user's EC2 API keys - we'll use him to launch VMs in OpenStack:
+
+<pre>
+
+crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e42cdb81fd1a1a63d5e6f
++-----------+----------------------------------+----------------------------------+
+|   tenant  |              access              |              secret              |
++-----------+----------------------------------+----------------------------------+
+| openstack | 618709daa35849ff838c80f3bb44db9e | ebe7bbd2e83b44f88f1816f90646d27f |
++-----------+----------------------------------+----------------------------------+
+</pre>
+
+Back on the crowbar admin node, where the root user already has knife keys all setup:
+
+/root/.chef/knife.rb
 
