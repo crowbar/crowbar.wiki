@@ -25,7 +25,7 @@ fog is old.  gotta update it:
 
 <pre>
 gem outdated
-<yipes, lots of updated gems>
+"yipes, lots of outdated gems"
 root@admin:~/.chef# gem update fog
 Updating installed gems
 Updating fog
