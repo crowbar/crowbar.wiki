@@ -80,6 +80,8 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 +-----------+----------------------------------+----------------------------------+
 </pre>
 
+Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest using the crowbar user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client.
+
 Back on the crowbar admin node, where the root user already has knife keys all setup:
 
 /root/.chef/knife.rb
