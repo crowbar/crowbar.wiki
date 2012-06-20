@@ -80,9 +80,29 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 +-----------+----------------------------------+----------------------------------+
 </pre>
 
-Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest using the crowbar user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client.
+Find out what endpoints we have, so 'knife openstack' knows where to submit its commands.
 
-Back on the crowbar admin node, where the root user already has knife keys all setup:
+<pre>
+
+crowbar@d08-00-27-c7-e9-f4:~$ keystone endpoint-list
++----------------------------------+-----------+------------------------------------------+---------------------------------------------+---------------------------------------------+
+|                id                |   region  |                publicurl                 |                 internalurl                 |                   adminurl                  |
++----------------------------------+-----------+------------------------------------------+---------------------------------------------+---------------------------------------------+
+| 3bfd3a10828c4039bf9089fe117bc78f | RegionOne | http://192.168.1.3:8773/services/Cloud   | http://192.168.124.81:8773/services/Cloud   | http://192.168.124.81:8773/services/Admin   |
+| 818c43e3875046ee8ad2e7bd33a72c6a | RegionOne | http://192.168.1.3:8776/v1/$(tenant_id)s | http://192.168.124.81:8776/v1/$(tenant_id)s | http://192.168.124.81:8776/v1/$(tenant_id)s |
+| 8878fb7603324b5caac85e3193c298ca | RegionOne | http://192.168.1.3:8774/v2/$(tenant_id)s | http://192.168.124.81:8774/v2/$(tenant_id)s | http://192.168.124.81:8774/v2/$(tenant_id)s |
+| 9e23e18e95a6406b948c38deb788ef2a | RegionOne | http://192.168.124.81:9292/v1            | http://192.168.124.81:9292/v1               | http://192.168.124.81:9292/v1               |
+| bce89b7418254d37bc93ae990badfce3 | RegionOne | http://192.168.124.81:5000/v2.0          | http://192.168.124.81:5000/v2.0             | http://192.168.124.81:35357/v2.0            |
++----------------------------------+-----------+------------------------------------------+---------------------------------------------+---------------------------------------------+
+crowbar@d08-00-27-c7-e9-f4:~$ 
+</pre>
+Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest using the crowbar user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client, when you try to add the following configs to enable "knife openstack."
+
+Setup the user's knife environment:
+
+
+
+crowbar admin node, where the root user already has knife keys all setup:
 
 /root/.chef/knife.rb
 
