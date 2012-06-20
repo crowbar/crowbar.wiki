@@ -26,6 +26,7 @@ Note: these instructions are for Ubuntu-12.04, CentOS-6.2 & RHEL-6.2! The build 
 
 if you're using an older version of Ubuntu, you might need to do the following  (as root):
 `cd /usr/share/debootstrap/scripts/gutsy
+
 ln -s gutsy precise
 `
 
