@@ -25,8 +25,9 @@ Of course, you still need to run the ISO to build a staged OS that can [[Install
 Note: these instructions are for Ubuntu-12.04, CentOS-6.2 & RHEL-6.2! The build machine should have enough memory (more than 360 MB, 2GB is ideal) otherwise it could fail during the build process.
 
 if you're using an older version of Ubuntu, you might need to do the following  (as root):
-cd /usr/share/debootstrap/scripts/gutsy
+`cd /usr/share/debootstrap/scripts/gutsy
 ln -s gutsy precise
+`
 
 
 ##Building Sledgehammer (if it doesn't exist)
