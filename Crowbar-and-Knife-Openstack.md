@@ -21,6 +21,24 @@ root@admin:/etc/apt# knife node list
 </pre>
 Looks good.  Hate then names.  I wish Crowbar would shove the node names down the throat of Chef.
 
+fog is old.  gotta update it:
+
+<pre>
+gem outdated
+<yipes, lots of updated gems>
+root@admin:~/.chef# gem update fog
+Updating installed gems
+Updating fog
+Fetching: excon-0.13.4.gem (100%)
+Fetching: net-scp-1.0.4.gem (100%)
+Fetching: fog-1.3.1.gem (100%)
+Successfully installed excon-0.13.4
+Successfully installed net-scp-1.0.4
+Successfully installed fog-1.3.1
+Gems updated: excon, net-scp, fog
+root@admin:~/.chef# 
+</pre>
+
 Now, grab all that API keys and whatevers..
 
 
