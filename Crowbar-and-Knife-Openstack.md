@@ -6,6 +6,8 @@
 
 1) adding dependent libs: the proper libs (as of 6/21/2012) are not included in the Crowbar ISO.  Your chef_client node will need to get gems and libs, detailed below.
 
+1) Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest creating devops user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client, when you try to add the following configs to enable "knife openstack."
+
 ## Create a chef_client for knife openstack work (unless you already have created one for your own stuff)
 
 Create an OS user (devops) on the admin node.
@@ -93,10 +95,12 @@ Gems updated: excon, net-scp, fog
 root@admin:~/.chef# 
 </pre>
 
+## Keystone Auth Setup
+
 Setup your keystone command line environment for getting  API keys and endpoints from keystone.
 
 <pre>
-crowbar@d08-00-27-c7-e9-f4:~$ cat .openstack 
+devops@admin:~$ cat openstack_env 
 export OS_USERNAME=admin
 export OS_PASSWORD=crowbar
 export OS_TENANT_NAME=openstack
@@ -150,13 +154,4 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone endpoint-list
 +----------------------------------+-----------+------------------------------------------+---------------------------------------------+---------------------------------------------+
 crowbar@d08-00-27-c7-e9-f4:~$ 
 </pre>
-Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest using the crowbar user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client, when you try to add the following configs to enable "knife openstack."
-
-Setup the user's knife environment:
-
-
-
-crowbar admin node, where the root user already has knife keys all setup:
-
-/root/.chef/knife.rb
 
