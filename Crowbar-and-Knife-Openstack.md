@@ -6,6 +6,8 @@
 
 1) the proper libs (as of 6/21/2012) are not included in the Crobar ISO.  Your chef_client node will need to get gems and libs, detailed below.
 
+## Setting up Dependencies via Apt (Ubuntu)
+
 **Of course** it doesn't work out of the box with Crowbar's Ubuntu - needs an access list to get libxslt-dev
 
 `deb http://us.archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse`
