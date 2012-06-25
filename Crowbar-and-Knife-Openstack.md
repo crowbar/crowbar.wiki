@@ -178,5 +178,13 @@ knife[:openstack_secret_access_key] = "5ad001b2dafb472eac03cbf7d6d26c38"
 knife[:openstack_api_endpoint]      = "http://192.168.124.81:8773/services/Cloud"
 </pre>
 
-And now give it a shot!
+And now give it a shot!  Let's find the names of OS images we can launch:
 
+<pre>
+devops@admin:~$ knife openstack image list
+ID                          Kernel ID                   Architecture                Root Store                  Name                        Locat                  
+ami-00000003                aki-00000001                                            instance-store              ubuntu-11.04-image          None untu-11.04-image) 
+ari-00000002                                                                        instance-store              ubuntu-11.04-initrd         None untu-11.04-initrd)
+aki-00000001                                                                        instance-store              ubuntu-11.04-kernel         None untu-11.04-kernel)
+devops@admin:~$ 
+</pre>
