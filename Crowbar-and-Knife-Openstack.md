@@ -50,6 +50,12 @@ root@admin:~# knife client create devops -a -f /home/devops/.chef/devops.pem
 }
 </pre>
 
+Make sure Mr. Devops can read the new pem file in his name:
+
+<pre>
+root@admin:~/# chown devops /home/devops/.chef/devops.pem
+</pre>
+
 Now make sure knife works:
 
 <pre>
