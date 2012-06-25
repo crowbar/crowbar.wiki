@@ -1,4 +1,4 @@
-# Important Introductory Remarks
+## Important Introductory Remarks
 
 1) chef authentication is required.  "knife openstack create" implies "knife bootstrap," which requires a valid chef_client (and now the crowbar chef_client)
 
