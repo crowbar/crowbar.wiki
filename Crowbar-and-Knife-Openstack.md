@@ -8,7 +8,53 @@
 
 ## Create a chef_client for knife openstack work (unless you already have created one for your own stuff)
 
+Create an OS user (devops) on the admin node.
 
+<pre>
+root@admin:~# adduser devops
+Adding user `devops' ...
+
+root@admin:~# mkdir /home/devops/.chef
+root@admin:~# chown devops /home/devops/.chef
+
+</pre>
+
+Create a knife.rb file:
+
+<pre>
+
+
+Create a chef_client and client.pem file for the devops user:
+
+<pre>
+root@admin:~# knife client create devops -a -f /home/devops/.chef/devops.pem
+
+{
+  "json_class": "Chef::ApiClient",
+  "name": "devops",
+  "chef_type": "client",
+  "admin": true,
+  "public_key": null
+}
+</pre>
+
+Setup knife.rb for Mr. DevOps
+
+<pre>
+
+
+</pre>
+
+Now make sure knife works:
+
+<pre>
+root@admin:/etc/apt# knife node list
+  admin.crowbar.org
+  d08-00-27-49-11-e3.crowbar.org
+  d08-00-27-c7-e9-f4.crowbar.org
+  d08-00-27-f3-ab-32.crowbar.org
+</pre>
+Looks good.  Hate then names.  I wish Crowbar would shove the node names down the throat of Chef.
 
 ## Setting up Dependencies via Apt (Ubuntu)
 
@@ -24,16 +70,6 @@
 
 OK!
 
-Now make sure knife works:
-
-<pre>
-root@admin:/etc/apt# knife node list
-  admin.crowbar.org
-  d08-00-27-49-11-e3.crowbar.org
-  d08-00-27-c7-e9-f4.crowbar.org
-  d08-00-27-f3-ab-32.crowbar.org
-</pre>
-Looks good.  Hate then names.  I wish Crowbar would shove the node names down the throat of Chef.
 
 fog is old.  gotta update it:
 
