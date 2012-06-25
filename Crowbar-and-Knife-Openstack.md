@@ -22,7 +22,17 @@ root@admin:~# chown devops /home/devops/.chef
 Create a knife.rb file:
 
 <pre>
-
+devops@admin:~$ vi /home/devops/.chef/knife.rb
+node_name               "devops"
+client_key              "/home/devops/.chef/devops.pem"
+chef_server_url         "http://192.168.124.10:4000"
+log_level               :debug
+log_location            STDOUT
+validation_client_name  'chef-validator'
+validation_key          '/home/devops/.chef/validation.pem'
+cache_type              'BasicFile'
+cookbook_path           '/home/devops/cookbooks'
+</pre>
 
 Create a chef_client and client.pem file for the devops user:
 
