@@ -1,3 +1,11 @@
+# Important Introductory Remarks
+
+1) chef authentication is required.  "knife openstack create" implies "knife bootstrap," which requires a valid chef_client (and now the crowbar chef_client)
+
+1) the crowbar chef_client user cannot be used with knife.  You must create your own user with admin privs.
+
+1) the proper libs (as of 6/21/2012) are not included in the Crobar ISO.  Your chef_client node will need to get gems and libs, detailed below.
+
 **Of course** it doesn't work out of the box with Crowbar's Ubuntu - needs an access list to get libxslt-dev
 
 `deb http://us.archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse`
