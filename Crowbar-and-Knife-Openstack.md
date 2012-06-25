@@ -168,3 +168,15 @@ crowbar@d08-00-27-c7-e9-f4:~$
 
 ## Use that Auth information back on your Admin node to issue 'knife openstack' commands.
 
+APPEND the following to your /home/devops/.chef/knife.rb
+
+<pre>
+### Note: You may need to append the :openstack_access_key_id with ":$PROJECT_NAME", if it differs from your OpenStack Username.
+knife[:openstack_access_key_id]     = "5b43cdd4773a42009b5e7166783a8799"
+knife[:openstack_secret_access_key] = "5ad001b2dafb472eac03cbf7d6d26c38"
+#### Note: If you are not proxying HTTPS to the OpenStack EC2 API port, the scheme should be HTTP, and the PORT is 8773.
+knife[:openstack_api_endpoint]      = "http://192.168.124.81:8773/services/Cloud"
+</pre>
+
+And now give it a shot!
+
