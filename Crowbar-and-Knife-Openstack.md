@@ -97,18 +97,23 @@ root@admin:~/.chef#
 
 ## Keystone Auth Setup
 
-Setup your keystone command line environment for getting  API keys and endpoints from keystone.
+### Collect Keystone and Nova information for Auth
+
+Setup your keystone command line environment ON THE KEYSTONE SERVER, for getting API keys and endpoints from keystone.
 
 <pre>
-devops@admin:~$ cat openstack_env 
+crowbar@d08-00-27-c7-e9-f4:~$ cat openstack_env 
 export OS_USERNAME=admin
 export OS_PASSWORD=crowbar
 export OS_TENANT_NAME=openstack
+# IP of the Keystone Server
 export OS_AUTH_URL=http://192.168.124.81:5000/v2.0
 export KEYSTONE_VERSION=2.0
 
+# IP of the Keystone Server
 export SERVICE_ENDPOINT=http://192.168.124.81:35357/v2.0
 
+# the SERVICE_TOKEN is from /etc/keystone/keystone.conf
 export SERVICE_TOKEN=980239800212
 </pre>
 
@@ -154,4 +159,6 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone endpoint-list
 +----------------------------------+-----------+------------------------------------------+---------------------------------------------+---------------------------------------------+
 crowbar@d08-00-27-c7-e9-f4:~$ 
 </pre>
+
+## Use that Auth information back on your Admin node to issue 'knife openstack' commands.
 
