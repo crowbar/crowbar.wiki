@@ -11,18 +11,18 @@
 Create an OS user (devops) on the admin node.
 
 <pre>
-root@admin:~# adduser devops
+root@admin:~/# adduser devops
 Adding user `devops' ...
 
-root@admin:~# mkdir /home/devops/.chef
-root@admin:~# chown devops /home/devops/.chef
+root@admin:~/# mkdir /home/devops/.chef
+root@admin:~/# chown devops /home/devops/.chef
 
 </pre>
 
 Create a knife.rb file:
 
 <pre>
-devops@admin:~$ vi /home/devops/.chef/knife.rb
+devops@admin:~/$ vi /home/devops/.chef/knife.rb
 node_name               "devops"
 client_key              "/home/devops/.chef/devops.pem"
 chef_server_url         "http://192.168.124.10:4000"
@@ -48,22 +48,16 @@ root@admin:~# knife client create devops -a -f /home/devops/.chef/devops.pem
 }
 </pre>
 
-Setup knife.rb for Mr. DevOps
-
-<pre>
-
-
-</pre>
-
 Now make sure knife works:
 
 <pre>
-root@admin:/etc/apt# knife node list
+devops@admin:~$ knife node list
   admin.crowbar.org
   d08-00-27-49-11-e3.crowbar.org
   d08-00-27-c7-e9-f4.crowbar.org
   d08-00-27-f3-ab-32.crowbar.org
 </pre>
+
 Looks good.  Hate then names.  I wish Crowbar would shove the node names down the throat of Chef.
 
 ## Setting up Dependencies via Apt (Ubuntu)
