@@ -4,7 +4,11 @@
 
 1) the crowbar chef_client user cannot be used with knife.  You must create your own user with admin privs.
 
-1) the proper libs (as of 6/21/2012) are not included in the Crobar ISO.  Your chef_client node will need to get gems and libs, detailed below.
+1) adding dependent libs: the proper libs (as of 6/21/2012) are not included in the Crowbar ISO.  Your chef_client node will need to get gems and libs, detailed below.
+
+## Create a chef_client for knife openstack work (unless you already have created one for your own stuff)
+
+
 
 ## Setting up Dependencies via Apt (Ubuntu)
 
