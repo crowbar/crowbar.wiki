@@ -188,3 +188,12 @@ ari-00000002                                                                    
 aki-00000001                                                                        instance-store              ubuntu-11.04-kernel         None untu-11.04-kernel)
 devops@admin:~$ 
 </pre>
+
+Now let's try launching a machine:
+
+<pre>
+knife openstack server create 'role[webserver]' -I ami-00000003 -f m1.small 
+
+</pre>
+
+knife openstack server create 'role[webserver]' -I ami-00000003 -f m1.small -A 'Your OpenStack Access Key ID' -K 'Your OpenStack Secret Access Key' --openstack-api-endpoint 'https://cloud.mycompany.com/v1.0'
