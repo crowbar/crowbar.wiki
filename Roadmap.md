@@ -1,20 +1,18 @@
-## Current Status
+## Current Status (definitions: [[Crowbar-tree-branch-structure]])
 * Head: 1.3 release (beta!)
 * Stable: v1.2 tag (isos on http://crowbar.zehicle.com)
 * Roadmap voting on Facebook: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
 
 # Releases & Sprints (reverse chronological order)
 
-## vNext [CONCEPTUAL PHASE] 
+## v2.0 [CONCEPTUAL PHASE] 
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
 
-## v1.5 [Alpha PHASE] Cloudera v4
-* [[Cloudera Apache Hadoop Barclamps]]
-
-## v1.4 [Beta PHASE] OpenStack Essex,
+## v1.4 [Release Candidate PHASE] OpenStack Essex & Cloudera v4
 * [[OpenStack Essex Barclamps]]
+* [[Cloudera Apache Hadoop Barclamps]]
 * Identification of 10 GbE networks in interface list
 * Dev Mode Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
 * Dev Mode Conversion from PDF help to integrated Markdown help
