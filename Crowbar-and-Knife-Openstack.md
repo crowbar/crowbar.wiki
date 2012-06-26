@@ -152,8 +152,6 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 becomes...
 
 <pre>
-
-<pre>
 knife[:openstack_access_key_id] = "618709daa35849ff838c80f3bb44db9e"
 knife[:openstack_secret_access_key] = "ebe7bbd2e83b44f88f1816f90646d27f"
 </pre>
