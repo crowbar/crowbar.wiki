@@ -137,7 +137,7 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone user-list
 +----------------------------------+---------+---------------------------+---------+
 </pre>
 
-Get the crowbar user's EC2 API keys - we'll use him to launch VMs in OpenStack:
+Get the crowbar user's EC2 API keys. In the next section of documentation we'll use this access and secret key  to launch VMs in OpenStack via our .chef/knife.rb file:
 
 <pre>
 
@@ -148,6 +148,16 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 | openstack | 618709daa35849ff838c80f3bb44db9e | ebe7bbd2e83b44f88f1816f90646d27f |
 +-----------+----------------------------------+----------------------------------+
 </pre>
+
+becomes...
+
+<pre>
+
+<pre>
+knife[:openstack_access_key_id] = "618709daa35849ff838c80f3bb44db9e"
+knife[:openstack_secret_access_key] = "ebe7bbd2e83b44f88f1816f90646d27f"
+</pre>
+
 
 Find out what endpoints we have, so 'knife openstack' knows where to submit its commands.
 
@@ -168,15 +178,17 @@ crowbar@d08-00-27-c7-e9-f4:~$
 
 ## Use that Auth information back on your Admin node to issue 'knife openstack' commands.
 
-APPEND the following to your /home/devops/.chef/knife.rb
+APPEND the following to your /home/devops/.chef/knife.rb  
 
 <pre>
 ### Note: You may need to append the :openstack_access_key_id with ":$PROJECT_NAME", if it differs from your OpenStack Username.
-knife[:openstack_access_key_id]     = "5b43cdd4773a42009b5e7166783a8799"
-knife[:openstack_secret_access_key] = "5ad001b2dafb472eac03cbf7d6d26c38"
+knife[:openstack_access_key_id]     = "618709daa35849ff838c80f3bb44db9e"
+knife[:openstack_secret_access_key] = "ebe7bbd2e83b44f88f1816f90646d27f"
 #### Note: If you are not proxying HTTPS to the OpenStack EC2 API port, the scheme should be HTTP, and the PORT is 8773.
 knife[:openstack_api_endpoint]      = "http://192.168.124.81:8773/services/Cloud"
 </pre>
+
+
 
 And now give it a shot!  Let's find the names of OS images we can launch:
 
