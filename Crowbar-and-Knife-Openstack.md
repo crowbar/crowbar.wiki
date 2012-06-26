@@ -6,7 +6,9 @@
 
 1) adding dependent libs: the proper libs (as of 6/21/2012) are not included in the Crowbar ISO.  Your chef_client node will need to get gems and libs, detailed below.
 
-1) Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest creating devops user on any node.  If you use the root user on the Crowbar Admin box, his .chef/knife.rb file will be overwritten by chef-client, when you try to add the following configs to enable "knife openstack."
+1) Now you have to decide which user and host you want to run the knife openstack commands from.  I suggest creating "devops" user on any node.  I chose the crowbar admin node, just because I already set it up for Internet access, so I could easily download the dependent apt packages.  
+
+1) If you use the root user on the Crowbar Admin box, root's .chef/knife.rb file will be overwritten by chef-client when you try to add the following configs to enable "knife openstack."  Use, as above, a different user (and not crowbar, either.)
 
 ## Create a chef_client for knife openstack work (unless you already have created one for your own stuff)
 
@@ -36,8 +38,10 @@ cache_type              'BasicFile'
 cookbook_path           '/home/devops/cookbooks'
 
 # values for the below filled in with keystone query commands:
-knife[:openstack_access_key_id] = "filled in soon"
+knife[:openstack_access_key_id]     = "filled in soon"
 knife[:openstack_secret_access_key] = "filled in soon"
+knife[:openstack_api_endpoint]      = "filled in soon"
+knife[:openstack_ssh_key_id]        = "filled in soon"
 
 </pre>
 
@@ -145,15 +149,15 @@ Gems updated: excon, net-scp, fog
 root@admin:~/.chef# 
 </pre>
 
-## Keystone Auth Setup
+## Keystone and Nova auth setup
 
-### Collect Keystone and Nova information for Auth
+### Collect Keystone information for Auth
 
 Setup your keystone command line environment ON THE KEYSTONE SERVER, for getting API keys and endpoints from keystone.
 
 <pre>
 crowbar@d08-00-27-c7-e9-f4:~$ cat openstack_env 
-export OS_USERNAME=admin
+export OS_USERNAME=crowbar
 export OS_PASSWORD=crowbar
 export OS_TENANT_NAME=openstack
 # IP of the Keystone Server
@@ -193,7 +197,7 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 +-----------+----------------------------------+----------------------------------+
 </pre>
 
-becomes in the crowbar admin node's devops user /home/devops/.chef/knife.rb  
+becomes in the devops user's /home/devops/.chef/knife.rb  
 
 <pre>
 knife[:openstack_access_key_id] = "618709daa35849ff838c80f3bb44db9e"
@@ -218,22 +222,35 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone endpoint-list
 crowbar@d08-00-27-c7-e9-f4:~$ 
 </pre>
 
-Becomes in the crowbar admin server's devops user's /home/devops/.chef/knife.rb:
+Becomes in the devops user's /home/devops/.chef/knife.rb:
 
 <pre>
 knife[:openstack_api_endpoint]      = "http://192.168.124.81:8773/services/Cloud"
 </pre>
 
+### Setup Nova SSH keys for post-install auth
+
 Now lets load up that ssh key into nova and drop that in the knife config file as well!
 
 <pre>
-devops@admin:~/.ssh$ scp devops_key.pub crowbar@192.168.124.81:
-crowbar@192.168.124.81's password:
-devops_key.pub                                                                                                                                              100%  406     0.4KB/s   00:00
-devops@admin:~/.ssh$             
+crowbar@d08-00-27-c7-e9-f4:~$ nova keypair-add --pub_key devops_key.pub devopskey
+crowbar@d08-00-27-c7-e9-f4:~$ nova keypair-list
++-----------+-------------------------------------------------+
+|    Name   |                   Fingerprint                   |
++-----------+-------------------------------------------------+
+| devopskey | b0:b6:f7:66:a0:09:b9:5f:31:71:c7:90:96:6e:d2:dc |
++-----------+-------------------------------------------------+
+crowbar@d08-00-27-c7-e9-f4:~$ 
 </pre>
 
-## Go back to Admin node to issue 'knife openstack' commands.
+Which makes the devops user's .chef/knife.rb file have this value:
+
+<pre>
+knife[:openstack_ssh_key_id]    = "devopskey"
+</pre>
+
+
+## Go back to the node with the devops user to issue 'knife openstack' commands.
 
 And now give it a shot!  Let's find the names of OS images we can launch:
 
