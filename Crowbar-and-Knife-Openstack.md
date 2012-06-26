@@ -34,6 +34,11 @@ validation_client_name  'chef-validator'
 validation_key          '/home/devops/.chef/validation.pem'
 cache_type              'BasicFile'
 cookbook_path           '/home/devops/cookbooks'
+
+# values for the below filled in with keystone query commands:
+knife[:openstack_access_key_id] = "filled in soon"
+knife[:openstack_secret_access_key] = "filled in soon"
+
 </pre>
 
 Create a chef_client and client.pem file for the devops user:
@@ -67,6 +72,45 @@ devops@admin:~$ knife node list
 </pre>
 
 Looks good.  Hate then names.  I wish Crowbar would shove the node names down the throat of Chef.
+
+Let's make Mr. Devops an ssh keypair and send them over to the nova manager server for upload into nova.
+
+<pre>
+devops@admin:~$ ssh-keygen
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/devops/.ssh/id_rsa):
+Created directory '/home/devops/.ssh'.
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /home/devops/.ssh/id_rsa.
+Your public key has been saved in /home/devops/.ssh/id_rsa.pub.
+The key fingerprint is:
+b0:b6:f7:66:a0:09:b9:5f:31:71:c7:90:96:6e:d2:dc devops@admin.crowbar.org
+The key's randomart image is:
++--[ RSA 2048]----+
+|          .o     |
+|          +o     |
+|      . .=..o    |
+|       o.o=.E    |
+|     .o So       |
+|    o. ..o       |
+|     o.oo.       |
+|    . oo .o      |
+|     ..  o.      |
++-----------------+
+devops@admin:~$ cd .ssh/
+devops@admin:~/.ssh$ ls
+id_rsa  id_rsa.pub
+</pre>
+
+Now lets rename it and copy it over to the nova management node:
+<pre>
+devops@admin:~/.ssh$ cp id_rsa.pub devops_key.pub
+devops@admin:~/.ssh$ scp devops_key.pub crowbar@192.168.124.81:
+crowbar@192.168.124.81's password:
+devops_key.pub                                                                                                                                              100%  406     0.4KB/s   00:00
+devops@admin:~/.ssh$             
+</pre>
 
 ## Setting up Dependencies via Apt (Ubuntu)
 
@@ -149,7 +193,7 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone ec2-credentials-list --user 6a6f15a0f97e4
 +-----------+----------------------------------+----------------------------------+
 </pre>
 
-becomes...
+becomes in the crowbar admin node's devops user /home/devops/.chef/knife.rb  
 
 <pre>
 knife[:openstack_access_key_id] = "618709daa35849ff838c80f3bb44db9e"
@@ -174,19 +218,22 @@ crowbar@d08-00-27-c7-e9-f4:~$ keystone endpoint-list
 crowbar@d08-00-27-c7-e9-f4:~$ 
 </pre>
 
-## Use that Auth information back on your Admin node to issue 'knife openstack' commands.
-
-APPEND the following to your /home/devops/.chef/knife.rb  
+Becomes in the crowbar admin server's devops user's /home/devops/.chef/knife.rb:
 
 <pre>
-### Note: You may need to append the :openstack_access_key_id with ":$PROJECT_NAME", if it differs from your OpenStack Username.
-knife[:openstack_access_key_id]     = "618709daa35849ff838c80f3bb44db9e"
-knife[:openstack_secret_access_key] = "ebe7bbd2e83b44f88f1816f90646d27f"
-#### Note: If you are not proxying HTTPS to the OpenStack EC2 API port, the scheme should be HTTP, and the PORT is 8773.
 knife[:openstack_api_endpoint]      = "http://192.168.124.81:8773/services/Cloud"
 </pre>
 
+Now lets load up that ssh key into nova and drop that in the knife config file as well!
 
+<pre>
+devops@admin:~/.ssh$ scp devops_key.pub crowbar@192.168.124.81:
+crowbar@192.168.124.81's password:
+devops_key.pub                                                                                                                                              100%  406     0.4KB/s   00:00
+devops@admin:~/.ssh$             
+</pre>
+
+## Go back to Admin node to issue 'knife openstack' commands.
 
 And now give it a shot!  Let's find the names of OS images we can launch:
 
@@ -205,5 +252,3 @@ Now let's try launching a machine:
 knife openstack server create 'role[webserver]' -I ami-00000003 -f m1.small 
 
 </pre>
-
-knife openstack server create 'role[webserver]' -I ami-00000003 -f m1.small -A 'Your OpenStack Access Key ID' -K 'Your OpenStack Secret Access Key' --openstack-api-endpoint 'https://cloud.mycompany.com/v1.0'
