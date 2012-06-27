@@ -1,9 +1,3 @@
-## NEWS FLASH - ESSEX HACKDAY 5/31! Was a Great Success!!
-
-On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
-
-(original event-time landing page here:  [[OpenStack Essex Deploy Day]] )
-
 ## What is Crowbar?
 
 Crowbar is a platform for server provisioning and deployment from bare metal. It provides server discovery, firmware upgrades, and operating system installation using PXE Boot. It deploys applications on top of functioning operating systems using chef. 
@@ -12,7 +6,8 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ## News 
 
-[[Roadmap]]: CROWBAR 1.3 is released.   1.4 is in Beta
+* 6/27 [[Roadmap]]: 1.4 is Release Candidate
+* 5/31 HACKDAY a Great Success!!  On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
 
 ## Documentation
 
