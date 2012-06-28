@@ -11,22 +11,36 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ## Documentation
 
+### Basic Crowbar
+
 * [Dell Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf)
 * [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf)
 * [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
-* [Crowbar-Openstack Networking Visio Diagram](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
-* [Barclamp List] (https://github.com/dellcloudedge/crowbar/wiki/Barclamp-List)
 * Installing and [[Running Crowbar in VirtualBox VMs]]
-* [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
-* [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
 * [[Getting-Started-(Newbie-Guide)]]
 * [[Videos]]
 * [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
-* [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [[Crowbar Tree/Branch Structure]]
 * [[Roadmap]] (and [[Release-notes]])
+
+### Crowbar's Barclamps
+
+* [Barclamp List] (https://github.com/dellcloudedge/crowbar/wiki/Barclamp-List)
+
+###  Crowbar and Openstack
+
+* https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack
+* [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
+* [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
+* [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
+* [Crowbar-Openstack Networking Visio Diagram](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
+
+### Developers and Users
+
 * [[Tips and Tricks]]
 * [[How to contribute]]
+
+
 
 ## Downloads
 
