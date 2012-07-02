@@ -7,7 +7,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 ## News 
 
 * 6/27 [[Roadmap]]: 1.4 is Release Candidate
-* 5/31 HACKDAY a Great Success!!  On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
+* 5/31 [[OpenStack-Essex-Deploy-Day]] was a Great Success!!  On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
 
 ## Documentation
 
