@@ -95,9 +95,3 @@ We recommend you consult the ./dev command line help, and also [README.dev-and-w
 A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
 
-#### Alternative to building Sledgehammer
-   1. get Sledgehammer
-   1. mkdir ~/.crowbar-build-cache
-   1. cd ~/.crowbar-build-cache
-   1. wget http://crowbar.zehicle.com/sledgehammer-tftpboot.tar.gz
-   1. tar -xzvf sledgehammer-tftpboot.tar.gz
