@@ -4,7 +4,7 @@
 
 # Releases & Sprints (reverse chronological order)
 
-## v2.0 [CONCEPTUAL PHASE] 
+## [[Crowbar 2.0]] [DESIGN PHASE] 
 * include heterogeneous OS (OS can be different than Crowbar admin), 
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
