@@ -1,7 +1,6 @@
 ## Current Status (definitions: [[Crowbar-tree-branch-structure]])
-* Head: 1.3 release (beta!)
-* Stable: v1.2 tag (isos on http://crowbar.zehicle.com)
-* Roadmap voting on Facebook: http://www.facebook.com/pages/Crowbar/248754248491140?sk=wall 
+* Head: 2.0 !
+* Stable: v1.4 "Fred" tag
 
 # Releases & Sprints (reverse chronological order)
 
@@ -10,14 +9,14 @@
 * architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
 * [[Barclamp Wish List]]
 
-## v1.4 [Release Candidate PHASE] OpenStack Essex & Cloudera v4
+## v1.4 "Fred": OpenStack Essex & Cloudera v4
 * [[OpenStack Essex Barclamps]]
 * [[Cloudera Apache Hadoop Barclamps]]
 * Identification of 10 GbE networks in interface list
 * Dev Mode Additional UI pages to for Node Families, Conduit Mapping, Node Actions, Proposals
 * Dev Mode Conversion from PDF help to integrated Markdown help
 
-## v1.3 [RELEASE CANDIDATE]: Cloudera 3.7 & Crowbar Expansions
+## v1.3 "Elefante": Cloudera 3.7 & Crowbar Expansions
 * updating core OS (Ubuntu 12.4 & 11.x, CentOS/RHEL 6.x)
 * update discovery image to Centos6.2 (aka Sledgehammer)
 * architecture design to support external entity/managed nodes (required for switch, SAN, blade chassis). 
@@ -39,9 +38,9 @@ Note: in 1.3 we are laying the foundations for gated check-ins using the dev too
 * [[Sprint 120105 Plan]]: Evaluation & Design
 * [[Sprint 120119 Plan]]: Implementation Begins
 
-## v1.2 [LATEST STABLE]: OpenStack Diablo 
+## v1.2 "Fledermaus": OpenStack Diablo 
 
-Tag: **v1.2** and [[Release-notes]]
+[[Release-notes]]
 
 This release is focused on supporting OpenStack Diablo but includes enhancements for upgrades, Hadoop, and additional OS support.  At this point, Crowbar is a stand alone product.
 
