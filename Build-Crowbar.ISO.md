@@ -8,7 +8,7 @@ If you are planning to be **CROWBAR DEVELOPER**, please follow the [[Dev Tool Bu
 
 * Please CORRECT this page if you find errors!
 * Ensure that you are running **Bash 4 or greater** as your shell.
-   * build_crowbar.sh uses associative arrays, which bash got in version 4.
+* build_crowbar.sh uses associative arrays, which bash got in version 4.
 * Lines below assume working from home directory
 * Build as ROOT (otherwise, check the install script to see which commands require sudo rights)
 * Build includes a component known as "sledgehammer" that is a CentOS based image for discovery. If the build finds a pre-created image in "../crowbar-sledgehammer/bin" directory, it uses it. If it's not found, build_sledgehammer.sh is invoked to build it (this requires a CentOS ISO to be available). This TFTPboot image does not change often.
@@ -44,9 +44,9 @@ if you're using an older version of Ubuntu, you might need to do the following  
 1. `git clone git://github.com/dellcloudedge/crowbar.git`
 1. `cd ~/crowbar`
 1. if you have not yet built/downloaded the Sledgehammer discovery image, do that now...
-   1. './build_sledgehammer.sh' (the first time will require lots of downloads, be patient)
+   1. `./build_sledgehammer.sh` (the first time will require lots of downloads, be patient)
    1. note: Sledgehammer does not change very often
-1. `git checkout release/fred/openstack-os-build` to retrieve the [[https://github.com/dellcloudedge/crowbar/branches][code path]] you want to build where release/[release]/[flavor] 
+1. `git checkout release/fred/openstack-os-build` to retrieve the [[code path][https://github.com/dellcloudedge/crowbar/branches]] you want to build where release/[release]/[flavor] 
 1. Pull in the barclamps
    1. `git submodule init`
    1. `git submodule update`
