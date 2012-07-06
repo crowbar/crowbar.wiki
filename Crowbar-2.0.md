@@ -4,6 +4,12 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (Monda
 
 Want to participate?  Make sure you can complete the expert section of the [[Essex-Deploy-Day-Homework]] page.
 
+## Design Meetings
+
+   * Monday 7/16 at 10am CDT
+   * Friday 7/20 during OSCON in Portland (20 ppl, invitation only due to space limitations)
+   * Follow-up sessions to be determined
+
 ## Design objectives (from http://wp.me/pF6d2-sZ)
 
 Our technical objective for Crowbar 2.0 is to simplify and streamline development efforts as the development and user community grows. We are seeking to:
