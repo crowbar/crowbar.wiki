@@ -8,10 +8,13 @@ Want to participate?  Make sure you can complete the expert section of the [[Ess
 
 * Monday 7/16 at 10am CDT: Pre-briefing for Crowbar 2.0 
    * Dial in US 888-677-5732, code 2761230 (see [[International Dial in Numbers]] for other areas)
+   * Screen/Chat session link TBD (check back the day of the session)
 * Friday 7/20 during OSCON in Portland 
    * 20 ppl, invitation only due to space limitations (contact Rob Hirschfeld)
    * Attendees representing DevOps tools, hosting companies, operating system vendors, Hadoop & OpenStack contributors
-* Follow-up sessions to be determined
+   * Notes will be posted
+* Follow-up sessions 
+   * to be determined (expected per topic and weekly)
 
 ## Design objectives (from http://wp.me/pF6d2-sZ)
 
