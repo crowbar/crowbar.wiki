@@ -9,7 +9,7 @@ This page details the options of the barclamp required ** Crowbar.yml** file
 >
 >   description: information about your barclamp your barclamp [optional for now]
 >
->   version: what you want to consider for versioning [optiona] 
+>   version: what you want to consider for versioning [optional] 
 >
 >   member: allows grouping of barclamps (pending feature as of Sept '11)
 >
