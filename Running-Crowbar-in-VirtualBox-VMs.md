@@ -11,6 +11,7 @@ VBoxManage dhcpserver remove --netname HostInterfaceNetworking-vboxnet0
 ## The Main Prerequisites
 * The Openstack Crowbar ISO - **NOTE: Store this ISO in your home directory!!!  If you change the storage location, you'll need to modify the below VBoxManage script accordingly to point to this file where it resides.** - http://crowbar.zehicle.com/openstack111219.iso
 * VirtualBox for OS X - http://download.virtualbox.org/virtualbox/4.1.4/VirtualBox-4.1.4-74291-OSX.dmg
+* Lots of memory - Admin node should have 4 gig, compute nodes at least 1gig.
 
 ## Configure Three Host-Only Networks in VirtualBox
 
@@ -44,7 +45,7 @@ VBoxManage storagectl 'crowbar_admin' --name "SATA Controller" --add sata --cont
 VBoxManage createhd --filename ~/VirtualBox\ VMs/crowbar_admin/crowbar_admin.vdi --size 8192 --variant Fixed
 
 # Configure the settings for the crowbar_admin VM
-VBoxManage modifyvm 'crowbar_admin' --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on --nic2 nat --nictype2 Am79C973 --cableconnected2 on --memory 1024 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 floppy --boot2 dvd --boot3 disk --chipset piix3 --vram 16
+VBoxManage modifyvm 'crowbar_admin' --nic1 hostonly --hostonlyadapter1 vboxnet0 --nictype1 Am79C973 --cableconnected1 on --nic2 nat --nictype2 Am79C973 --cableconnected2 on --memory 4096 --ostype 'Ubuntu_64' --ioapic on --rtcuseutc on --cpus 1 --pae off --boot1 floppy --boot2 dvd --boot3 disk --chipset piix3 --vram 16
 
 # Attach the bootable Openstack Crowbar ISO to the crowbar_admin VM
 VBoxManage storageattach 'crowbar_admin' --storagectl "IDE Controller" --device 0 --port 0 --type dvddrive --medium ~/openstack111014.iso
