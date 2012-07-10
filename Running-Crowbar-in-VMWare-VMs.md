@@ -1,6 +1,6 @@
 It is helpful to be able run Crowbar on a virtual hardware for testing, development, and training.  We highly recommend this approach and have used it extensively.  We deployed Crowbar systems using KVM, Xen and VMware.  While this is a good way to test Crowbar & Chef deployment; it may not be a great way to actually test Nova functionality unless you've considered running VMs in VMs and snakes eating their own tails.  Discretion is advised. 
 
-## Note on Linux and VMWare!
+### Note on Linux and VMWare!
 Do not use VMware if you use Linux + Networkmanager
 Be very careful cause VMware really deletes your eth0 and does not
 set it up proper after uninstalling VMware!
@@ -9,6 +9,7 @@ So the solution is Windows + VMware or Linux + VBox.
 If it is to late and you already loose your eth0 goole for "vmware linux eth0 missing {Your Linux Version}"
 
 
+## Steps
 For reference, we'll target VMware Workstation.  Other platforms will work equally well.
 
 1. Get the ISO as per the [[Build Crowbar.ISO]] instructions
