@@ -1,3 +1,6 @@
+This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar List or Skype channel.
+
+
 | Formatted ID | Creation Date | Name | State |
 | DE162 | Jul 18, 2011 | Crowbar UI https is not supported for (FROM DE67) | Deferred |
 | DE407 | Oct 11, 2011 | Nodes in Ready Retrying that are turned off stay flashing red | Deferred |
@@ -11,15 +14,12 @@
 | DE695 | Feb 27, 2012 | GUI - Number of drives is wrong | Deferred |
 | DE749 | Mar 29, 2012 | error message when proposal queued waiting for dependency is misleading | Deferred |
 | DE753 | Apr 4, 2012 | Nova proposal queued waiting for "" instance of glance, if no glance proposal exists (using defaults) | Deferred |
-| DE764 | Apr 12, 2012 | Switch back to using crowbar user in IPMI | Deferred |
 | DE776 | Apr 26, 2012 | Mass Delete/Reset/Update in the GUI | Deferred |
 | DE791 | May 3, 2012 | Switch View shows the virtual switches | Deferred |
 | DE802 | May 8, 2012 | can't use knife ssh on nodes that are waiting to be allocated | Deferred |
 | DE811 | May 8, 2012 | Removal of Slave node in bonded mode causes loss of connectivity | Deferred |
 | DE815 | May 9, 2012 | team_mode is required for all conduits | Deferred |
 | DE817 | May 9, 2012 | Delete node does not delete Nagios and Ganglia instances | Deferred |
-| DE819 | May 9, 2012 | ipmi proposal editor doesn't have field for deployment of ipmi-discover role | Deferred |
-| DE820 | May 9, 2012 | trying to re-apply IPMI proposal once nodes transitioned from discovered state fails - no Hxxx node found | Deferred |
 | DE826 | May 10, 2012 | Log export attempts to include logs from nodes in Discovered state | Deferred |
 | DE828 | May 11, 2012 | node failed to find private key after reset | Deferred |
 | DE830 | May 11, 2012 | Download of log export randomly downloads incomplete archive in IE 8 | Deferred |
