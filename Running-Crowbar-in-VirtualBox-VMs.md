@@ -187,7 +187,7 @@ VBoxManage startvm "$name"
 Following the process outlined at http://www.youtube.com/watch?v=5r0Dh-r3XZg
 
 1. Turn on the one or more VMs that will act as hosts which Crowbar can provision (as described above).
-    * Wait for the VM to show up in the Crowbar Admin web UI with a **blinking yellow** icon indicating Sledgehammer is waiting for instructions (the VM is ready to be allocated)
+    * Wait for the VM to show up in the Crowbar Admin web UI with a **blinking yellow** icon indicating Sledgehammer is waiting for instructions (state discovered: the VM is ready to be allocated)
     * The VM will display something like the following on the console when it has reached a state ready for allocation:
 
         ```bash
