@@ -118,35 +118,17 @@ devops@admin:~/.ssh$
 
 ## Setting up Dependencies via Apt (Ubuntu)
 
-**Of course** it doesn't work out of the box with Crowbar's Ubuntu - needs an access list to get libxslt-dev
+**Of course** it doesn't work out of the box with Crowbar's Ubuntu - these are all the deps you need.
 
-`deb http://us.archive.ubuntu.com/ubuntu/ precise main restricted universe multiverse`
+http://maltin.org/crowbar_knife_openstack_ubuntu_12.04_deps.tar.gz
 
-`apt-get update`
-
-`apt-get install libxslt-dev`
-
-`gem install knife-openstack`
-
-OK!
-
-
-fog is old.  gotta update it:
+download that, put it on your Crowbar nodes...
 
 <pre>
-gem outdated
-"yipes, lots of outdated gems"
-root@admin:~/.chef# gem update fog
-Updating installed gems
-Updating fog
-Fetching: excon-0.13.4.gem (100%)
-Fetching: net-scp-1.0.4.gem (100%)
-Fetching: fog-1.3.1.gem (100%)
-Successfully installed excon-0.13.4
-Successfully installed net-scp-1.0.4
-Successfully installed fog-1.3.1
-Gems updated: excon, net-scp, fog
-root@admin:~/.chef# 
+tar xvzf crowbar_knife_openstack_ubuntu_12.04_deps.tar.gz
+cd crowbar_knife_openstack
+dpkg -i libxslt1-dev_1.1.26-8ubuntu1_amd64.deb
+gem install knife-openstack-0.6.0.gem
 </pre>
 
 ## Keystone and Nova auth setup
