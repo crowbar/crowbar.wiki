@@ -1,5 +1,39 @@
-This is a place holder page
-| ** Number** | ** Title** | **Description** | **Status** |
-| ** Number** | ** Title** | **Description** | **Status** |
-| ** Number** | ** Title** | **Description** | **Status** |
-| ** Number** | ** Title** | **Description** | **Status** |
+| Formatted ID | Creation Date | Name | State |
+| DE162 | Jul 18, 2011 | Crowbar UI https is not supported for (FROM DE67) | Deferred |
+| DE407 | Oct 11, 2011 | Nodes in Ready Retrying that are turned off stay flashing red | Deferred |
+| DE482 | Nov 16, 2011 | Nova floating and fixed must be proper subnets - Nova Failed to install | Deferred |
+| DE518 | Dec 1, 2011 | Nova: euca2ools not installed by default on fresh nova deploy (doc) | Deferred |
+| DE527 | Dec 5, 2011 | Nodes that are not managed by the admin are permitted to register with Chef | Deferred |
+| DE600 | Dec 13, 2011 | UI: apply proposal button is sync - the page doesn't refresh until proposal fully applied | Deferred |
+| DE617 | Dec 15, 2011 | UI: Drag and drop is not enabled in IE8 | Deferred |
+| DE622 | Dec 17, 2011 | Swift: not all ring parameters updated | Deferred |
+| DE630 | Jan 4, 2012 | Bond0 moved to Bond1 when Public added requiring a reboot | Deferred |
+| DE695 | Feb 27, 2012 | GUI - Number of drives is wrong | Deferred |
+| DE749 | Mar 29, 2012 | error message when proposal queued waiting for dependency is misleading | Deferred |
+| DE753 | Apr 4, 2012 | Nova proposal queued waiting for "" instance of glance, if no glance proposal exists (using defaults) | Deferred |
+| DE764 | Apr 12, 2012 | Switch back to using crowbar user in IPMI | Deferred |
+| DE776 | Apr 26, 2012 | Mass Delete/Reset/Update in the GUI | Deferred |
+| DE791 | May 3, 2012 | Switch View shows the virtual switches | Deferred |
+| DE802 | May 8, 2012 | can't use knife ssh on nodes that are waiting to be allocated | Deferred |
+| DE811 | May 8, 2012 | Removal of Slave node in bonded mode causes loss of connectivity | Deferred |
+| DE815 | May 9, 2012 | team_mode is required for all conduits | Deferred |
+| DE817 | May 9, 2012 | Delete node does not delete Nagios and Ganglia instances | Deferred |
+| DE819 | May 9, 2012 | ipmi proposal editor doesn't have field for deployment of ipmi-discover role | Deferred |
+| DE820 | May 9, 2012 | trying to re-apply IPMI proposal once nodes transitioned from discovered state fails - no Hxxx node found | Deferred |
+| DE826 | May 10, 2012 | Log export attempts to include logs from nodes in Discovered state | Deferred |
+| DE828 | May 11, 2012 | node failed to find private key after reset | Deferred |
+| DE830 | May 11, 2012 | Download of log export randomly downloads incomplete archive in IE 8 | Deferred |
+| DE837 | May 11, 2012 | Network barclamp libraries attempt to save nodes that aren't the running node | Deferred |
+| DE842 | May 15, 2012 | Reset then allocate goes thru two installs | Deferred |
+| DE846 | May 18, 2012 | swift fails if proxy installed on storage node | Deferred |
+| DE879 | Jun 14, 2012 | Horizon cannot be deployed without Nova - Internal Server Error - Dashboard with Swift only Deployment - | Deferred |
+| DE888 | Jun 22, 2012 | GUI Confusion - Successful application in the Gui - Success is in Red | Deferred |
+| DE897 | Jun 25, 2012 | Intermintent - # disks show as -1 on admin node on VmWare | Deferred |
+| DE898 | Jun 25, 2012 | Info lost on compute Reset | Deferred |
+| DE899 | Jun 25, 2012 | Reset Nodes after rediscover still has links for Nagios/Ganglia on Dashboard | Deferred |
+| DE900 | Jun 25, 2012 | Selecting Raw when drives sda/sdb/sdc are all mounted in use causes Nova to fail to deploy | Deferred |
+| DE904 | Jun 26, 2012 | Multijson encode is depricated - This error is on install of Admin node | Deferred |
+| DE911 | Jun 27, 2012 | There are no indicators that Chef-Client failed | Deferred |
+| DE915 | Jun 28, 2012 | Redhat Network Warning during Install - CAP_SYS_MODULE | Deferred |
+| DE921 | Jun 29, 2012 | Need crowbar restart button on Import Barclamp page | Deferred |
+| DE928 | Jul 3, 2012 |  qemu-kvm reports depricated in trunk | Deferred |
