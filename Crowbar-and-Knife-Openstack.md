@@ -116,7 +116,7 @@ devops_key.pub                                                                  
 devops@admin:~/.ssh$             
 </pre>
 
-## Setting up Dependencies via Apt (Ubuntu)
+## Setting up Dependencies
 
 **Of course** it doesn't work out of the box with Crowbar's Ubuntu - these are all the deps you need.
 
