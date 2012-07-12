@@ -5,9 +5,7 @@
 # Releases & Sprints (reverse chronological order)
 
 ## [[Crowbar 2.0]] [DESIGN PHASE] 
-* include heterogeneous OS (OS can be different than Crowbar admin), 
-* architecture changes to support external entity/managed nodes (required for switch, SAN, blade chassis). 
-* [[Barclamp Wish List]]
+* See [[Crowbar 2.0]] page for details
 
 ## v1.4 "Fred": OpenStack Essex & Cloudera v4
 * [[OpenStack Essex Barclamps]]
