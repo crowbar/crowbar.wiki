@@ -17,6 +17,23 @@ Want to participate?  Make sure you can complete the expert section of the [[Ess
 * Follow-up sessions 
    * to be determined (expected per topic and weekly)
 
+### Brief Agenda
+
+* Intro (15 mins)
+   * Brief & Summit Objectives
+   * Expected Audiences & Goals	
+   * Brief Format
+   * Refactor / Design Objectives
+   * Legals
+   * Technical Background
+* Presentation Topics
+   * Network Models (20 min)
+   * Online Mode (20 min)
+   * Pull From Source (20 min)	
+   * Heterogeneous Operating Systems (20 min)
+   * Attribute Driven Recipes (20 min)
+* Closing (5 min)
+
 ## Design objectives (from http://wp.me/pF6d2-sZ)
 
 Our technical objective for Crowbar 2.0 is to simplify and streamline development efforts as the development and user community grows. We are seeking to:
