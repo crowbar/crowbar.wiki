@@ -6,6 +6,7 @@ Want to participate?  Make sure you can complete the expert section of the [[Ess
 
 ## Design Meetings
 
+* Main Etherpad: http://sync.in/crowbar2 
 * Monday 7/16 at 10am CDT: Pre-briefing for Crowbar 2.0 
    * Dial in US 888-677-5732, code 2761230 (see [[International Dial in Numbers]] for other areas)
    * Screen/Chat session link TBD (check back the day of the session)
