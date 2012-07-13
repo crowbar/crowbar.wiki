@@ -27,11 +27,11 @@ Want to participate?  Make sure you can complete the expert section of the [[Ess
    * Legals
    * Technical Background
 * Presentation Topics
-   * Network Models (20 min) - http://http://sync.in/crowbar2-network
-   * Online Mode (20 min) - http://http://sync.in/crowbar2-online
-   * Pull From Source (20 min)  - http://http://sync.in/crowbar2-pullsource       
-   * Heterogeneous Operating Systems (20 min) - http://http://sync.in/crowbar2-multi-os
-   * Attribute Driven Recipes (20 min) - http://http://sync.in/crowbar2-attributeconfig
+   * Network Models (20 min) - http://sync.in/crowbar2-network
+   * Online Mode (20 min) - http://sync.in/crowbar2-online
+   * Pull From Source (20 min)  - http://sync.in/crowbar2-pullsource       
+   * Heterogeneous Operating Systems (20 min) - http://sync.in/crowbar2-multi-os
+   * Attribute Driven Recipes (20 min) - http://sync.in/crowbar2-attributeconfig
 * Closing (5 min)
 
 ## Design objectives (from http://wp.me/pF6d2-sZ)
