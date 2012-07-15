@@ -25,8 +25,8 @@ Want to participate?  Make sure you can complete the expert section of the [[Ess
    * Brief Format
    * Refactor / Design Objectives
    * Legals
-   * Technical Background
-* Presentation Topics
+   * Technical Background - http://sync.in/crowbar2-core
+* Presentation Topics - http://sync.in/crowbar2 
    * Network Models (20 min) - http://sync.in/crowbar2-network
    * Online Mode (20 min) - http://sync.in/crowbar2-online
    * Pull From Source (20 min)  - http://sync.in/crowbar2-pullsource       
