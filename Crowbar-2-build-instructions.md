@@ -14,7 +14,9 @@ Note: We are working on branch `release/rails3anddb/master`
    1. if rails is not in the gem list, `gem install rails`
 1. get the code
    1. `git clone https://github.com/dellcloudedge/barclamp-crowbar.git`
-   1. `cd barclamp-crowbar`
+   1. `mkdir /opt/dell`
+   1. `mv barclamp-crowbar /opt/dell`
+   1. `cd /opt/dell/barclamp-crowbar`
    1. `git checkout release/rails3anddb/master`
    1.  `cd /crowbar_framework`
    1. `bundle`
