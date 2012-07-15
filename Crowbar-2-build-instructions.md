@@ -9,4 +9,20 @@ Note: We are working on branch `release/rails3anddb/master`
 1. `apt-get update`
 1. `apt-get install curl git-core ruby ssh`
 1. read https://github.com/galthaus/railsready
-   1. 'wget --no-check-certificate -O crowbar.sh https://raw.github.com/galthaus/railsready/master/crowbar.sh && bash crowbar.sh'
+   1. `wget --no-check-certificate -O crowbar.sh https://raw.github.com/galthaus/railsready/master/crowbar.sh && bash crowbar.sh'
+   1. verify: `rvm list` and `gem list`
+   1. if rails is not in the gem list, `gem install rails`
+1. get the code
+   1. `git clone https://github.com/dellcloudedge/barclamp-crowbar.git`
+   1. `cd barclamp-crowbar`
+   1. `git checkout release/rails3anddb/master`
+   1  `cd /crowbar_framework`
+   1. `bundle`
+1. setup offline mode (or configure a chef server)
+   1. `vi config/config/environments/development.rb`
+   1. change CHEF_ONLINE to be `CHEF_ONLINE = false #File.exist? CHEF_CLIENT_KEY`
+   1. copy over cache into db (you need to supply the cache dump from an existing Crowbar Utils..Export)
+1. run the code
+   1. `script/rails server`
+
+
