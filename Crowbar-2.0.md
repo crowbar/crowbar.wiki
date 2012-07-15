@@ -28,7 +28,7 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (Monda
    * Expected Audiences & Goals	
    * Brief Format
    * Refactor / Design Objectives
-   * Legals
+   * Legals - please sign a CLA from the [[License]] page
    * Technical Background - http://sync.in/crowbar2-core
 * Presentation Topics - http://sync.in/crowbar2 
    * Network Models (20 min) - http://sync.in/crowbar2-network
