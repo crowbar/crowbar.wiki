@@ -23,6 +23,9 @@ Note: We are working on branch `release/rails3anddb/master`
    1. `vi config/config/environments/development.rb`
    1. change CHEF_ONLINE to be `CHEF_ONLINE = false #File.exist? CHEF_CLIENT_KEY`
    1. change OFFLINE_FILES_DIR to match where you copied the cache files 
+1. prep environment
+   1. `cd config`
+   1. `cp catalog.yml.example catalog.yml`
 1. run the code
    1. `script/rails server`
 
