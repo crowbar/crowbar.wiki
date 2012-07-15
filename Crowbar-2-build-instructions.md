@@ -28,5 +28,6 @@ Note: We are working on branch `release/rails3anddb/master`
    1. `cp catalog.yml.example catalog.yml`
 1. run the code
    1. `script/rails server`
+   1. open http://[your server ip]:3000/ in a friendly browser (hint, IE is not friendly)
 
 
