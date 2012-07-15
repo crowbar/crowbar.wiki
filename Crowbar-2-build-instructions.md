@@ -16,12 +16,13 @@ Note: We are working on branch `release/rails3anddb/master`
    1. `git clone https://github.com/dellcloudedge/barclamp-crowbar.git`
    1. `cd barclamp-crowbar`
    1. `git checkout release/rails3anddb/master`
-   1  `cd /crowbar_framework`
+   1.  `cd /crowbar_framework`
    1. `bundle`
 1. setup offline mode (or configure a chef server)
+   1. copy over cache into db (you need to supply the cache dump from an existing Crowbar Utils..Export)
    1. `vi config/config/environments/development.rb`
    1. change CHEF_ONLINE to be `CHEF_ONLINE = false #File.exist? CHEF_CLIENT_KEY`
-   1. copy over cache into db (you need to supply the cache dump from an existing Crowbar Utils..Export)
+   1. change OFFLINE_FILES_DIR to match where you copied the cache files 
 1. run the code
    1. `script/rails server`
 
