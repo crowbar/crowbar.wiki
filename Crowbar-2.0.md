@@ -13,6 +13,7 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (Monda
 * Monday 7/16 at 10am CDT: Pre-briefing for Crowbar 2.0 
    * Dial in US 888-677-5732, code 2761230 (see [[International Dial in Numbers]] for other areas)
    * Screen/Chat session: https://join.me/425-150-632
+   * Session recording: link tbd
 * Friday 7/20 during OSCON in Portland 
    * 20 ppl, invitation only due to space limitations (contact Rob Hirschfeld)
    * Attendees representing DevOps tools, hosting companies, operating system vendors, Hadoop & OpenStack contributors
