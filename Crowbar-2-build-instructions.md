@@ -8,4 +8,4 @@ Note: We are working on branch `release/rails3anddb/master`
 1 `sudo -i`
 1. `apt-get update`
 1. `apt-get install curl git-core ruby ssh`
-
+1. 'wget --no-check-certificate -O crowbar.sh https://raw.github.com/galthaus/railsready/master/crowbar.sh && bash crowbar.sh'
