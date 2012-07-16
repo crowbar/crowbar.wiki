@@ -1,6 +1,6 @@
 == Editing Network JSON file
 
-Editing the network json is not difficult. The json is located at /opt/dell/chef/data_bags/crowbar/bc-template-network.json.  The file should be edited before the install command is run to create your admin node.
+Editing the network json is not difficult. The json is located at /opt/dell/barclamps/network/chef/data_bags/crowbar/bc-template-network.json.  The file should be edited before the install command is run to create your admin node.
 
 The information you will need:
 
