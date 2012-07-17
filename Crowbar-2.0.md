@@ -29,13 +29,13 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (Monda
    * Brief Format
    * Refactor / Design Objectives
    * Legals - please sign a CLA from the [[License]] page
-   * Technical Background - http://sync.in/crowbar2-core
+   * Technical Background - http://crowbar.sync.in/crowbar2-core
 * Presentation Topics - http://sync.in/crowbar2 
-   * Network Models (20 min) - http://sync.in/crowbar2-network
-   * Online Mode (20 min) - http://sync.in/crowbar2-online
-   * Pull From Source (20 min)  - http://sync.in/crowbar2-pullsource       
-   * Heterogeneous Operating Systems (20 min) - http://sync.in/crowbar2-multi-os
-   * Attribute Driven Recipes (20 min) - http://sync.in/crowbar2-attributeconfig
+   1. Network Models (http://youtu.be/eTSTLecNlGM) - http://crowbar.sync.in/crowbar2-network
+   1. Online Mode (http://youtu.be/U05apbOqq0k) - http://crowbar.sync.in/crowbar2-online
+   1. Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource       
+   1. Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
+   1. Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
 * Closing (5 min)
 
 ## Design objectives (from http://wp.me/pF6d2-sZ)
