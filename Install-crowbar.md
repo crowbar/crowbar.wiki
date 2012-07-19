@@ -8,7 +8,7 @@ After you have completed the [[Build Crowbar.ISO]] step, you are ready to instal
 1. Boot using the ISO or physical DVD and it will setup Ubuntu 12.04 or CentOS and stage Crowbar for install
 1. Log in as `crowbar/crowbar`  (for v1 and pre 9/1/11 ISOs, the auth is `openstack/openstack`)
 1. `sudo -i`
-1. Change the timezone to your local timezone:
+1. Optional: Change the timezone to your local timezone (some find it confusing):
 
 <pre>
 $ echo "US/Eastern" | sudo tee /etc/timezone
@@ -18,7 +18,6 @@ $ dpkg-reconfigure --frontend noninteractive tzdata
 Current default time zone: 'America/New_York'
 Local time is now:      Thu Jul 19 17:17:30 EDT 2012.
 Universal Time is now:  Thu Jul 19 21:17:30 UTC 2012.
-
 </pre>
 
 1. Make sure the date/time is synchronized `date MMDDHHMM`
