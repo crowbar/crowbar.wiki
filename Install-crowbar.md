@@ -9,6 +9,7 @@ After you have completed the [[Build Crowbar.ISO]] step, you are ready to instal
 1. Log in as `crowbar/crowbar`  (for v1 and pre 9/1/11 ISOs, the auth is `openstack/openstack`)
 1. `sudo -i`
 1. Optional: Change the timezone to your local timezone (some find it confusing):
+
 > $ echo "US/Eastern" | sudo tee /etc/timezone
 > US/Eastern
 > $ dpkg-reconfigure --frontend noninteractive tzdata
