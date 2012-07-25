@@ -1,3 +1,8 @@
+## Version 2.x
+This is current changing with [[Crowbar 2.0]] refactoring.  Documentation may move the the new book-developersguide (link pending)
+
+## Version 1.x
+
 **15 minute how to video: http://www.youtube.com/watch?v=vSazhFcXd4k**
 
 A barclamp is a deployment module that is imported from its own code repository into the Crowbar framework. A barclamp cannot operate without Crowbar, but you do not have to create a unique build of Crowbar in order to create a barclamp.
