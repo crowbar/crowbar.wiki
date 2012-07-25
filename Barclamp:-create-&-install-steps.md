@@ -1,6 +1,4 @@
-
-# Version 2.x
-This is current changing with [[Crowbar 2.0]] refactoring.  Documentation may move the the new book-developersguide (link pending)
+**Version 2.x update**: This is current changing with [[Crowbar 2.0]] refactoring.  Documentation may move the the new book-developersguide (link pending)
 
 # Version 1.x
 
