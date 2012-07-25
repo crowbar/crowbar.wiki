@@ -1,7 +1,7 @@
-## Version 2.x
+# Version 2.x
 This is current changing with [[Crowbar 2.0]] refactoring.  Documentation may move the the new book-developersguide (link pending)
 
-## Version 1.x
+# Version 1.x
 
 **15 minute how to video: http://www.youtube.com/watch?v=vSazhFcXd4k**
 
