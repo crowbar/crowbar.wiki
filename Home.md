@@ -42,7 +42,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 #### Nova
 
-* https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack (manage your OpenStack Nova nodes with Chef's "knife"
+* [knife-openstack for Crowbar installs](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack) (manage your OpenStack Nova nodes with Chef's awesome tool: "knife"
 * [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
 
 #### Swift
