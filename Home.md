@@ -15,9 +15,9 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 ### Basic Crowbar
 
-* [Dell Crowbar Deployment Guide - Fred, 1.3](https://github.com/dellcloudedge/barclamp-openstack/raw/master/crowbar_framework/public/Opentstack_Deployment_Guide_V1.3.pdf)
-* [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf)
-* [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
+* [Dell Crowbar Deployment Guide - Fred, 1.3](https://github.com/dellcloudedge/barclamp-openstack/raw/master/crowbar_framework/public/Opentstack_Deployment_Guide_V1.3.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
+* [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
+* [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar) 
 * Installing and [[Running Crowbar in VirtualBox VMs]]
 * [[Getting-Started-(Newbie-Guide)]]
 * [[Videos]]
