@@ -15,8 +15,12 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 * [Rob Hirschfeld's Builds](http://crowbar.zehicle.com)
 
-
 ## Documentation
+
+### Overview
+
+* [[Roadmap]] (and [[Release-notes]])
+* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar) 
 
 ### Basic Crowbar
 
@@ -25,12 +29,8 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar) (Just the very basics)
 * Installing and [[Running Crowbar in VirtualBox VMs]] 
 * [[Videos]] (LOTS of great material here!)
-* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar) 
-* [[Roadmap]] (and [[Release-notes]])
+* [[Getting-Started-(Newbie-Guide)]] (needs work)
 
-#### Needs Work
-
-* [[Getting-Started-(Newbie-Guide)]] 
 ### Crowbar's Barclamps
 
 * [Barclamp List] (https://github.com/dellcloudedge/crowbar/wiki/Barclamp-List)
@@ -49,12 +49,12 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 * [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
 
-
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * To join our Skype Group, contact "DellCrowbar" with the word "barclamp" in the contact request.
 * irc.freenode.net #crowbar (we're not there as much as we'd like)
+* Don't be shy to contact your Dell representative and ask about Crowbar!
 
 ## Development
 
