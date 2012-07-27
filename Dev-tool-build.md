@@ -1,5 +1,4 @@
-
-##  Dev tool build for Crowbar.ISO
+##  Dev tool development and build for Crowbar.ISO - for developers
 
 The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.
 
