@@ -61,8 +61,8 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 * [[How to contribute]]
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
-* (https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build)
-* [Building Crowbar](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
+* [Developing and Building Crowbar](https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build) *Good Stuff!* 
+* [Building Crowbar for Deployment](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
 * [[Tips and Tricks]]
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging Barclamps]]
