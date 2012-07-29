@@ -16,6 +16,10 @@ Please add videos about Crowbar to this page
 * Changing Default Networking: [http://www.youtube.com/watch?v=G5YEuipVJz8](http://www.youtube.com/watch?v=G5YEuipVJz8)
 * Using Alias & Group feature in 1.3: [http://youtu.be/_DG5RXSF96A](http://youtu.be/_DG5RXSF96A)
 
+**Crowbar 2.0**
+---------------
+* Documentation Add/Edit: http://youtu.be/eWHeEWiOEvo
+
 **Development Topics**
 ------------------
 * Using DevTool Building:  http://youtu.be/fWtEk1rPnHY
