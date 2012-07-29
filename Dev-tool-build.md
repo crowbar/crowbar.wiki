@@ -25,10 +25,12 @@ Tip: Want to watch it on video? http://youtu.be/fWtEk1rPnHY
 
 ### Build Steps:
 
+_note:_ use sudo as instructed.  Do not use the Dev tool as root!
+
 1. make sure that your build server's public key is registered with your Github account
 1. sudo apt-get update
 1. sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
-1. gem install json
+1. sudo gem install json
 1. git clone https://github.com/dellcloudedge/crowbar.git
    1. dev tool expects you to have a github account!  If you want read only, use the [[Build-Crowbar.ISO]] instructions.
 1. in the ~/crowbar directory
