@@ -43,6 +43,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
    1. ./dev fetch
    1. ./build_sledgehammer.sh
       1. this builds the "discovery image" called Sledgehammer.  
+      1. this step take a long time.  It helps if you've pre-fetched the CentOS ISO (see [[Build-Crowbar.ISO]])
       1. It does not change often and does not need to be repeated once it has been built.
    1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
       1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
@@ -98,4 +99,3 @@ We recommend you consult the ./dev command line help, and also [README.dev-and-w
 ### Build your cache
 A Crowbar build contains the packages (e.g. deb,rpm,gem etc) that will be used to install your cloud. To avoid having to download the Internet on every build, the Crowbar build system maintains a local cache in ~/.crowbar-build-cache by default.
 Additionally, Crowbar utilizes a customized LiveCD image, SledgeHammer. You can build that too (sources on github), but it changes very infrequently - so you're better of snatching it from somewhere.
-
