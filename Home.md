@@ -4,12 +4,16 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 [[release notes]] & [[license]]
 
-## News 
+## News & Events
 
-* 7/12 [[Roadmap]]: 1.4 has been released,  with support for OpenStack Essex & Cloudera Apache Hadoop v4
-* 7/6 [[Crowbar 2.0]]
-* 6/27 [[Roadmap]]: 1.4 is Release Candidate
-* 5/31 [[OpenStack-Essex-Deploy-Day]] was a Great Success!!  On May 31st, more than 200 people from around the world  gathered to learn about how to automate OpenStack deployments with Dell Crowbar and Opscode Chef. This day-long, world-wide event brought  together developers, operators, users, ecosystem vendors and the open source cloud curious.  The event was coordinated as meet-ups by the Dell OpenStack/Crowbar team (my team) in four physical locations, where more than 70 enthusiasts gathered for the event: [Kamesh's Blog](http://www.cloudel.com/openstack-essex-deploy-day/) has all the details.
+Crowbar is currently undergoing a refactoring effort on trunk.  The stable branch is "Fred"
+
+* Pending 
+   * 7/26 - Weekly Design Review, see [[Crowbar 2.0]]
+   * 8/2 - Weekly Sprint Coordination, see [[Crowbar 2.0]]
+* Past
+   * 7/20 [[Crowbar 2.0]] Summit
+   * 7/18 [[Roadmap]]: 1.4 is Release
 
 ## Downloads
 
