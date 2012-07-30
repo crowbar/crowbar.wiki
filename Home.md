@@ -43,15 +43,11 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [Crowbar-Openstack Networking Visio Diagram](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
-
-#### Nova
-
-* [knife-openstack for Crowbar installs](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack) (manage your OpenStack Nova nodes with Chef's awesome tool: "knife"
-* [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
-
-#### Swift
-
-* [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
+* Nova
+   * [knife-openstack for Crowbar installs](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack) (manage your OpenStack Nova nodes with Chef's awesome tool: "knife"
+   * [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
+* Swift
+   * [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
 
 ## Community Support
 
@@ -76,7 +72,7 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.  
 
-See what's included: [[Licenses-for-Components]]
+See what's included: [[Licenses-for-Components]] (this is moving the the new documentation system)
 
 ## History
 
