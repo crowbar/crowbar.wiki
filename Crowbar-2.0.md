@@ -2,6 +2,8 @@ Crowbar 2.0 is a moderate refactoring of Crowbar planned for the month of August
 
 We will kick off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) and follow-up invitation-only design review (http://crowbar.sync.in/crowbar2-summit).  To facilitate discussion, the Dell Crowbar team made the decision to limit the design review to 20 people with no remote access.  Invitations are strictly limited to technical contributors, contact Rob Hirschfeld if you believe you should be included. 
 
+_new to Crowbar 2.0 work? Start at the Technical Background_
+
 ## Want to participate?  
 1. Sign an individual or corporate collaborator [[license]].
 1. Make sure you can complete the expert section of the [[Essex-Deploy-Day-Homework]] page.
