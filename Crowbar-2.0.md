@@ -19,7 +19,9 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (http:
 * Background Information
    * Main Etherpad: http://crowbar.sync.in/crowbar2 
    * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
-   * Design Summit (Friday 7/20): http://crowbar.sync.in/crowbar2  (no video)
+   * Design Summit (Friday 7/20): 
+      * Etherpad nodes: http://crowbar.sync.in/crowbar2
+      * Rob blog summary - http://wp.me/pF6d2-tZ
 
 ## Technical Background (new to Crowbar 2.0 work? Start here!)
 
