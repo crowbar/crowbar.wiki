@@ -9,16 +9,20 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (http:
 
 ## Design Meetings
 
-* Main Etherpad: http://crowbar.sync.in/crowbar2 
-* Monday 7/16 at 10am CDT: Pre-briefing for Crowbar 2.0 
-   * Session recording: http://youtu.be/9OEAFvczCGo
-* Friday 7/20 during OSCON in Portland 
-   * Attendees representing DevOps tools, hosting companies, operating system vendors, Hadoop & OpenStack contributors
-   * Notes: http://crowbar.sync.in/crowbar2
-* Follow-up sessions 
-   * to be determined (expected per topic and weekly)
+* Upcoming Weekly Coordination Sessions
+   * Weekly Design Review 7/26 8am CDT
+   * Weekly Sprint Coordination 8/2 8 am CDT
+* Sprint Tracking Pages
+   * Sprint-0802: http://crowbar.sync.in/sprint0802
+   * Sprint-0726: http://crowbar.sync.in/sprint0726
+* Background Information
+   * Main Etherpad: http://crowbar.sync.in/crowbar2 
+   * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
+   * Design Summit (Friday 7/20): http://crowbar.sync.in/crowbar2  (no video)
 
-### Brief Agenda
+## Technical Background (new to Crowbar 2.0 work? Start here!)
+
+### Design Review
 
 1. Intro (http://youtu.be/9OEAFvczCGo)
    1. Technical Background - http://crowbar.sync.in/crowbar2-core
@@ -28,9 +32,8 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (http:
    1. Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource       
    1. Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
    1. Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
-1. Closing (5 min)
 
-## Design objectives (from http://wp.me/pF6d2-sZ)
+### Refactoring Objectives (from http://wp.me/pF6d2-sZ)
 
 Our technical objective for Crowbar 2.0 is to simplify and streamline development efforts as the development and user community grows. We are seeking to:
 
