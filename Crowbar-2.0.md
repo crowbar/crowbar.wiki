@@ -23,6 +23,35 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (http:
       * Etherpad nodes: http://crowbar.sync.in/crowbar2
       * Rob blog summary - http://wp.me/pF6d2-tZ
 
+### Weekly Meetings Details
+
+The weekly design discussions will be on Tuesdays @ 8am Central (GMT -6).  The topics will be relevant to the coming sprint and we expect dialog.  The topics will be determined by Greg Althaus based on progress on the refactor.  You’re welcome to contact him or the list with suggestions.
+* Voice & Screencast: https://join.me/dellcrowbar
+* Online discussion & notes on the http://crowbar.sync.in/sprintMMDD etherpads
+* Meetings will be limited to 1 hour.
+
+The purpose of these meetings is to
+* discuss/resolve design related to the refactor
+* Document use-cases
+* identify issues that need to be addressed in the next sprint
+
+The weekly coordination meetings will be on Thursdays @ 8am Central (GMT -6).  We want to respect everyone’s time and will strictly limit these to 1 hour.   This meeting is in between our internal sprint review and planning so we have flexibility to adjust our plans based on your input.  It is important to us that we make it possible for you to contribute and we need your input to make sure that you are not blocked!
+
+The coordination meetings will be structured as follows (times approximate)
+* Voice & Screencast: https://join.me/dellcrowbar 
+* 25 minutes for review of current progress
+* 10 minutes for feedback/adjustments on process and workflow
+* 25 minutes for planning of next sprint
+* Online discussion & notes on the http://crowbar.sync.in/sprintMMDD etherpads 
+* Identification of working groups for further discussion and coding collaboration
+
+These meetings are the primary way that we will be making sure the community is not blocked by our development efforts.  
+The purpose of these meetings is 
+* to synchronize quickly so that we can connect the people who should be collaborating
+* eliminate blocking items for Crowbar contributors
+
+Of course, we will attempt to record and post all of these meetings.  If anyone wants to help with transcription – please post your notes to the wiki or etherpad!
+
 ## Technical Background (new to Crowbar 2.0 work? Start here!)
 
 ### Design Review
