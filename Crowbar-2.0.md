@@ -10,8 +10,9 @@ We will kick off the Crowbar 2.0 refactoring with an open online briefing (http:
 ## Design Meetings
 
 * Upcoming Weekly Coordination Sessions
-   * Weekly Design Review 7/26 8am CDT
-   * Weekly Sprint Coordination 8/2 8 am CDT
+   * Audio & Screencast at https://join.me/dellcrowbar
+   * Tues 7/26 Weekly Design Review @ 8am CDT (GMT -6)
+   * Thurs 8/2 Weekly Sprint Coordination @ 8 am CDT (GMT -6)
 * Sprint Tracking Pages
    * Sprint-0802: http://crowbar.sync.in/sprint0802
    * Sprint-0726: http://crowbar.sync.in/sprint0726
