@@ -13,11 +13,12 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 * Upcoming Weekly Coordination Sessions
    * Audio & Screencast at https://join.me/dellcrowbar  (contact DellCrowbar during the call on Skype for a backup voice channel)
-   * Tues 7/26 Weekly Design Review @ 10am CDT (GMT -6)
-   * Thurs 8/2 Weekly Sprint Coordination @ 8 am CDT (GMT -6)
+   * Tues 8/7 Weekly Design Review @ 10am CDT (GMT -6)
+   * Thurs 8/9 Weekly Sprint Coordination @ 8 am CDT (GMT -6)
 * Sprint Tracking Pages
-   * Sprint-0802: http://crowbar.sync.in/sprint0802
-   * Sprint-0726: http://crowbar.sync.in/sprint0726
+   * (pending) Sprint-0809: http://crowbar.sync.in/sprint0809
+   * (**current**) Sprint-0802: http://crowbar.sync.in/sprint0802
+   * (closed) Sprint-0726: http://crowbar.sync.in/sprint0726
 * Background Information
    * Main Etherpad: http://crowbar.sync.in/crowbar2 
    * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
