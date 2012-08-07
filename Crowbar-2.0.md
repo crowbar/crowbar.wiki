@@ -13,7 +13,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 * Upcoming Weekly Coordination Sessions
    * Audio & Screencast at https://join.me/dellcrowbar  (contact DellCrowbar during the call on Skype for a backup voice channel)
-   * Tues 8/7 Weekly Design Review @ 10am CDT (GMT -6)
+   * Tues 8/7 Weekly Design Review - recording: http://youtu.be/ccxJmkqxFYw
    * Thurs 8/9 Weekly Sprint Coordination @ 8 am CDT (GMT -6)
 * Sprint Tracking Pages
    * (pending) Sprint-0809: http://crowbar.sync.in/sprint0809
