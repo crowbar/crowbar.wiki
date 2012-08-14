@@ -18,7 +18,8 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 * Sprint Tracking Pages
    * (pending) Sprint-0816: http://crowbar.sync.in/sprint0816
    * (**current**) Sprint-0809: http://crowbar.sync.in/sprint0809
-      * coordination meeting recording http://youtu.be/plF0gAzl-8E
+      * coordination meeting recording: http://youtu.be/plF0gAzl-8E
+      * design meeting recording: http://youtu.be/TH1cesbdVkU
    * (closed) Sprint-0802: http://crowbar.sync.in/sprint0802
       * design meeting recording: http://youtu.be/ccxJmkqxFYw
       * coordination meeting: no recording
