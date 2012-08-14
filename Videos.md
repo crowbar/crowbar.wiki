@@ -18,7 +18,9 @@ Please add videos about Crowbar to this page
 
 **Crowbar 2.0**
 ---------------
-* Documentation Add/Edit: http://youtu.be/eWHeEWiOEvo
+* Design Videos on [[Crowbar 2.0]] 
+* Dev Topics for Crowbar 2
+   * Documentation Add/Edit: http://youtu.be/eWHeEWiOEvo
 
 **Development Topics**
 ------------------
