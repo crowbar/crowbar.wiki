@@ -16,22 +16,22 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
    * Tues 8/21 Weekly Design Review @ 10 am CDT (GMT -6) 
    * Thurs 8/23 Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
 * Sprint Tracking Pages
-   * (pending) Sprint-0823: http://crowbar.sync.in/sprint0823
-   * (**current**) Sprint-0816: http://crowbar.sync.in/sprint0816
+   * (pending) Sprint-0823: http://bit.ly/cb-sprint0823
+   * (**current**) Sprint-0816: http://bit.ly/cb-sprint0816
       * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
-   * (closed) Sprint-0809: http://crowbar.sync.in/sprint0809
+   * (closed) Sprint-0809: http://bit.ly/cb-sprint0809
       * coordination meeting recording: http://youtu.be/plF0gAzl-8E
       * design meeting recording: http://youtu.be/TH1cesbdVkU
-   * (closed) Sprint-0802: http://crowbar.sync.in/sprint0802
+   * (closed) Sprint-0802: http://bit.ly/cb-sprint0802
       * design meeting recording: http://youtu.be/ccxJmkqxFYw
       * coordination meeting: no recording
-   * (closed) Sprint-0726: http://crowbar.sync.in/sprint0726
+   * (closed) Sprint-0726: http://bit.ly/CB-Sprint0726
       * no recordings
 * Background Information
-   * Main Etherpad: http://crowbar.sync.in/crowbar2 
+   * Main Etherpad: http://bit.ly/CB-Planning
    * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
    * Design Summit (Friday 7/20): 
-      * Etherpad nodes: http://crowbar.sync.in/crowbar2
+      * Etherpad nodes: http://bit.ly/CB-Planning
       * Rob blog summary - http://wp.me/pF6d2-tZ
 
 ### Weekly Meetings Details
