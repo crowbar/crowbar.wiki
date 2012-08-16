@@ -10,6 +10,7 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 * Activity
    * [[Crowbar 2.0]] Refactor
+   * Preparing minor updates to Fred (called Betty & Wilma)
 
 ## Downloads
 
