@@ -8,12 +8,8 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 
 Crowbar is currently undergoing a refactoring effort on trunk.  The stable branch is "Fred"
 
-* Pending 
-   * 7/26 - Weekly Design Review, see [[Crowbar 2.0]]
-   * 8/2 - Weekly Sprint Coordination, see [[Crowbar 2.0]]
-* Past
-   * 7/20 [[Crowbar 2.0]] Summit
-   * 7/18 [[Roadmap]]: 1.4 is Release
+* Activity
+   * [[Crowbar 2.0]] Refactor
 
 ## Downloads
 
