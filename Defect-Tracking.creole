@@ -40,5 +40,5 @@ This is a list of some of the Defects that we are currently tracking. If you hav
 | DE928 | Jul 3, 2012 | qemu-kvm reports depricated in trunk | Deferred |
 | DE936 | Jul 10, 2012 | nova-volume raw select first disk does not select the physically first disk | Deferred |
 | DE938 | Jul 16, 2012 | can't remove client nodes from nagios proposal | Submitted |
-| DE954 | Aug 14, 2012 | [Field Reported] Keystone does not have the Right IP's assigned in DB | Submitted |
+| DE954 | Aug 14, 2012 | [Field Reported] Keystone has the Admin IP assigned in DB for Public IP | Submitted |
 | DE955 | Aug 16, 2012 | rsyslog issue - reported by Adam Spiers (SUSE) on the github issue tracking list | Submitted |
