@@ -13,12 +13,14 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 * Upcoming Weekly Coordination Sessions
    * Audio & Screencast at https://join.me/dellcrowbar  
-   * Tues 8/21 Weekly Design Review @ 10 am CDT (GMT -6) 
+   * Tues 8/28 Weekly Design Review @ 10 am CDT (GMT -6) 
    * Thurs 8/23 Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
 * Sprint Tracking Pages
-   * (pending) Sprint-0823: http://bit.ly/cb-sprint0823
-   * (**current**) Sprint-0816: http://bit.ly/cb-sprint0816
+   * (pending) Sprint-0830: http://bit.ly/cb-sprint0830
+   * (**active**) Sprint-0823: http://bit.ly/cb-sprint0823
+   * (closed) Sprint-0816: http://bit.ly/cb-sprint0816
       * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
+      * design meeting (not recorded)
    * (closed) Sprint-0809: http://bit.ly/cb-sprint0809
       * coordination meeting recording: http://youtu.be/plF0gAzl-8E
       * design meeting recording: http://youtu.be/TH1cesbdVkU
