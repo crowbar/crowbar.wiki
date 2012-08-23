@@ -19,6 +19,8 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
    * (pending) Sprint-0830: http://bit.ly/cb-sprint0830
    * (**active**) Sprint-0823: http://bit.ly/cb-sprint0823
       * coordination meeting recording: http://youtu.be/fD58583D5no
+      * Crowbar API 2.0 for review: http://crowbar.sync.in/crowbar2API
+      * CMDB Design Discussion: http://crowbar.sync.in/8
    * (closed) Sprint-0816: http://bit.ly/cb-sprint0816
       * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
       * design meeting (not recorded)
