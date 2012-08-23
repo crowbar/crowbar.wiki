@@ -18,6 +18,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 * Sprint Tracking Pages
    * (pending) Sprint-0830: http://bit.ly/cb-sprint0830
    * (**active**) Sprint-0823: http://bit.ly/cb-sprint0823
+      * coordination meeting recording: http://youtu.be/fD58583D5no
    * (closed) Sprint-0816: http://bit.ly/cb-sprint0816
       * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
       * design meeting (not recorded)
