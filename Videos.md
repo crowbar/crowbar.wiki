@@ -9,7 +9,7 @@ Please add videos about Crowbar to this page
 **Applications**
 ------------
 * Installing OpenStack: [http://www.youtube.com/watch?v=5r0Dh-r3XZg](http://www.youtube.com/watch?v=5r0Dh-r3XZg)
-* Hadoop Demo: [http://youtu.be/eilF16KqRmg](http://youtu.be/eilF16KqRmg)
+* Hadoop Demo: http://www.youtube.com/watch?v=ZWPJv_OsjEk&feature=plcp
 
 **Configuration**
 -------------
