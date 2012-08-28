@@ -18,21 +18,14 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
-<tr><td> 8/30 Next </td><td> http://bit.ly/cb-sprint0830 </td><td> - </td><td> - </td><td> - </td></tr>
-<tr><td> 8/23 Current </td><td> http://bit.ly/cb-sprint0823 </td><td>  http://youtu.be/fD58583D5no </td><td> http://youtu.be/0rJuWBe9HfI </td><td> http://crowbar.sync.in/8, http://crowbar.sync.in/crowbar2API </td></tr>
+<tr><td> 8/30 Next </td><td> [[http://bit.ly/cb-sprint0830]] </td><td> - </td><td> - </td><td> - </td></tr>
+<tr><td> 8/23 Current </td><td> [[http://bit.ly/cb-sprint0823]] </td><td> [[http://youtu.be/fD58583D5no]] </td><td> [[http://youtu.be/0rJuWBe9HfI]] </td><td> [[http://crowbar.sync.in/8]], [[http://crowbar.sync.in/crowbar2API]] </td></tr>
+<tr><td> 8/16 </td><td> [[http://bit.ly/cb-sprint0816]] </td><td> [[http://youtu.be/r-AzpnKD22Q]] </td><td> not recorded </td><td> - </td></tr>
+<tr><td> 8/09 </td><td> [[http://bit.ly/cb-sprint0809]] </td><td> [[http://youtu.be/plF0gAzl-8E]] </td><td> [[http://youtu.be/TH1cesbdVkU]] </td><td> - </td></tr>
+<tr><td> 8/02 </td><td> [[http://bit.ly/cb-sprint0802]] </td><td> not recorded </td><td> [[http://youtu.be/ccxJmkqxFYw]]</td><td> - </td></tr>
+<tr><td> 7/26 </td><td> [[http://bit.ly/CB-Sprint0726]] </td><td> not recorded </td><td> not recorded </td><td> - </td></tr>
 </table>
 
-   * (closed) Sprint-0816: http://bit.ly/cb-sprint0816
-      * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
-      * design meeting (not recorded)
-   * (closed) Sprint-0809: http://bit.ly/cb-sprint0809
-      * coordination meeting recording: http://youtu.be/plF0gAzl-8E
-      * design meeting recording: http://youtu.be/TH1cesbdVkU
-   * (closed) Sprint-0802: http://bit.ly/cb-sprint0802
-      * design meeting recording: http://youtu.be/ccxJmkqxFYw
-      * coordination meeting: no recording
-   * (closed) Sprint-0726: http://bit.ly/CB-Sprint0726
-      * no recordings
 * Background Information
    * Main Etherpad: http://bit.ly/CB-Planning
    * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
