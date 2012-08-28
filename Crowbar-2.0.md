@@ -13,14 +13,15 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 * Upcoming Weekly Coordination Sessions
    * Audio & Screencast at https://join.me/dellcrowbar  
-   * Tues 8/28 Weekly Design Review @ 10 am CDT (GMT -6) 
-   * Thurs 8/23 Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
-* Sprint Tracking Pages
-   * (pending) Sprint-0830: http://bit.ly/cb-sprint0830
-   * (**active**) Sprint-0823: http://bit.ly/cb-sprint0823
-      * coordination meeting recording: http://youtu.be/fD58583D5no
-      * Crowbar API 2.0 for review: http://crowbar.sync.in/crowbar2API
-      * CMDB Design Discussion: http://crowbar.sync.in/8
+   * Tues Weekly Design Review @ 10 am CDT (GMT -6) 
+   * Thurs Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
+
+<table>
+<tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
+<tr><td> 8/30 Next </td><td> http://bit.ly/cb-sprint0830 </td><td> - </td><td> - </td><td> - </td></tr>
+<tr><td> 8/23 Current </td><td> http://bit.ly/cb-sprint0823 </td><td>  http://youtu.be/fD58583D5no </td><td> http://youtu.be/0rJuWBe9HfI </td><td> http://crowbar.sync.in/8, http://crowbar.sync.in/crowbar2API </td></tr>
+</table>
+
    * (closed) Sprint-0816: http://bit.ly/cb-sprint0816
       * coordination meeting recording: http://youtu.be/r-AzpnKD22Q
       * design meeting (not recorded)
