@@ -35,7 +35,7 @@ CLAs:
    * Accept no non-bug fix push requests within 2 weeks of a release fork
    * No SLA - code accepted at Dell's discretion. No commitment to accept changes.
 
-## Coding Expectations
+## Coding Expectations [PRELIMINARY / PROPOSED 8/31]
    * Copyright & License header will be included in files that can tolerate headers
    * At least 1 line comments as header for all methods
    * Unit tests for all models concurrent with pull request
