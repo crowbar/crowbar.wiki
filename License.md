@@ -35,6 +35,13 @@ CLAs:
    * Accept no non-bug fix push requests within 2 weeks of a release fork
    * No SLA - code accepted at Dell's discretion. No commitment to accept changes.
 
+## Coding Expectations
+   * Copyright & License header will be included in files that can tolerate headers
+   * At least 1 line comments as header for all methods
+   * Unit tests for all models concurrent with pull request
+   * BDD tests for all API calls and web pages concurrent with pull request
+   * Documentation for API calls concurrent with pull request
+
 ## Testing/ Validation
 
    * For core functions, push will be validated to NOT break build or deploy or our commercial products
