@@ -5,7 +5,7 @@
 | 1 | * | deployment | A map of one field named for the barclamp. This will contain barclamp specific configuartion for this instance. |
 | 1 | * | ===barclamp name === | A map of 4 elements for barclamp specific configuration |
 | 1 | * | elements | A map of roles that have lists of nodes for each role |
-| 1 | * | element_order | A list of lists that represent the order in which elements should be deployed. Within each sub-array, roles are applied in order, all the sub-arrays are processed in parallel. |
+| 1 | * | element_order | A list of lists that represent the order in which elements should be deployed. See below. |
 | 1 | * | crowbar-revision | The stored revision of this proposal/role. It is incremented by the system on saves. |
 | 1 | * | crowbar-commiting | Flag the system uses to indicate if the proposal is being committed. |
 | 1 | * | crowbar-queued | Flag the system uses to indicated that the proposal is queued. |
@@ -17,70 +17,84 @@
 | 1 | * | transitions | A boolean value indicating that this barclamp has a transition function that should be called. |
 | 1 | * | transition_list | A list of strings indicating the states that this barclamp instance wants to be notified about. |
 
+When applying the configuration to the environment, the barclamp framework first walks the element_order list and adds each role to each node that is associated with that role.  This is done in strict order, so that the role that is listed first will be executed first for a given node, and the role that is listed last for a given node will be executed last.
+
+Once the run lists are updated, the barclamp framework iterates through the element_order sub-lists, invoking chef-client in parallel on every node that is associated with at least one of the roles in that sub-list.  Note that this may mean that chef-client is invoked multiple times on a single node.  It would, in fact, be invoked once per sub-list for a node that is associated with at least one role in every sublist.
+
+
+----
+
 
 Current schema (Version 2):
-{{{
-{
-  "type": "map",
-  "required": true,
-  "mapping": {
-    "id": { "type": "str", "required": true, "pattern": "/^bc-crowbar-|^bc-template-crowbar$/" },
-    "description": { "type": "str", "required": true },
-    "attributes": { "type": "map", "required": true, "mapping": {
 
-     ##### BARCLAMP SPECIFIC INFORMATION HERE #####
+{{{{}}}
+{{{  "type": "map",}}}
+{{{  "required": true,}}}
+{{{  "mapping": {}}}
+{{{    "id": { "type": "str", "required": true, "pattern": "/^bc-nova-|^bc-template-nova$/" },}}}
+{{{    "description": { "type": "str", "required": true },}}}
+{{{    "attributes": {}}}
 
-    },
-    "deployment": {
-      "type": "map",
-      "required": true,
-      "mapping": {
-        "===barclamp name===": {
-          "type": "map",
-          "required": true,
-          "mapping": {
-            "crowbar-revision": { "type": "int", "required": true },
-            "crowbar-committing": { "type": "bool" },
-            "crowbar-queued": { "type": "bool" },
-            "crowbar-status": { "type": "string" },
-            "crowbar-failed": { "type": "string" },
-            "elements": {
-              "type": "map",
-              "required": true,
-              "mapping": {
-                = : {
-                  "type": "seq",
-                  "required": true,
-                  "sequence": [ { "type": "str" } ]
-                }
-              }
-            },
-            "element_order": {
-              "type": "seq",
-              "required": true,
-              "sequence": [ {
-                "type": "seq",
-                "sequence": [ { "type": "str" } ]
-              } ]
-            },
-            "config": {
-              "type": "map",
-              "required": true,
-              "mapping": {
-                "environment": { "type": "str", "required": true },
-                "mode": { "type": "str", "required": true },
-                "transitions": { "type": "bool", "required": true },
-                "transition_list": {
-                  "type": "seq",
-                  "required": true,
-                  "sequence": [ { "type": "str" } ]
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  }
-}
-}}}
+{{{      ##### BARCLAMP SPECIFIC INFORMATION HERE #####}}}
+
+{{{    },}}}
+{{{    "deployment": {}}}
+{{{      "type": "map",}}}
+{{{      "required": true,}}}
+{{{      "mapping": {}}}
+{{{        "nova": {}}}
+{{{          "type": "map",}}}
+{{{          "required": true,}}}
+{{{          "mapping": {}}}
+{{{            "crowbar-revision": { "type": "int", "required": true },}}}
+{{{            "crowbar-committing": { "type": "bool" },}}}
+{{{            "crowbar-queued": { "type": "bool" },}}}
+{{{            "element_states": {}}}
+{{{              "type": "map",}}}
+{{{              "mapping": {}}}
+{{{                = : {}}}
+{{{                  "type": "seq",}}}
+{{{                  "required": true,}}}
+{{{                  "sequence": [ { "type": "str" } ]}}}
+{{{                }}}}
+{{{              }}}}
+{{{            },}}}
+{{{            "elements": {}}}
+{{{              "type": "map",}}}
+{{{              "required": true,}}}
+{{{              "mapping": {}}}
+{{{                = : {}}}
+{{{                  "type": "seq",}}}
+{{{                  "required": true,}}}
+{{{                  "sequence": [ { "type": "str" } ]}}}
+{{{                }}}}
+{{{              }}}}
+{{{            },}}}
+{{{            "element_order": {}}}
+{{{              "type": "seq",}}}
+{{{              "required": true,}}}
+{{{              "sequence": [ {}}}
+{{{                "type": "seq",}}}
+{{{                "sequence": [ { "type": "str" } ]}}}
+{{{              } ]}}}
+{{{            },}}}
+{{{            "config": {}}}
+{{{              "type": "map",}}}
+{{{              "required": true,}}}
+{{{              "mapping": {}}}
+{{{                "environment": { "type": "str", "required": true },}}}
+{{{                "mode": { "type": "str", "required": true },}}}
+{{{                "transitions": { "type": "bool", "required": true },}}}
+{{{                "transition_list": {}}}
+{{{                  "type": "seq",}}}
+{{{                  "required": true,}}}
+{{{                  "sequence": [ { "type": "str" } ]}}}
+{{{                }}}}
+{{{              }}}}
+{{{            }}}}
+{{{          }}}}
+{{{        }}}}
+{{{      }}}}
+{{{    }}}}
+{{{  }}}}
+{{{}}}}
