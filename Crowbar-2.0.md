@@ -19,13 +19,19 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
-  <td> 9/6 Next </td><td> [[http://bit.ly/cb-sprint0906]] </td>
+  <td> 9/13 Next </td><td> [[http://bit.ly/cb-sprint0913]] </td>
   <td> - </td>
   <td> - </td>
   <td> - </td></tr>
 <tr>
-  <td> 8/30 Current </td><td> [[http://bit.ly/cb-sprint0830]] </td><td> [[http://youtu.be/fNVS6sXpF6k]]
-</td>
+  <td> 9/6 Current </td><td> [[http://bit.ly/cb-sprint0906]] </td>
+  <td> [[http://youtu.be/XCBRZwKeBTI]] </td>
+  <td> - </td>
+  <td> [[https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build]] </td></tr>
+<tr>
+  <td> 8/30 </td>
+  <td> [[http://bit.ly/cb-sprint0830]] </td>
+  <td> [[http://youtu.be/fNVS6sXpF6k]]</td>
   <td> [[http://youtu.be/3g-OJFRtD3M]] </td>
   <td> https://github.com/dellcloudedge/crowbar/wiki/license </td></tr>
 <tr><td> 8/23 </td><td> [[http://bit.ly/cb-sprint0823]] </td><td> [[http://youtu.be/fD58583D5no]] </td><td> [[http://youtu.be/0rJuWBe9HfI]] </td><td> [[http://crowbar.sync.in/8]], [[http://crowbar.sync.in/crowbar2API]] </td></tr>
