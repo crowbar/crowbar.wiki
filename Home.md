@@ -9,6 +9,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal. It
 Crowbar is currently undergoing a refactoring effort on trunk.  The stable branch is "Fred"
 
 * Activity
+   * [[In The News]] Page Added!  Please help us maintain
    * [[Crowbar 2.0]] Refactor
    * Preparing minor updates to Fred (called Betty & Wilma)
 
