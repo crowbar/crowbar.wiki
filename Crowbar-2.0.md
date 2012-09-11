@@ -26,7 +26,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 9/6 Current </td><td> [[http://bit.ly/cb-sprint0906]] </td>
   <td> [[http://youtu.be/XCBRZwKeBTI]] </td>
-  <td> - </td>
+  <td> [[http://youtu.be/KcljrDZCg2U]] (poor audio) </td>
   <td> [[https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build]] </td></tr>
 <tr>
   <td> 8/30 </td>
