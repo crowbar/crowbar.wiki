@@ -36,7 +36,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 1. `mkdir -p ~/.crowbar-build-cache/iso`
 1. `curl -o ~/.crowbar-build-cache/iso/CentOS-6.2-x86_64-bin-DVD1.iso http://ucmirror.canterbury.ac.nz/linux/CentOS/6.2/isos/x86_64/CentOS-6.2-x86_64-bin-DVD1.iso` (look for your closest mirror because it will make a huge difference!)
 1. Download your target operating system
-   1. Ubuntu for OpenStack: `curl -o ~/.crowbar-build-cache/iso/ubuntu-12.04-server-amd64.iso http://ubuntu.citylink.co.nz/precise/ubuntu-12.04-server-amd64.iso`
+   1. Ubuntu for OpenStack: `curl -o ~/.crowbar-build-cache/iso/ubuntu-12.04-server-amd64.iso http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso`
    1. CentOS for Hadoop: oh, you already got it above :)
 
 ## Build Crowbar (first build takes a while because components must be cached)
