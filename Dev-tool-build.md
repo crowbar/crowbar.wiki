@@ -2,14 +2,11 @@
 
 The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.
 
-# DEV TOOL IS BEING UPDATED!! THIS PAGE IS GOING TO CHANGE!!
-
-
 This page documents how to use the dev tool to build the Crowbar ISO.  For more detailed documentation specifically on how to use the tool for regular development, see [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the main crowbar git repository.
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
 
-Tip: Want to watch it on video? http://youtu.be/fWtEk1rPnHY 
+Tip: Want to watch it on video? -- PENDING UPDATE --
 
 ### Pre-requisites:
 
@@ -50,12 +47,17 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
       1. It does not change often and does not need to be repeated once it has been built.
    1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
       1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
-   1. ./dev switch development
+   1. Make sure you have the right ISOs in `~/.crowbar-build-cache/isos` directory
+      1. For Ubuntu, you should have http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso
+         1. `cd ~/.crowbar-build-cache/isos`
+         1. `wget http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso`
+         1. `mv ubuntu-12.04.1-server-amd64.iso ubuntu-12.04-server-amd64.iso`
+   1. `./dev switch development`
       1. you can see all the releases with ./dev releases
       1. choices trunk (default, trunk), 1.2 = fledermaus, 1.3 Cloudera = elefante
-   1. ./dev checkout openstack-os-build
+   1. `./dev checkout master` 
       1. you can see all the branches with git branch -a
-      1. choices are master (default, trunk), openstack-os-build (OpenStack), cloudera-os-build (Hadoop)
+      1. choices are `master` (default, trunk), `openstack-os-build` (OpenStack), `cloudera-os-build` (Hadoop)
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
    1. ./dev build --os ubuntu-12.04 --update-cache 
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
