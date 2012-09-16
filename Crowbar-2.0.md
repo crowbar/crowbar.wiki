@@ -26,7 +26,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 9/13 Current </td><td> [[http://bit.ly/cb-sprint0913]] </td>
   <td> [[http://youtu.be/vTT9gZK74Wo]] </td>
-  <td> - </td>
+  <td> MOVED TO 9am! </td>
   <td> - </td></tr>
 <tr>
   <td> 9/6 </td><td> [[http://bit.ly/cb-sprint0906]] </td>
