@@ -27,21 +27,21 @@ Tip: Want to watch it on video? -- PENDING UPDATE --
 
 _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 
-1. make sure that your build server's public key is registered with your Github account
-1. sudo apt-get update
-1. sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils
-1. sudo gem install json
-1. git clone https://github.com/dellcloudedge/crowbar.git
+1. If you don't want to use HTTPS, then make sure that your build server's public key is registered with your Github account
+1. `sudo apt-get update`
+1. `sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils`
+1. `sudo gem install json`
+1. `git clone https://github.com/dellcloudedge/crowbar.git`
    1. dev tool expects you to have a github account!  If you want read only, use the [[Build-Crowbar.ISO]] instructions.
-1. in the ~/crowbar directory
-   1. ./dev setup
+1. `cd ~/crowbar` directory
+   1. `./dev setup`
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
       1. this will create personal github forks for you of all the Crowbar modules. 
    1. optional, if this is a new system, set your user information as directed 
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
-   1. ./dev fetch
-   1. ./build_sledgehammer.sh
+   1. `./dev fetch`
+   1. `./build_sledgehammer.sh`
       1. this builds the "discovery image" called Sledgehammer.  
       1. this step take a long time.  It helps if you've pre-fetched the CentOS ISO (see [[Build-Crowbar.ISO]])
       1. It does not change often and does not need to be repeated once it has been built.
@@ -59,7 +59,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
       1. you can see all the branches with git branch -a
       1. choices are `master` (default, trunk), `openstack-os-build` (OpenStack), `cloudera-os-build` (Hadoop)
       1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
-   1. ./dev build --os ubuntu-12.04 --update-cache 
+   1. `./dev build --os ubuntu-12.04 --update-cache` 
       1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
       1. you can add --release development --branch master if you did not switch or checkout 
 
@@ -71,12 +71,12 @@ Tips:
 * VMware tools are not working on Ubuntu 12.04 at this time (5.5.2012) so use 11.10
 * To save space on your VM, you can use ISOs that are local to your host
    * create a shared file location (e.g.: c:\isos) mounted to "isos"
-   * vi ~/.build-crowbar.conf
-   * add a reference to "ISO_LIBRARY=/mnt/hgfs/isos"
+   * `vi ~/.build-crowbar.conf`
+   * add a reference to `ISO_LIBRARY=/mnt/hgfs/isos`
 * To make it easier to build VMs from the build ISO, have the build save it directory to your host's drive
    * create a shared file location (e.g.: c:\temp\crowbar) mounted to "crowbar"
-   * vi ~/.build-crowbar.conf
-   * add a reference to "ISO_DEST=/mnt/hgfs/crowbar"
+   * `vi ~/.build-crowbar.conf`
+   * add a reference to `ISO_DEST=/mnt/hgfs/crowbar`
 
 ### Building Barclamp TARs only
 
