@@ -8,7 +8,7 @@ This page documents how to use the dev tool to build the Crowbar ISO.  For more 
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
 
-Tip: Want to watch it on video? -- PENDING UPDATE --
+Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 
 ### Pre-requisites:
 
