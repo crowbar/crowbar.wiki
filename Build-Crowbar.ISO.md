@@ -1,4 +1,4 @@
-## Build the Crowbar ISO for Deployment (not a dev environment)
+## Build the Crowbar ISO for Crowbar 1.5+ & Crowbar 2.x Deployment (not a dev environment)
 
 If you are planning to be **CROWBAR DEVELOPER**, please follow the [[Dev Tool Build]] instructions! It will allow you to build Crowbar and also submit pull requests if you find issues, develop code or contribute to documentation.  It requires that you have a GitHub account.
 
