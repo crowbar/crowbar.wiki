@@ -137,4 +137,3 @@ Host range need to be 65-126. E.g. start => 192.168.47.65 end end => 192.168.47.
  1. Run: chef-client
  1. Deploy applications like normal.
 
-Last edited by juddmaltin-dell, 3 minutes ago 
