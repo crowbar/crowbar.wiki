@@ -25,9 +25,9 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
   <td> - </td></tr>
 <tr>
   <td> 9/20 Current </td><td> [[http://bit.ly/cb-sprint0920]] </td>
-  <td> - </td>
-  <td> - </td>
-  <td> - </td></tr>
+  <td> not recorded </td>
+  <td> [[http://youtu.be/xRhdwXJ2QDg]] </td>
+  <td> [[http://crowbar.sync.in/OpenStackFall12Summit]] </td></tr>
 <tr>
   <td> 9/13 </td><td> [[http://bit.ly/cb-sprint0913]] </td>
   <td> [[http://youtu.be/vTT9gZK74Wo]] </td>
