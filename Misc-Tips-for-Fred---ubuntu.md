@@ -22,4 +22,4 @@ We need kernel modules to be available for wget by the nodes during the install 
 If you modify ubuntu-common/isolinux/pxelinux.cfg/default and add a crowbar.authkey=SSH_PUBLIC_KEY, this key will be installed in root for all of the hosts.
 any white space in the SSH_PUBLIC_KEY needs to be replaced with \x20. quotes are not handled and will cause errors.
 ### Thanks & Attribution
-Thanks to Andi Abes, Victor Lowthor, Greg Althaus for endless friendly help.
+Thanks to Andi Abes, Victor Lowthor, Greg Althaus and the Mirantis team for endless friendly help.
