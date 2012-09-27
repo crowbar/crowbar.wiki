@@ -12,7 +12,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 ## Design Meetings
 
 * Upcoming Weekly Coordination Sessions
-   * Audio & Screencast at https://join.me/dellcrowbar  
+   * Audio & Screencast at https://join.me/dellcrowbar (dial-in numbers including international can be found by clicking the Phone icon then 'Join by Phone' then the globe icon)
    * Tues Weekly Design Review @ 10 am CDT (GMT -6) 
    * Thurs Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
 
@@ -61,7 +61,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 ### Weekly Meetings Details
 
 The weekly design discussions will be on Tuesdays @ 10am Central (GMT -6).  The topics will be relevant to the coming sprint and we expect dialog.  The topics will be determined by Greg Althaus based on progress on the refactor.  You’re welcome to contact him or the list with suggestions.
-* Voice & Screencast: https://join.me/dellcrowbar
+* Voice & Screencast: https://join.me/dellcrowbar (dial-in numbers including international can be found by clicking the Phone icon then 'Join by Phone' then the globe icon)
 * Online discussion & notes on the http://crowbar.sync.in/sprintMMDD etherpads
 * Meetings will be limited to 1 hour.
 
