@@ -1,4 +1,4 @@
-This document aims to cover the various Crowbar automated test suites contained within the git repos.  Automated execution of these test suites e.g. via CI ([[Continuous Integration]]) infrastructure is context-dependent and falls outside the scope of this document.
+This document aims to cover the various Crowbar automated test suites contained within the Crowbar git repos.  Automated execution of these test suites e.g. via CI infrastructure is context-dependent and falls outside the scope of this document - please see [[Continuous Integration]] for futher details.
 
 ## Existing test coverage
 
