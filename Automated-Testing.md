@@ -2,7 +2,6 @@ This document aims to cover the various Crowbar automated test suites contained 
 
 ## Existing test coverage
 
-* Unit / `rspec` tests for model & db tests
 * BDD test for UI & REST API calls: http://crowbar.sync.in/CrowbarBDD
 * Self-test from CLI during installation
 * Tempest barclamp
@@ -13,6 +12,9 @@ FIXME - need more details on how to run and add tests in all these cases.
 
 Known gaps in testing:
 
+* Unit / `rspec` tests
+  * `crowbar_framework` model & db
+  * recipes (apparently Opscode is working on a framework to help test recipes?)
 * Integration test suite
   * reinstall of node
   * non-green field
