@@ -1,4 +1,6 @@
-This document is a work in progress.  The original discussion was captured at: http://crowbar.sync.in/sprint0906
+This document is a work in progress.  Its scope is limited to coding *style*, and so does not aim to cover general coding guidelines, e.g. procedural topics such as automated/manual testing, version control workflow etc.
+
+The original discussion was captured at: http://crowbar.sync.in/sprint0906
 
 ## Motivation
 
