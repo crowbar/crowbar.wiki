@@ -26,7 +26,8 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 ### Basic Crowbar
 
-* [Dell Crowbar Deployment Guide - Fred, 1.3](https://github.com/dellcloudedge/barclamp-openstack/raw/master/crowbar_framework/public/Opentstack_Deployment_Guide_V1.3.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
+
+* [Dell Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/blob/release/fred/master/crowbar_framework/public/crowbar_deployment_guide.pdf?raw=true) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
 * [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
 * [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
 * [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
