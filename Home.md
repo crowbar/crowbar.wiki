@@ -63,7 +63,8 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 * [Automating workflow with the ./dev tool](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
 * [Developing and Building Crowbar](https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build) *Good Stuff!* 
 * [Building Crowbar for Deployment](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
-* [[Testing]]
+* [[Automated Testing]]
+* [[Coding style guidelines]]
 * [[Tips and Tricks]]
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging Barclamps]]
