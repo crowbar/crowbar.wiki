@@ -14,7 +14,7 @@ FIXME - need more details on how to run and add tests in all these cases.
 Known gaps in testing:
 
 * Integration test suite
-** reinstall of node
-** non-green field
-** update of a proposal
+  * reinstall of node
+  * non-green field
+  * update of a proposal
 * code coverage report
