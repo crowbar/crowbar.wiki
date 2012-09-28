@@ -7,10 +7,14 @@ This document aims to cover the various Crowbar automated test suites contained 
 * Self-test from CLI during installation
 * Tempest barclamp
 
-FIXME
+FIXME - need more details on how to run and add tests in all these cases.
 
 ## Roadmap for future work
 
-TODO 
+Known gaps in testing:
 
-Pull in more info from: http://crowbar.sync.in/sprint0906
+* Integration test suite
+** reinstall of node
+** non-green field
+** update of a proposal
+* code coverage report
