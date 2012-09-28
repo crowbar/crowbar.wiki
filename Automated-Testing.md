@@ -1,8 +1,11 @@
-# Automated Testing of Crowbar
+This document aims to cover the various Crowbar automated test suites contained within the git repos.  Automated execution of these test suites e.g. via CI ([[Continuous Integration]]) infrastructure is context-dependent and falls outside the scope of this document.
 
 ## Existing test coverage
 
-* http://crowbar.sync.in/CrowbarBDD
+* Unit / `rspec` tests for model & db tests
+* BDD test for UI & REST API calls: http://crowbar.sync.in/CrowbarBDD
+* Self-test from CLI during installation
+* Tempest barclamp
 
 FIXME
 
@@ -10,4 +13,4 @@ FIXME
 
 TODO 
 
-Pull in info from: http://crowbar.sync.in/sprint0906
+Pull in more info from: http://crowbar.sync.in/sprint0906
