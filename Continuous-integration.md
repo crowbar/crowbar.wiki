@@ -16,3 +16,7 @@ This document aims to cover current and future CI (Continuous Integration) infra
    * Perform basic operations like uploading, launching, etc
 
 ## Future plans
+
+* License compliance 
+* Validation on multiple platforms
+* Question: Expectation that CI will test pending pull requests?
