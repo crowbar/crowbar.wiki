@@ -10,7 +10,7 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 * Activity
    * [[In The News]] Page Added!  Please help us maintain
-   * [[Crowbar 2.0]] Refactor
+   * [[Crowbar 2.0]] Refactor - Community Collaboration info and Crowbar 2.0 background and design
    * Preparing minor updates to Fred (called Betty & Wilma)
 
 ## Downloads
