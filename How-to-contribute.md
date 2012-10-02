@@ -1,5 +1,7 @@
 Crowbar is opensource for a reason. If you find a problem and have a fix, or want to propose a cool new feature.. read on.
 
+Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0)
+
 # What to do
 
 Before you spend too much time on a problem, or a new feature - drop a line to the mailing list - Crowbar AT dell.com or check the archives here: https://lists.us.dell.com/mailman/listinfo/crowbar. 
