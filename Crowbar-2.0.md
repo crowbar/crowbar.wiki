@@ -19,7 +19,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
   <td> 10/4 Next </td><td> [[http://bit.ly/cb-sprint1004]] </td>
-  <td> - </td>
+  <td> Not recorded, Excellent Notes! </td>
   <td> - </td>
   <td> - </td></tr>
 <tr>
