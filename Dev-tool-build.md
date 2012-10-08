@@ -1,6 +1,6 @@
 ##  Dev tool development and build for Crowbar.ISO - for developers
 
-Changes effective 9/14/2010: *Applies to Crowbar 1.5+ & Crowbar 2.x Deployment*
+Changes effective 9/14/2012: *Applies to Crowbar 1.5+ & Crowbar 2.x Deployment*
 
 The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.
 
@@ -13,16 +13,16 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 ### Pre-requisites:
 
 * A GitHub account (https://github.com/).  They are free for personal open source use.
-* A 40GB Ubuntu 11.10 server (VM is ok) is recommended for this process!  
+* A 40GB Ubuntu 12.04 server (VM is ok) is recommended for this process!  
 * It is important to use the dev tool for managing branches & releases because it:
-   * takes care of synchronization with all the barclamp submodules
+   * takes care of synchronization with all the barclamps
    * builds nested tags with the release information
 * A copy of CentOS 6.2 install DVD from bittorrent or your favortie CentOS mirror.  
    * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
    * This page uses Ubuntu 12.04 server x64 iso as the example
 * sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
-   * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-foo, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
+   * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-fu, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
 
 
 ### Build Steps:
@@ -32,13 +32,12 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. If you don't want to use HTTPS, then make sure that your build server's public key is registered with your Github account
 1. `sudo apt-get update`
 1. `sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils`
-1. `sudo gem install json`
+1. `sudo gem install json`net-http-digest_auth
 1. `git clone https://github.com/dellcloudedge/crowbar.git`
-   1. dev tool expects you to have a github account!  If you want read only, use the [[Build-Crowbar.ISO]] instructions.
 1. `cd ~/crowbar` directory
    1. `./dev setup`
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
-      1. this will create personal github forks for you of all the Crowbar modules. 
+      1. this will create personal github forks for you of all the Crowbar modules. If you don't have a Github login, or you don't care about pushing changes back upstream, you can run ./dev setup --no-github
    1. optional, if this is a new system, set your user information as directed 
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
@@ -94,7 +93,10 @@ We recommend you consult the ./dev command line help, and also [README.dev-and-w
 
 1. ./dev backup
    1. makes a copy into your personal forks (if you did not have any, you do now!)
+1. ./dev fetch
+   1. fetches changes from remote repositories, but does not make any local changes.
 1. ./dev sync
+   1. Merges changes fetched with ./dev fetch into your local branches.
 1. commit your code
    1. git add
    1. git commit
