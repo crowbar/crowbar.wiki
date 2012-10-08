@@ -35,34 +35,34 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. `sudo gem install json`net-http-digest_auth
 1. `git clone https://github.com/dellcloudedge/crowbar.git`
 1. `cd ~/crowbar` directory
-   1. `./dev setup`
-      1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
-      1. this will create personal github forks for you of all the Crowbar modules. If you don't have a Github login, or you don't care about pushing changes back upstream, you can run `./dev setup --no-github`
-   1. optional, if this is a new system, set your user information as directed 
-      1. git config --global user.name "Your Name"
-      1. git config --global user.email you@example.com
-   1. `./dev fetch`
-   1. `./build_sledgehammer.sh`
-      1. this builds the "discovery image" called Sledgehammer.  
-      1. this step take a long time.  It helps if you've pre-fetched the CentOS ISO (see [[Build-Crowbar.ISO]])
-      1. It does not change often and does not need to be repeated once it has been built.
-   1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
-      1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
-   1. Make sure you have the right ISOs in `~/.crowbar-build-cache/iso` directory
-      1. For Ubuntu, you should have http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso
-         1. `cd ~/.crowbar-build-cache/iso`
-         1. `wget http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso`
-         1. `mv ubuntu-12.04.1-server-amd64.iso ubuntu-12.04-server-amd64.iso`
-   1. `./dev switch development`
-      1. you can see all the releases with ./dev releases
-      1. choices trunk (default, trunk), 1.2 = fledermaus, 1.3 Cloudera = elefante
-   1. `./dev checkout master` 
-      1. you can see all the branches with git branch -a
-      1. choices are `master` (default, trunk), `openstack-os-build` (OpenStack), `cloudera-os-build` (Hadoop)
-      1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
-   1. `./dev build --os ubuntu-12.04 --update-cache` 
-      1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
-      1. you can add --release development --branch master if you did not switch or checkout 
+1. `./dev setup`
+   1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
+   1. this will create personal github forks for you of all the Crowbar modules. If you don't have a Github login, or you don't care about pushing changes back upstream, you can run `./dev setup --no-github`
+1. optional, if this is a new system, set your user information as directed 
+   1. git config --global user.name "Your Name"
+   1. git config --global user.email you@example.com
+1. `./dev fetch`
+1. `./build_sledgehammer.sh`
+   1. this builds the "discovery image" called Sledgehammer.  
+   1. this step take a long time.  It helps if you've pre-fetched the CentOS ISO (see [[Build-Crowbar.ISO]])
+   1. It does not change often and does not need to be repeated once it has been built.
+1. sudo ln -s /usr/share/debootstrap/scripts/gutsy /usr/share/debootstrap/scripts/precise
+   1. note: This is required only if: You're building for 12.04 on a 11.04 or 11.10 machine, since those versions don't know how to build Precise
+1. Make sure you have the right ISOs in `~/.crowbar-build-cache/iso` directory
+   1. For Ubuntu, you should have http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso
+      1. `cd ~/.crowbar-build-cache/iso`
+      1. `wget http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso`
+      1. `mv ubuntu-12.04.1-server-amd64.iso ubuntu-12.04-server-amd64.iso`
+1. `./dev switch development`
+   1. you can see all the releases with ./dev releases
+   1. choices trunk (default, trunk), 1.2 = fledermaus, 1.3 Cloudera = elefante
+1. `./dev checkout master` 
+   1. you can see all the branches with git branch -a
+   1. choices are `master` (default, trunk), `openstack-os-build` (OpenStack), `cloudera-os-build` (Hadoop)
+   1. different branches represent different "distros" which combine different sets of barclamps (e.g. openstack, hadoop)
+1. `./dev build --os ubuntu-12.04 --update-cache` 
+   1. The parameter --update-cache will create your Build Cache at this time, thus the first run will download from the internet what it needs.  This takes time and can be skipped for later builds.  Dev Tool will tell you if your cache is need to be updated
+   1. you can add --release development --branch master if you did not switch or checkout 
 
 ### Special Notes for Using a Build VM
 If you are using VMware Worktation (or similar) then these extra tips will help you improve your build experience
