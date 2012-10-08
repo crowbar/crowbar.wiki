@@ -37,7 +37,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. `cd ~/crowbar` directory
    1. `./dev setup`
       1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
-      1. this will create personal github forks for you of all the Crowbar modules. If you don't have a Github login, or you don't care about pushing changes back upstream, you can run ./dev setup --no-github
+      1. this will create personal github forks for you of all the Crowbar modules. If you don't have a Github login, or you don't care about pushing changes back upstream, you can run `./dev setup --no-github`
    1. optional, if this is a new system, set your user information as directed 
       1. git config --global user.name "Your Name"
       1. git config --global user.email you@example.com
