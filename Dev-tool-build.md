@@ -6,7 +6,7 @@ The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barcla
 
 This page documents how to use the dev tool to build the Crowbar ISO.  For more detailed documentation specifically on how to use the tool for regular development, see [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the main crowbar git repository.
 
-If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then follow the read-only [[Build-Crowbar.ISO]] instructions.
+If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then include the `--no-github` flag or follow the read-only [[Build-Crowbar.ISO]] instructions.
 
 Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 
