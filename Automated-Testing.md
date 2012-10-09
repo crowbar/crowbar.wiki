@@ -6,7 +6,8 @@ This document aims to cover the various Crowbar automated test suites contained 
 * Self-test from CLI during installation
 * Tempest barclamp
 
-FIXME - need more details on how to run and add tests in all these cases.
+FIXME - need more details on how to run and add tests in all these cases.  This should mainly be
+documented in the same repositories where the tests actually live, so that changes to docs are tightly coupled to changes to (test) code.
 
 ## Roadmap for future work
 
