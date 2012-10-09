@@ -32,7 +32,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. If you don't want to use HTTPS, then make sure that your build server's public key is registered with your Github account
 1. `sudo apt-get update`
 1. `sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils`
-1. `sudo gem install json`net-http-digest_auth
+1. `sudo gem install json net-http-digest_auth`
 1. `git clone https://github.com/dellcloudedge/crowbar.git`
 1. `cd ~/crowbar` directory
 1. `./dev setup`
