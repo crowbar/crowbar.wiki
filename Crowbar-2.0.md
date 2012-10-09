@@ -25,7 +25,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 10/4 Current </td><td> [[http://bit.ly/cb-sprint1004]] </td>
   <td> Not recorded, Excellent Notes! </td>
-  <td> - </td>
+  <td> [[http://youtu.be/Sh-sKSgfipY]] </td>
   <td> - </td></tr>
 <tr>
   <td> 9/27 </td><td> [[http://bit.ly/cb-sprint0927]] </td>
