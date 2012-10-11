@@ -103,7 +103,7 @@ Each network has the following parameters:
 | router | IP Address | The default router for this network |
 | broadcast | IP Address | The default broadcast address for this network |
 | ranges | map | This contains a map of strings to start and stop values for network. This allows for sub-ranges with the network for specific uses. e.g. dhcp, admin, bmc, hosts. |
-| mtu | integer | specifies an optional MTU to set on the interface backing this network (on 1g/10g nics). The expected use is to support Jumbo frames on networks where performance can be helped by this | 
+| mtu | integer | specifies an optional MTU to set on the interface backing this network (on 1g/10g nics). The expected use is to support Jumbo frames on networks where performance can be helped by this (NOTE:this might not work correctly with bonded interfaces!) | 
 
 The range map has a string key that is the name and map defining the range.
 | **Name** | **Type** | **Description** |
