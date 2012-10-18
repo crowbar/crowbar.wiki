@@ -6,29 +6,29 @@ This will attempt to describe each section of the network json file.  This with 
 This is the start of the JSON file.  All barclamp template files need their id.  The id is in the form:
 "bc-template-<barclamp name>".  The description field is a quick comment on what this is.
 
-{{{
+```js
 {
   "id": "bc-template-network",
   "description": "Instantiates network interfaces on the crowbar managed systems. Also manages the address pool",
-}}}
+```
 
 === Attributes Section
 The attributes map is reserved for the barclamps configuration data.  This map gets applied to the node a set of normal role attributes (in chef terms).  The network map is used to help generate a namespace for the barclamp on the node's attributes.  When accessing this data from the node in a chef recipe, the node[:network] variable has all this data.
 
-{{{
+```js
   "attributes": {
     "network": {
-}}}
+```
 
 ==== Global parameters
 
-{{{
+```js
       "start_up_delay": 30,
       "mode": "single",
       "teaming": {
         "mode": 6
       },
-}}}
+```
 
 The start_up_delay defines the number of seconds (30 by default) that the system should pause once networks are configured.  The mode defines name space to restrict some of the other configuration options.  This allows multiple configurations to be created and switched as needed on the fly.  The teaming map defines the default linux bonding mode if linux bonding is requested from the conduit maps.
 
@@ -40,7 +40,7 @@ The map is really a list of maps.  The list is processed in order.  The first ma
 
 The map contains a pattern and a list of strings presenting the buses.  The pattern is a regex string that will be compared to the systems product name as returned by dmidecode.  The example below makes sure that the 4 loms on a PowerEdge R610 are the first ones listed.  If a bus is not listed or a map is not found, the current network order is used.  The bus order is the path listed in the PCI for that device as derived from the /sys/class/net/<device> files.  Depending upon operating system (redhat and ubuntu are different), this is either the contents of the /sys/class/net/<device>/device file or the path specified by the symbolic link of /sys/class/net/<device>.  
 
-{{{
+```js
       "interface_map": [
         {
           "pattern": "PowerEdge R610",
@@ -49,7 +49,7 @@ The map contains a pattern and a list of strings presenting the buses.  The patt
             "0000:00/0000:00:03"
           ]
         },
-}}}
+```
 
 ==== Conduit Maps
 
@@ -65,7 +65,7 @@ Once matched, the conduit_list is recorded and the interfaces define.  The condu
 
 These interface names in the name (e.g. intf0) are used by the networks to indicate what physical connection they are on.
 
-{{{
+```js
       "conduit_map": [
         {
           "pattern": "team/.*/.*",
@@ -84,7 +84,7 @@ These interface names in the name (e.g. intf0) are used by the networks to indic
             }
           }
         },
-}}}
+```
 
 ==== Network Map
 
@@ -92,7 +92,7 @@ The network map is just that.  A set of networks that are available for the syst
 
 The final tricky parameter is the **ranges** map.  When asked for an IP address, the network barclamp uses the network name and a range name to pull the address from.  The range map should have at least "host", but others can be specified as well.  Each barclamp can use these ranges how they like.  The deployer barclamp uses the admin and host ranges on the admin network to assign the operational admin addresses for nodes.  The nova barclamp uses the nova_fixed network for defining the private network of the virtual machines.  It reserves the address not in the DHCP range for servers (not virtual machines).
 
-{{{
+```js
         "public": {
           "conduit": "intf1",
           "vlan": 300,
@@ -107,22 +107,22 @@ The final tricky parameter is the **ranges** map.  When asked for an IP address,
             "dhcp": { "start": "192.168.122.50", "end": "192.168.122.254" }
           }
         },
-}}}
+```
 
 === Deployment Section
 
 The deployment section contains barclamp control configuration.  These parameters are more about controlling the barclamp itself than the actual thing the barclamp is managing.  It uses a similar name space separation scheme like the attributes section.
 
-{{{
+```js
   "deployment": {
     "network": {
-}}}
+```
 
 The final parts define barclamp controls.  The **crowbar-revision** tracks the number of times this proposal has changed.  The **elements** map builds up a list of each node assigned to the barclamp what function it has.  The **element_order** controls how proposals are applied to the system as a whole and in what order.  This is a topic for a whole other page.  The **section** contains an environment declaration that gets filled in when the barclamp instantiated to assist in search for specific barclamp instances.  The transition variables define when the barclamp's transition function is called if at all.  In this case, any node transitioning to the "discovered" state will cause the network barclamp to be notified.  
 
 All barclamps have a section like this.
 
-{{{
+```js
       "crowbar-revision": 0,
       "elements": {},
       "element_order": [
@@ -134,13 +134,13 @@ All barclamps have a section like this.
         "transitions": true,
         "transition_list": [ "discovered" ]
       }
-}}}
+```
 
 == Whole File As One
 
 The full file all together.
 
-{{{
+```js
 {
   "id": "bc-template-network",
   "description": "Instantiates network interfaces on the crowbar managed systems. Also manages the address pool",
@@ -386,4 +386,4 @@ The full file all together.
     }
   }
 }
-}}}
+```
