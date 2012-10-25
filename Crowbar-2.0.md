@@ -12,11 +12,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 ## Design Meetings
 
-* Upcoming Weekly Coordination Sessions
-   * [Calendar is accessible here](http://bit.ly/crowbar-calendar)
-   * Audio & Screencast at https://join.me/dellcrowbar (dial-in numbers including international can be found by clicking the Phone icon then 'Join by Phone' then the globe icon)
-   * Tues Weekly Design Review @ 10 am CDT (GMT -6) 
-   * Thurs Weekly Sprint Coordination @ 8 am CDT (GMT -6) 
+ * For details on the meetings please see our [**Calendar**](http://bit.ly/crowbar-calendar)
 
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
