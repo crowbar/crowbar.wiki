@@ -23,22 +23,42 @@ Hereby it is important to note that while a "Ship Ready" of Crowbar 2.0 is a mil
 =====   =====  ===========================  =========================================
 Dell    SUSE   Item                         Description / Notes
 =====   =====  ===========================  =========================================
-H       L      Minimal changes to CLI & UI  Changing the UI and CLI only minimally will help QA to test.
-H       DC     Deploy OpenStack using Pull  It should be possible to deploy OpenStack from the source repo of Folsom (Github) using Crowbar
-M       H      Use SUSE "SQL Barclamp"      SUSE has enabled Postgresql as part of their SQL Barclamp. This should be consolidated and brought into CB20 common.
+H       H      Forward-port SUSE fixes      Any fixes made by SUSE to the current 1.x branch should be ported forward to the 2.x branch.
+
 H       H      Database Model               The newly implemented CMDB model is complete and working (Chef has been removed as DB dependency). **Note:** For initial deployment SQLite may be used until SQL Barclamp is available.
+
 H       H      Updated Networking           We want to include the newly created network subsystem. The final control mechanism of this system isn't part of a "Ship Ready" product and will continue to be the traditional network.json file until a later milestone.
-H       DC     Dell generated ISO           Dell wants to continue to offer the appliance-style ISO as currently offered on crowbar.zehicle.com
-DC      H      Packages / Repositories      Packages in openSUSE as well as SLES are important to the SUSE team. This enables repo installs & appliances via SUSE Studio
+
 H       H      Enable at least one CMDB     In order to prove/confirm the new abstracted CMDB pattern, Crowbar has to be enabled to use at least one CMDB. For the "Ship Ready" product this should be Chef. **Note:** We're fine not completely removing all Crowbarisms from the Cookbooks.
-L       H      Developer Documentation      Critical developer documentation should be updated. **TODO:** Define what this means exactly.
-H       L      UEFI Boot                    The capability to boot hardware using UEFI is required to support critical hardware platforms.
-L       L      Remove Chef                  Chef should be removed as an installation requirement. As a result this needs to be abstracted into possibly a Chef Barclamp.
-L       H      FHS compliancy               We should clean up all the FHS violations (https://github.com/dellcloudedge/crowbar/issues/833) in order to be more compliant with generally accepted standards. This will be critical for repo inclusion across the board.
+
 H       H      Tempest Barclamp             The Tempest Barclamp which currently is part of the Betty branch should be ported and enabled on the Crowbar branch.
-L       H      API Tests                    Automated tests of all exposed APIs should be done. Metrics should be generated to show 100% coverage.
+
 H       H      Model Tests                  All models should have automated tests. Metrics should be generated to show 100% coverage.
-H       H      Shared "Smoke Tests"         An effort needs to be made to consolidate SUSE's mkcloud and Dell's Smoke Tests. We further need to make sure to have integration test coverage (BDD).
+
+H       H      Shared "Smoke Tests"         An effort needs to be made to consolidate SUSE's mkcloud and Dell's Smoke Tests. 
+
+H       H      UI/Integration Tests         We need to make sure to have integration test coverage (BDD).
+
+H       H      Use SUSE "SQL Barclamp"      SUSE has enabled Postgresql as part of their SQL Barclamp. This should be consolidated and brought into CB20 common.
+
+L       H      FHS compliancy               We should clean up all the FHS violations (https://github.com/dellcloudedge/crowbar/issues/833) in order to be more compliant with generally accepted standards. This will be critical for repo inclusion across the board.
+
+L       H      API Tests                    Automated tests of all exposed APIs should be done. Metrics should be generated to show 100% coverage.
+
+DC      H      Packages / Repositories      Packages in openSUSE as well as SLES are important to the SUSE team. This enables repo installs & appliances via SUSE Studio
+
+L       H      Developer Documentation      Critical developer documentation should be updated. **TODO:** Define what this means exactly.
+
+H       L      Minimal changes to CLI & UI  Changing the UI and CLI only minimally will help QA to test.
+
+H       L      UEFI Boot                    The capability to boot hardware using UEFI is required to support critical hardware platforms.
+
+H       L      User Doc Updates             Existing user docs should be brought over and updated minimally to reflect the new functionality/changes.
+
+H       DC     Deploy OpenStack using Pull  It should be possible to deploy OpenStack from the source repo of Folsom (Github) using Crowbar
+               from Source  
+
+H       DC     Dell generated ISO           Dell wants to continue to offer the appliance-style ISO as currently offered on crowbar.zehicle.com
 =====   =====  ===========================  =========================================
 
 Once the above "Ship Ready" state has been completed the next milestone will be defined by the features documented below. This list is currently incomplete:
@@ -46,6 +66,9 @@ Once the above "Ship Ready" state has been completed the next milestone will be 
 =====   =====  ===========================  =========================================
 Dell    SUSE   Item                         Description / Notes
 =====   =====  ===========================  =========================================
+L       L      Eliminate Chef as install    Chef should be removed as an installation requirement. As a result this needs to be abstracted into possibly a Chef Barclamp.
+               requirement               
+
 L       L      Fixing Partioning            Crowbar currently sets up one giant partition everywhere. It is generally good practice to split up a filesystem into a set of partitions in order to isolate / (root) from /var. Hereby we should try and follow the standard.
 =====   =====  ===========================  =========================================
 
