@@ -17,12 +17,12 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
-  <td> 10/18 Next </td><td> [[http://bit.ly/cb-sprint1018]] </td>
+  <td> 10/15 Next </td><td> [[http://bit.ly/cb-sprint1025]] </td>
   <td> - </td>
   <td> - </td>
   <td> - </td></tr>
 <tr>
-  <td> 10/11 Current </td><td> [[http://bit.ly/cb-sprint1011]] </td>
+  <td> 10/11 </td><td> [[http://bit.ly/cb-sprint1011]] </td>
   <td> [[http://youtu.be/Oh0zAj5Hjn8]] </td>
   <td> In Person [[http://crowbar.sync.in/OpenStackFall12Summit]] </td>
   <td> At the OpenStack Summit </td></tr>
