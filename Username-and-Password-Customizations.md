@@ -2,6 +2,7 @@ When deploying Crowbar and OpenStack in your environment, you may wish to change
 
 ## Crowbar Web Interface & REST API
 
+### Pre installation
 1. Create a working copy of the Crowbar proposal
 ```bash
 /opt/dell/bin/crowbar crowbar proposal show default > file.json
@@ -51,6 +52,9 @@ chef-client
 ```
 
 The Crowbar Web Interface and REST API should now be accessible using the new password.
+### post install
+
+Edit the crowbar proposal in raw mode, and update the password.
 
 ## Chef
 
@@ -89,8 +93,14 @@ Edit the keystone proposal for the same values as above.
 
 ## Nagios & Ganglia
 Nagios and Ganglia use databag items to define users.
+Note that the password is the htpasswd version, not the clear text one. see man htpasswd for usage.
 
+### Pre install
 `/opt/dell/barclamps/nagios/chef/data_bags/users/nagiosadmin.json`
+
+### post install
+use the chef server GUI to edit the nagiosadmin item in the users databag.
+
 
 ## Ubuntu
 Ubuntu compute gets default user info from:
