@@ -1,11 +1,18 @@
 ## Current Status (definitions: [[Crowbar-tree-branch-structure]])
 * Head: 2.0 !
-* Stable: v1.4 "Fred" tag
+* Stable: v1.5 "Betty" tag
 
 # Releases & Sprints (reverse chronological order)
 
-## [[Crowbar 2.0]] [DESIGN PHASE] 
+## (in process) [[Crowbar 2.0]]
 * See [[Crowbar 2.0]] page for details
+
+## (in process) v1.6 "Wilma": Cloudera Hadoop Update
+* UEFI booting for >2 TB disk drives
+
+## v1.5 "Betty": OpenStack Essex 2
+* Update to include latest Essex bits
+* Beta for Folsom support including Pull from Source feature
 
 ## v1.4 "Fred": OpenStack Essex & Cloudera v4
 * [[OpenStack Essex Barclamps]]
