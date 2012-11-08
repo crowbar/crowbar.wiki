@@ -32,7 +32,8 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 * [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
 * [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
 * [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar) (Just the very basics)
-* Installing and [[Running Crowbar in VirtualBox VMs]] 
+   * Installing and [[Running Crowbar in VirtualBox VMs]] 
+   * Installing and [Running Crowbar in VMware VMs] ( https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
 * [[Videos]] (LOTS of great material here!)
 * [[Getting-Started-(Newbie-Guide)]] (needs work)
 
