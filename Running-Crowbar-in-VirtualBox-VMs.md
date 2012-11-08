@@ -224,6 +224,12 @@ Following the process outlined at http://www.youtube.com/watch?v=5r0Dh-r3XZg
 ### OpenStack Installation Order
 Order matters when provisioning OpenStack pieces on the various host nodes.  The proper order is as follows:
 
+#### MySQL
+Create a new Proposal for MySQL:
+
+1. Within the MySQL Proposal setup under the **Deployment** section, drag the VM hostname from **Available Nodes** into the **mysql-server** box.
+1. Click **Apply Proposal** to initiate setting up the MySQL service on the selected host.
+
 #### Glance
 Create a new Proposal for Glance:
 
