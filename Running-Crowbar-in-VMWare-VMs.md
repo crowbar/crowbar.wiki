@@ -49,6 +49,8 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
              1. Add a second 20GB Hard Disk
              1. CD/DVD is not set to boot iso 
 
-Now you need to [[Install Crowbar]].  Remember, the nodes must PXE (network) boot!
+Now you need to [[Install Crowbar]].  Remember, the nodes must PXE (network) boot! 
+
+As all further steps (configuring networks, rolling out OpenStack etc.) are similar to those from [ Running Crowbar in VirtualBox VMs ] ( https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs ) please continue reading that page.
 
 There is a video of this process: http://youtu.be/YSsCb5sJT5k
