@@ -1,5 +1,7 @@
 For all, see [[Barclamp List]]
 
+Content moving to https://github.com/dellcloudedge/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide .  Please make edits there!
+
 **Overview**
 
 The Crowbar Barclamp provides the roles and recipes to set up the barclamp framework.
