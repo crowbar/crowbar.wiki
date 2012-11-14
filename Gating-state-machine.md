@@ -21,4 +21,4 @@ Unless otherwise indicated, gating will happen in terms of dev generated pull re
 ## Automatic merging, part 2:
 1. Go through the same steps as part 1.
 2. Verify that that original submitter of the pull request bundle has a CLA in place.
-3: Merge.
+3. Merge.
