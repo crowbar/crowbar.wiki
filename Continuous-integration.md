@@ -32,7 +32,6 @@ This document aims to cover current and future CI (Continuous Integration) infra
    * Teach Jenkins how to use dev to track and update state for pull request bundles.
    * Teach Jenkins how to parallelize builds out based on the what dev says needs to be built and tested for each pull request bundle.
    * Teach Jenkins and dev how to implement the [[Gating State Machine]].
-
-* License compliance 
-* Validation on multiple platforms
-* Question: Expectation that CI will test pending pull requests?
+* Open Questions:
+   * How to handle singleton pull requests?
+   * How to handle validating that changes conform to the CLA?
