@@ -2,20 +2,19 @@ This document aims to cover the various Crowbar automated test suites contained 
 
 ## Existing test coverage
 
-* BDD test for UI & REST API calls: http://crowbar.sync.in/CrowbarBDD
+* Rails RSpec tests, focusing on testing models and non-visible controller actions (REST API)
+* Rails unit tests, focusing on models (will be phased out in favor of RSpec unit tests)
+* BDD tests for UI & REST API calls
+* chefspec for unit-testing chef recipes
 * Self-test from CLI during installation
 * Tempest barclamp
 
-FIXME - need more details on how to run and add tests in all these cases.  This should mainly be
-documented in the same repositories where the tests actually live, so that changes to docs are tightly coupled to changes to (test) code.
+Documentation is all here: https://github.com/dellcloudedge/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide/testing
 
 ## Roadmap for future work
 
 Known gaps in testing:
 
-* Unit / `rspec` tests
-  * `crowbar_framework` model & db
-  * recipes (apparently Opscode is working on a framework to help test recipes?)
 * Integration test suite
   * reinstall of node
   * non-green field
