@@ -9,6 +9,8 @@ This document aims to cover the various Crowbar automated test suites contained 
 * Self-test from CLI during installation
 * Tempest barclamp
 
+## Test suite documentation
+
 The `crowbar_framework/doc/default/crowbar/devguide/` subdirectory of the `crowbar` barclamp contains [test suite documentation](https://github.com/dellcloudedge/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide/testing).
 
 ## Roadmap for future work
