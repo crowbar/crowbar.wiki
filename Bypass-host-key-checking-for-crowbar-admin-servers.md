@@ -1,6 +1,7 @@
 If you have two admin boxes while developing - and you switch between them, shutting one down while you work on the other, it can get annoying to have host key mismatches.  To eliminate those mismatches:
 
 First, setup a hostname for the admin server in your `/etc/hosts`:
+
     192.168.124.10 admin
 
 Then add the following to your `~/.ssh/config`:
