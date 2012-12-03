@@ -5,8 +5,7 @@ First, setup a hostname for the admin server in your /etc/hosts:
 
 Then add the following to your `~/.ssh/config`
 
-`
-Host admin
-   StrictHostKeyChecking no
-   UserKnownHostsFile=/dev/null
-`
+
+    Host admin
+       StrictHostKeyChecking no
+       UserKnownHostsFile=/dev/null
