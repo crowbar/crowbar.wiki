@@ -14,3 +14,6 @@ Setup your keys as usual:
     $ ssh-copy-id crowbar@admin
 
 You'll be able to access both boxes without key mis-matches and having to update your known_hosts file all the time.
+
+Of course, this reduces security - and we hope you know what you're doing.
+
