@@ -1,4 +1,4 @@
-This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar List or Skype channel. Updated 7/24/2012
+This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar IRC channel. Updated 7/24/2012
 
 
 
