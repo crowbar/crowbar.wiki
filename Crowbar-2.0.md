@@ -29,7 +29,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
   <td> Excellent Notes </td></tr>
 <tr>
 <tr>
-  <td> 11/01 </td><td> [[http://bit.ly/cb-sprint1011]] </td>
+  <td> 11/01 </td><td> [[http://bit.ly/cb-sprint1101]] </td>
   <td> not recorded </td>
   <td> - </td>
   <td> last short sprint </td></tr>
