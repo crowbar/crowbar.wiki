@@ -54,8 +54,7 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
-* To join our Skype Group, contact "DellCrowbar" with the word "barclamp" in the contact request.
-* irc.freenode.net #crowbar (we're not there as much as we'd like)
+* irc.freenode.net #crowbar ([logs available here](http://crowbar.newgoliath.com/irc/#home))
 * Don't be shy to contact your Dell representative and ask about Crowbar!
 
 ## Development
