@@ -17,6 +17,24 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
+  <td> 12/06 </td><td> [[http://bit.ly/cb-sprint1206]] </td>
+  <td> not recorded </td>
+  <td>  </td>
+  <td> Most work done on Trello </td></tr>
+<tr>
+<tr>
+  <td> 11/18 </td><td> [[http://bit.ly/cb-sprint1118]] </td>
+  <td> not recorded </td>
+  <td> no meeting </td>
+  <td> Excellent Notes </td></tr>
+<tr>
+<tr>
+  <td> 11/01 </td><td> [[http://bit.ly/cb-sprint1101]] </td>
+  <td> not recorded </td>
+  <td> - </td>
+  <td> last short sprint </td></tr>
+<tr>
+<tr>
   <td> 10/25 </td><td> [[http://bit.ly/cb-sprint1025]] </td>
   <td> [[http://youtu.be/Qbm95BdP4cU]] </td>
   <td> BDD Training </td>
