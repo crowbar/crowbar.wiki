@@ -7,8 +7,8 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 ## Want to participate?  
 1. Sign an individual or corporate collaborator [[license]].
-1. Make sure you can complete the expert section of the [[Essex-Deploy-Day-Homework]] page.
 1. Want edge access? See [[Crowbar 2 Build Instructions]].
+1. We're on IRC (Freenet) on the #crowbar channel ([see here for a real-time view as well as historical logs](http://crowbar.newgoliath.com/irc/#home))
 
 ## Design Meetings
 
@@ -88,35 +88,6 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
    * Design Summit (Friday 7/20): 
       * Etherpad nodes: http://bit.ly/CB-Planning
       * Rob blog summary - http://wp.me/pF6d2-tZ
-
-### Weekly Meetings Details
-
-The weekly design discussions will be on Tuesdays @ 10am Central (GMT -6).  The topics will be relevant to the coming sprint and we expect dialog.  The topics will be determined by Greg Althaus based on progress on the refactor.  You’re welcome to contact him or the list with suggestions.
-* Voice & Screencast: https://join.me/dellcrowbar (dial-in numbers including international can be found by clicking the Phone icon then 'Join by Phone' then the globe icon)
-* Online discussion & notes on the http://crowbar.sync.in/sprintMMDD etherpads
-* Meetings will be limited to 1 hour.
-
-The purpose of these meetings is to
-* discuss/resolve design related to the refactor
-* Document use-cases
-* identify issues that need to be addressed in the next sprint
-
-The weekly coordination meetings will be on Thursdays @ 8am Central (GMT -6).  We want to respect everyone’s time and will strictly limit these to 1 hour.   This meeting is in between our internal sprint review and planning so we have flexibility to adjust our plans based on your input.  It is important to us that we make it possible for you to contribute and we need your input to make sure that you are not blocked!
-
-The coordination meetings will be structured as follows (times approximate)
-* Voice & Screencast: https://join.me/dellcrowbar 
-* 25 minutes for review of current progress
-* 10 minutes for feedback/adjustments on process and workflow
-* 25 minutes for planning of next sprint
-* Online discussion & notes on the http://crowbar.sync.in/sprintMMDD etherpads 
-* Identification of working groups for further discussion and coding collaboration
-
-These meetings are the primary way that we will be making sure the community is not blocked by our development efforts.  
-The purpose of these meetings is 
-* to synchronize quickly so that we can connect the people who should be collaborating
-* eliminate blocking items for Crowbar contributors
-
-Of course, we will attempt to record and post all of these meetings.  If anyone wants to help with transcription – please post your notes to the wiki or etherpad!
 
 ## Technical Background (new to Crowbar 2.0 work? Start here!)
 
