@@ -76,7 +76,8 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging Barclamps]]
 * [[Upgrade Notes]]
-* [[admin_setup.sh]] Script to deploy ISOs on VirtualBox quickly.
+* [[admin_deploy.sh]] Script to deploy ISOs on VirtualBox quickly.
+* [[admin_setup.sh]] 
 
 ## Troubleshooting
 
