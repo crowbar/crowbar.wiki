@@ -4,8 +4,6 @@ Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://d
 
 We are working to make this wiki complete, please help us out by updating the content!
 
-[[release notes]] & [[license]]
-
 ## News & Events
 
 Crowbar is currently undergoing a refactoring effort on trunk. The stable branch is "Fred"
@@ -81,6 +79,4 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ## License
 
-The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.  
-
-See what's included: [[Licenses-for-Components]] (this is moving the the new documentation system)
+See [[license]] and [[Licenses-for-Components]] for details.
