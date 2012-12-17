@@ -1,12 +1,14 @@
 ## What is Crowbar?
 
-Crowbar is a platform for server provisioning and deployment from bare metal. It provides server discovery, firmware upgrades, and operating system installation using PXE Boot. It deploys applications on top of functioning operating systems using chef. 
+Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://dell.com/cloud) as an [OpenStack](http://OpenStack.org) installer, but has since evolved to be an open-source general purpose tool. It is a platform for server provisioning and deployment from bare metal, providing server discovery, firmware upgrades, and operating system installation using [PXE Boot](http://en.wikipedia.org/wiki/Preboot_Execution_Environment). It can also deploy applications on top of functioning operating systems with [Chef](http://www.opscode.com/chef/).
+
+We are working to make this wiki complete, please help us out by updating the content!
 
 [[release notes]] & [[license]]
 
 ## News & Events
 
-Crowbar is currently undergoing a refactoring effort on trunk.  The stable branch is "Fred"
+Crowbar is currently undergoing a refactoring effort on trunk. The stable branch is "Fred"
 
 * Activity
    * [[In The News]] Page Added!  Please help us maintain
@@ -35,7 +37,6 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 
 ### Basic Crowbar
 
-
 * [Dell Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/blob/release/fred/master/crowbar_framework/public/crowbar_deployment_guide.pdf?raw=true) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
 * [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
 * [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
@@ -61,7 +62,6 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
    * [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
 
 
-
 ## Development
 
 * [[How to contribute]]
@@ -79,17 +79,8 @@ Crowbar is currently undergoing a refactoring effort on trunk.  The stable branc
 * [[admin_deploy.sh]] Script to deploy ISOs on VirtualBox quickly.
 * [[admin_setup.sh]] 
 
-## Troubleshooting
-
-
 ## License
 
 The code and documentation is distributed under the Apache 2 license ([[http://www.apache.org/licenses/LICENSE-2.0.html]]).  Contributions back to the source are encouraged.  
 
 See what's included: [[Licenses-for-Components]] (this is moving the the new documentation system)
-
-## History
-
-Crowbar was developed by the Dell CloudEdge Solutions Team ([[http://dell.com/openstack]]) as a OpenStack installer ([[http://OpenStack.org]]) but has evolved as a much broader function tool.  It is a wrapper and orchestrator for Opscode Chef Server ([[http://opscode.com]])
-
-We are working to make this wiki complete, please feel free to update content.
