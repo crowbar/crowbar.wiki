@@ -19,7 +19,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 12/06 </td><td> [[http://bit.ly/cb-sprint1206]] </td>
   <td> not recorded </td>
-  <td>  </td>
+  <td> [[http://youtu.be/Fdi6xD15TDU]] </td>
   <td> Most work done on Trello </td></tr>
 <tr>
 <tr>
