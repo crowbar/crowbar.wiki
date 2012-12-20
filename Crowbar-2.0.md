@@ -17,6 +17,13 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
+  <td> 12/20 </td><td> [[http://bit.ly/cb-sprint1220]] </td>
+  <td> [[http://youtu.be/PAXW35e3ApM]] </td>
+  <td> scheduled for 1/9/13 </td>
+  <td> Most work done on Trello </td></tr>
+<tr>
+
+<tr>
   <td> 12/06 </td><td> [[http://bit.ly/cb-sprint1206]] </td>
   <td> not recorded </td>
   <td> [[http://youtu.be/Fdi6xD15TDU]] </td>
