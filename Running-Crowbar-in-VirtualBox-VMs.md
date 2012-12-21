@@ -1,5 +1,7 @@
 This page details how Crowbar can be installed and run within VirtualBox. 
 
+You might want to have a look at [https://github.com/iteh/crowbar-virtualbox](https://github.com/iteh/crowbar-virtualbox)
+
 _Note: currently this setup has been successfully ran where there is one VM for crowbar and a second VM for the deployment of all OpenStack services. Work related to a multi-node install is ongoing._
 
 _Note: If you find your client vm coming up with an IP on the 192.168.56.0/24 network, you'll need to disable the dhcpserver that virtualbox has set up on your hostonly network - it responds faster than the crowbar dhcpserver and hence the client can never finish it's config, and will never get discovered.  Remove with something like_:
