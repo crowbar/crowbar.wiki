@@ -21,8 +21,10 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
    * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
    * This page uses Ubuntu 12.04 server x64 iso as the example
-* sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers
-   * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-fu, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. Alternatively run the build as root.
+* =sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers=
+   * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-fu, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. 
+   * if the above does not work, using your [username], try =echo '[username] ALL=(ALL) NOPASSWD: ALL' >/etc/sudoers.d/[username]; chmod 400 /etc/sudoers.d/[username]=
+   * Alternatively run the build as root.
 
 
 ### Build Steps:
