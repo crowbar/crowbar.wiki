@@ -23,7 +23,7 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
    * This page uses Ubuntu 12.04 server x64 iso as the example
 * =sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers=
    * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-fu, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. 
-   * if the above does not work, using your [username], try =echo '[username] ALL=(ALL) NOPASSWD: ALL' >/etc/sudoers.d/[username]; chmod 400 /etc/sudoers.d/[username]=
+   * if the above does not work, using your username instead of 'crowbar', try =echo 'crowbar ALL=(ALL) NOPASSWD: ALL' >/etc/sudoers.d/crowbar; chmod 400 /etc/sudoers.d/crowbar=
    * Alternatively run the build as root.
 
 
