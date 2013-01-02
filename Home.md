@@ -35,38 +35,38 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ### Basic Crowbar
 
-* [Dell Crowbar Deployment Guide](https://github.com/dellcloudedge/barclamp-crowbar/blob/release/fred/master/crowbar_framework/public/crowbar_deployment_guide.pdf?raw=true) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
-* [Dell Crowbar User's Guide](https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
-* [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
-* [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/dellcloudedge/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
-* [Installing Crowbar]( https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar) (Just the very basics)
+* [Dell Crowbar Deployment Guide](https://github.com/crowbar/barclamp-crowbar/blob/release/fred/master/crowbar_framework/public/crowbar_deployment_guide.pdf?raw=true) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
+* [Dell Crowbar User's Guide](https://github.com/crowbar/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
+* [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
+* [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
+* [Installing Crowbar]( https://github.com/crowbar/crowbar/wiki/Install-crowbar) (Just the very basics)
    * Installing and [[Running Crowbar in VirtualBox VMs]] 
-   * Installing and [Running Crowbar in VMware VMs] ( https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
+   * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
 * [[Videos]] (LOTS of great material here!)
 * [[Getting-Started-(Newbie-Guide)]] (needs work)
 
 ### Crowbar's Barclamps
 
-* [Barclamp List] (https://github.com/dellcloudedge/crowbar/wiki/Barclamp-List)
+* [Barclamp List] (https://github.com/crowbar/crowbar/wiki/Barclamp-List)
 
 ###  Crowbar and Openstack
 
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
-* [Crowbar-Openstack Networking Visio Diagram](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
+* [Crowbar-Openstack Networking Visio Diagram](https://github.com/crowbar/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
 * Nova
-   * [knife-openstack for Crowbar installs](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-and-Knife-Openstack) (manage your OpenStack Nova nodes with Chef's awesome tool: "knife"
+   * [knife-openstack for Crowbar installs](https://github.com/crowbar/crowbar/wiki/Crowbar-and-Knife-Openstack) (manage your OpenStack Nova nodes with Chef's awesome tool: "knife"
    * [[Nova Volume Tips]] - This is for OpenStack Essex in Crowbar (1.3 OpenStack/1.4 Crowbar)
 * Swift
-   * [Swift deployment tips](https://github.com/dellcloudedge/crowbar/wiki/Swift--barclamp)
+   * [Swift deployment tips](https://github.com/crowbar/crowbar/wiki/Swift--barclamp)
 
 
 ## Development
 
 * [[How to contribute]]
 * [[Crowbar Tree/Branch Structure]]
-* [Automating workflow with the ./dev tool](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
-* [Developing and Building Crowbar](https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build) *Good Stuff!* 
-* [Building Crowbar for Deployment](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
+* [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
+* [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build) *Good Stuff!* 
+* [Building Crowbar for Deployment](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
 * [[Automated Testing]]
 * [[Continuous Integration]] (CI)
 * [[Coding style guidelines]]
