@@ -35,7 +35,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. `sudo apt-get update`
 1. `sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils`
 1. `sudo gem install json net-http-digest_auth`
-1. `git clone https://github.com/dellcloudedge/crowbar.git`
+1. `git clone https://github.com/crowbar/crowbar.git`
 1. `cd ~/crowbar` directory
 1. `./dev setup`
    1. You can ignore warnings: "ulimit: open files: cannot modify limit: Invalid argument"
