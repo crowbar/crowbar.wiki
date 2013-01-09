@@ -19,7 +19,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 03 Jan </td><td> [[http://bit.ly/cb-sprint03Jan12]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
-  <td> scheduled for 1/9/13 </td>
+  <td> [[http://youtu.be/yWvJ9pSgSyM]] and a second scheduled for 1/10/13 </td>
   <td> Most work done on Trello </td></tr>
 <tr>
   <td> 12/20 </td><td> [[http://bit.ly/cb-sprint1220]] </td>
