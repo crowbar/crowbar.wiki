@@ -12,6 +12,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
    * [[In The News]] Page Added!  Please help us maintain
    * [[Crowbar 2.0]] Refactor - Community Collaboration info and Crowbar 2.0 background and design
    * Preparing minor updates to Fred (called Betty & Wilma)
+* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
 
 ## Community Support
 
@@ -32,7 +33,6 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 ### Overview
 
 * [[Roadmap]] (and [[Release-notes]])
-* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar) 
 
 ### Basic Crowbar
 
