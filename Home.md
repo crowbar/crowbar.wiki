@@ -33,6 +33,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 ### Overview
 
 * [[Getting-Started-(Newbie-Guide)]] (needs work)
+* [[Glossary]]
 
 ### Basic Crowbar
 
