@@ -32,6 +32,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ### Overview
 
+* [[Getting-Started-(Newbie-Guide)]] (needs work)
 * [[Roadmap]] (and [[Release-notes]])
 
 ### Basic Crowbar
@@ -44,7 +45,6 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
    * Installing and [[Running Crowbar in VirtualBox VMs]] 
    * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
 * [[Videos]] (LOTS of great material here!)
-* [[Getting-Started-(Newbie-Guide)]] (needs work)
 
 ### Crowbar's Barclamps
 
