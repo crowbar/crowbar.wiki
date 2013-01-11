@@ -33,7 +33,6 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 ### Overview
 
 * [[Getting-Started-(Newbie-Guide)]] (needs work)
-* [[Roadmap]] (and [[Release-notes]])
 
 ### Basic Crowbar
 
@@ -60,9 +59,9 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 * Swift
    * [Swift deployment tips](https://github.com/crowbar/crowbar/wiki/Swift--barclamp)
 
-
 ## Development
 
+* [[Roadmap]] (and [[Release-notes]])
 * [[How to contribute]]
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
