@@ -19,7 +19,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics)
 * irc.freenode.net #crowbar ([logs available here](http://crowbar.newgoliath.com/irc/#home))
-* Direct link to irc webchat http://webchat.freenode.net/?channels=crowbar
+* Direct link to IRC webchat http://webchat.freenode.net/?channels=crowbar
 * Don't be shy to contact your Dell representative and ask about Crowbar!
 * Trello boards for: [current sprint](https://trello.com/b/dJeebwwf) and [backlog](https://trello.com/b/dSNKQk7N)
 
