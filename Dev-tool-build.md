@@ -54,7 +54,6 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
    1. For Ubuntu, you should have http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso
       1. `cd ~/.crowbar-build-cache/iso`
       1. `wget http://releases.ubuntu.com/12.04/ubuntu-12.04.1-server-amd64.iso`
-      1. `mv ubuntu-12.04.1-server-amd64.iso ubuntu-12.04-server-amd64.iso`
 1. `./dev switch development`
    1. you can see all the releases with ./dev releases
    1. choices trunk (default, trunk), 1.2 = fledermaus, 1.3 Cloudera = elefante
