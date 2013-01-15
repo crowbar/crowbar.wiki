@@ -17,7 +17,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
-* [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics)
+* [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone)
 * irc.freenode.net #crowbar ([logs available here](http://crowbar.newgoliath.com/irc/#home))
 * Direct link to IRC webchat http://webchat.freenode.net/?channels=crowbar
 * Don't be shy to contact your Dell representative and ask about Crowbar!
