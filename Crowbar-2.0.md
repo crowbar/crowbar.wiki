@@ -24,7 +24,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 03 Jan </td><td> [[http://bit.ly/cb-sprint03Jan12]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
-  <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/nnJvGQ47u-Q]] </td>
+  <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/t83pf8CFiFI]] </td>
   <td> Catch-up on design </td></tr>
 <tr>
   <td> 12/20 </td><td> [[http://bit.ly/cb-sprint1220]] </td>
