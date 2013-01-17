@@ -18,7 +18,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
   <td> 17 Jan </td><td> [[http://crowbar.sync.in/sprint-2013-01-17]] </td>
-  <td>  </td>
+  <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
   <td>  </td>
   <td>  </td></tr>
 <tr>
