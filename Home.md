@@ -52,6 +52,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ###  Crowbar and Openstack
 
+* [Crowbar Openstack user's guide (pdf)](https://github.com/crowbar/barclamp-openstack/blob/release/fred/master/crowbar_framework/public/openstack_users_guide.pdf)
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [Crowbar-Openstack Networking Visio Diagram](https://github.com/crowbar/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
 * Nova
