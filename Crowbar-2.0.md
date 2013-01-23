@@ -19,7 +19,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td> 17 Jan </td><td> [[http://crowbar.sync.in/sprint-2013-01-17]] </td>
   <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
-  <td>  </td>
+  <td> [[http://youtu.be/Tf09cntmj40]] </td>
   <td>  </td></tr>
 <tr>
   <td> 03 Jan </td><td> [[http://bit.ly/cb-sprint03Jan12]] </td>
