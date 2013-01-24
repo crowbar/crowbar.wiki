@@ -34,6 +34,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 * [[Getting-Started-(Newbie-Guide)]] (needs work)
 * [[Glossary]]
+* [[Build-Crowbar.ISO]] or developer [[Dev-tool-build]]
 
 ### Basic Crowbar
 
