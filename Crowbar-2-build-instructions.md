@@ -2,7 +2,7 @@
 
 These are VERY early notes!  Please update and be patient.
 
-Note: We are working on branch `release/rails3anddb/master`
+Note: We are working on branch `release/development/master`
 
 1. Build a Ubuntu 12.04 environment
 1 `sudo -i`
