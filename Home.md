@@ -12,13 +12,14 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
    * [[In The News]] Page Added!  Please help us maintain
    * [[Crowbar 2.0]] Refactor - Community Collaboration info and Crowbar 2.0 background and design
    * Preparing minor updates to Fred (called Betty & Wilma)
+* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar)
 
 ## Community Support
 
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
-* [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics)
+* [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone)
 * irc.freenode.net #crowbar ([logs available here](http://crowbar.newgoliath.com/irc/#home))
-* Direct link to irc webchat http://webchat.freenode.net/?channels=crowbar
+* Direct link to IRC webchat http://webchat.freenode.net/?channels=crowbar
 * Don't be shy to contact your Dell representative and ask about Crowbar!
 * Trello boards for: [current sprint](https://trello.com/b/dJeebwwf) and [backlog](https://trello.com/b/dSNKQk7N)
 
@@ -31,8 +32,9 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ### Overview
 
-* [[Roadmap]] (and [[Release-notes]])
-* [Rob Hirschfeld's Blog](http://robhirschfeld.com/crowbar) 
+* [[Getting-Started-(Newbie-Guide)]] (needs work)
+* [[Glossary]]
+* [[Build-Crowbar.ISO]] or developer [[Dev-tool-build]]
 
 ### Basic Crowbar
 
@@ -44,7 +46,6 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
    * Installing and [[Running Crowbar in VirtualBox VMs]] 
    * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
 * [[Videos]] (LOTS of great material here!)
-* [[Getting-Started-(Newbie-Guide)]] (needs work)
 
 ### Crowbar's Barclamps
 
@@ -52,6 +53,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ###  Crowbar and Openstack
 
+* [Crowbar Openstack user's guide (pdf)](https://github.com/crowbar/barclamp-openstack/blob/release/fred/master/crowbar_framework/public/openstack_users_guide.pdf)
 * [RackSpace Openstack Reference Architecture](http://www.referencearchitecture.org/)
 * [Crowbar-Openstack Networking Visio Diagram](https://github.com/crowbar/crowbar/wiki/Crowbar-Openstack-Networking-Visio)
 * Nova
@@ -60,9 +62,9 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 * Swift
    * [Swift deployment tips](https://github.com/crowbar/crowbar/wiki/Swift--barclamp)
 
-
 ## Development
 
+* [[Roadmap]] (and [[Release-notes]])
 * [[How to contribute]]
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) *Great guide!*

@@ -17,10 +17,15 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <table>
 <tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
 <tr>
+  <td> 17 Jan </td><td> [[http://crowbar.sync.in/sprint-2013-01-17]] </td>
+  <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
+  <td> [[http://youtu.be/Tf09cntmj40]] </td>
+  <td>  </td></tr>
+<tr>
   <td> 03 Jan </td><td> [[http://bit.ly/cb-sprint03Jan12]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
-  <td> [[http://youtu.be/yWvJ9pSgSyM]] and a second scheduled for 1/10/13 </td>
-  <td> Most work done on Trello </td></tr>
+  <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/t83pf8CFiFI]] </td>
+  <td> Catch-up on design </td></tr>
 <tr>
   <td> 12/20 </td><td> [[http://bit.ly/cb-sprint1220]] </td>
   <td> [[http://youtu.be/PAXW35e3ApM]] </td>
