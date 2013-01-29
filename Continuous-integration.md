@@ -13,7 +13,8 @@ This document aims to cover current and future CI (Continuous Integration) infra
    * Jenkins builds a new cloud from scratch
    * Install the new builld onto a new VM and automatically config & install Crowbar using CLI
    * Using CLI, nodes are provisioned and proposals added
-   * Perform basic operations like uploading, launching, etc
+   * Perform basic operations like uploading, launching, etc.
+* [Travis CI](https://github.com/crowbar/crowbar/blob/master/travis-ci/README.md)
 
 ## Next steps:
 * Dev tool changes:
