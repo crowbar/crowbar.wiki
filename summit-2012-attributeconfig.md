@@ -1,5 +1,5 @@
 
-Video: <a href="http://youtu.be/wtUNJfrHU1Q">http://youtu.be/wtUNJfrHU1Q</a>
+Video: <http://youtu.be/wtUNJfrHU1Q>
 
 ## Attribute Driven Recipes (20 min)
 

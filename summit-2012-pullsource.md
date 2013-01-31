@@ -28,7 +28,7 @@ We are trying to get closer to "zero day" deployments with the OpenStack release
 * another use case is to be able to be more actively using the trunk for testing multi-node deployment
 * thinking to use the same git server for backups, snapshots, configuration tracking, etc.  
 
-Consider some Christoph's comments around open build service for package construction as an alternative or in addition to.  <a href="http://openbuildservice.org">http://openbuildservice.org</a>, <a href="https://build.opensuse.org">https://build.opensuse.org</a> (SUSE's public/open instance)
+Consider some Christoph's comments around open build service for package construction as an alternative or in addition to.  <http://openbuildservice.org>, <https://build.opensuse.org> (SUSE's public/open instance)
 
 
 

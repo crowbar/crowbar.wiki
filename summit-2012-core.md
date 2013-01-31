@@ -1,4 +1,4 @@
-Video: <a href="http://youtu.be/9OEAFvczCGo">http://youtu.be/9OEAFvczCGo</a>
+Video: <http://youtu.be/9OEAFvczCGo>
 
 # Crowbar 2 Core Technologies
 
@@ -18,7 +18,7 @@ Automation &amp; testing – we want more!
 Open development – we will continue to do check-ins, commits and pull-requests as our normal process.
 
 ## Legals
-If you want to be a contributor, please complete the company or individual agreements.  See <a href="https://github.com/dellcloudedge/crowbar/wiki/License">https://github.com/dellcloudedge/crowbar/wiki/License</a>
+If you want to be a contributor, please complete the company or individual agreements.  See <https://github.com/dellcloudedge/crowbar/wiki/License>
 
 ## Technical Background
 
@@ -38,7 +38,7 @@ Moderize the code base - includes user management
 Allows documentation (in markdown) to be kept w/ the barclamps and merged into a master document dynamically.
 
 ### Barclamp SDK
-Makes it easier to create new barclamps.  Works with <a href="http://crowbar.sync.in/crowbar2-attributeconfig">http://crowbar.sync.in/crowbar2-attributeconfig</a> feature
+Makes it easier to create new barclamps.  Works with <http://crowbar.sync.in/crowbar2-attributeconfig> feature
 
 ### Big Disk Support (UEFI)
 Enable Sledgehammer booting and configuration of disks &gt; 2Tb

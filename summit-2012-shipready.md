@@ -18,7 +18,7 @@ These can flow into Dell's and SUSE's internal code systems and repeat as needed
 
 Open Items:
 
-TODO ITEMS: (now covered in <a href="https://trello.com/board/crowbar-2-0/50809fb54fa7ad9c1a000f4d">https://trello.com/board/crowbar-2-0/50809fb54fa7ad9c1a000f4d</a> )
+TODO ITEMS: (now covered in <https://trello.com/board/crowbar-2-0/50809fb54fa7ad9c1a000f4d> )
 
 0. Create new github account for "parent" repos
   - DellCloudEdge and SUSECloud become conceptual children of new thing
@@ -36,7 +36,7 @@ TODO ITEMS: (now covered in <a href="https://trello.com/board/crowbar-2-0/50809f
 4. Create Public Jenkins for public/virtual testing
   - Will create public jenkins
 5. GitHub watching script to drive differential builds to generate ISO/packages for use by follow-on jenkins jobs
-  - SUSE has some but they need tweaks for multi-pull-request sets (<a href="https://github.com/b4mboo/pullermann)">https://github.com/b4mboo/pullermann)</a>
+  - SUSE has some but they need tweaks for multi-pull-request sets (<https://github.com/b4mboo/pullermann)>
 6. Jenkins jobs to smoke test those outputs results are stored onto the pull requests
   - Example Jenkins to update github with status of results - (Dell - Victor)
 7. Create Community Trello Board (SUSE)
@@ -63,7 +63,7 @@ HP   - Developer Documentation updated
 LP   - UEFI boot capability (new, but required for available hardware)
 LP  - Chef not required for installation (Chef barclamp?)
 
-HP  - Clean up all the FHS violations (<a href="https://github.com/dellcloudedge/crowbar/issues/833)">https://github.com/dellcloudedge/crowbar/issues/833)</a>
+HP  - Clean up all the FHS violations (<https://github.com/dellcloudedge/crowbar/issues/833)>
 LP   - fix partitioning issues (/ and /var must be separate - others?  Scott thinks there is a standard to look at)  
 
 HP   - Tempest barclamp included (in Betty)

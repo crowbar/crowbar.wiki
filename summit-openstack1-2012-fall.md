@@ -1,13 +1,13 @@
 # Crowbar Design Meeting at OpenStack Summit
 
-OpenStack Schedule: <a href="https://docs.google.com/spreadsheet/ccc?key=0AmUn0hzC1InKdEtNWVpRckt4R0Z0Q0Z3SUc1cUtDQXc#gid=2">https://docs.google.com/spreadsheet/ccc?key=0AmUn0hzC1InKdEtNWVpRckt4R0Z0Q0Z3SUc1cUtDQXc#gid=2</a>
+OpenStack Schedule: <https://docs.google.com/spreadsheet/ccc?key=0AmUn0hzC1InKdEtNWVpRckt4R0Z0Q0Z3SUc1cUtDQXc#gid=2>
 
 Objective: Include people who are not normally on these calls!
 
 _Want to avoid using an evening or off-site space_
 
 MEETING TIMES (two slots to cover material)
-* Wed 2:40 - design topics <a href="http://crowbar.sync.in/openstackminiconf">http://crowbar.sync.in/openstackminiconf</a>
+* Wed 2:40 - design topics <http://crowbar.sync.in/openstackminiconf>
 
 * Thur 1:30 - process topics
 

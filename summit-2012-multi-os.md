@@ -1,7 +1,7 @@
-# Parent Topic: <a href="http://crowbar.sync.in/crowbar2">http://crowbar.sync.in/crowbar2</a>
+# Parent Topic: <http://crowbar.sync.in/crowbar2>
 editors: please use markdown!
 
-Video: <a href="http://youtu.be/xL-2eefqH8s">http://youtu.be/xL-2eefqH8s</a>
+Video: <http://youtu.be/xL-2eefqH8s>
 
 ## Heterogeneous Operating Systems 
 Allows a single site to have multiple operating systems. This is important for OS versions, mixing OS platforms, and new markets (XenServer / VMware / Windows)

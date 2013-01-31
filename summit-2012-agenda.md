@@ -64,7 +64,7 @@
    * delivery of Crowbar
       * big ISO is still needed for offline install, but proxy cache can be pre-populated
       * people want barclamps setup as packages
-      * FPM could scale to more distributions (<a href="https://github.com/jordansissel/fpm/)">https://github.com/jordansissel/fpm/)</a>
+      * FPM could scale to more distributions (<https://github.com/jordansissel/fpm/)>
       * we don't want a HUGE RPM - we need to have a barclamp RPM &amp; barclamp packages RPM (install or not)
       * RPM to populate the cache
     * SUSE has packaged crowbar along repo lines, e.g. there is a crowbar package and crowbar-barclamp-* packages
@@ -72,7 +72,7 @@
 ## Heterogeneous OS
     * this needs to be for "non-Crowbar" OS like Solaris, ESXi, Windows, Switches...
     * Opscode has a new tool in development called metarepo that supports apt and yum and builds versioned repos based on mirrors or files and tracks changes over time
-          <a href="https://github.com/adamhjk/metarepo">https://github.com/adamhjk/metarepo</a>
+          <https://github.com/adamhjk/metarepo>
     * how  do we make baremetal as similar to cloud as possible
     * why not use Cobbler - does not use autodiscovery, does not using everything
     * why Razor (GPL) - wanted provisioning to be more decoupled than Crowbar
@@ -86,9 +86,9 @@
        * user can define burn in tests and other things
        * node gets commissions and shuts off
     * Dreamhost is using Nephology (BSD) - is a flat bare metal provisioning system.  many-to-many.  very decoupled from everything, not monolithic
-        * <a href="https://github.com/edolnx/nephology-server-perl">https://github.com/edolnx/nephology-server-perl</a>
-        * <a href="https://github.com/edolnx/nephology-client">https://github.com/edolnx/nephology-client</a>
-        * <a href="https://github.com/puppetlabs/razor">https://github.com/puppetlabs/razor</a>
+        * <https://github.com/edolnx/nephology-server-perl>
+        * <https://github.com/edolnx/nephology-client>
+        * <https://github.com/puppetlabs/razor>
         * boots into an iPXE image that sends information
         * configuraiton comes from provisioning server
         * matches DMI information that's needed
@@ -185,7 +185,7 @@
 * Process 
    * Dev Tool issues that prevent working in the Suse org.  This is a very important issue for SUSE and will certainly be an inhibitor for other orgs joining the project too.
      - dev tool pollutes git history with excessive merges
-     - needs to support team-based development.  Tim Serong started a thread about this that seems to have died <a href="http://lists.us.dell.com/pipermail/crowbar/2012-April/001096.html">http://lists.us.dell.com/pipermail/crowbar/2012-April/001096.html</a>
+     - needs to support team-based development.  Tim Serong started a thread about this that seems to have died <http://lists.us.dell.com/pipermail/crowbar/2012-April/001096.html>
    * built in-testing/CI
    * github &amp; issue tracker
      - with mailing lists alone, issues cannot be tracked properly, e.g. which issues are resolved, with are still outstanding, who is working on the issues, etc.

@@ -1,12 +1,12 @@
 <b>New information will be added at the top.  The master page for this information is </b><a href="https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0"><b>https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0</b></a>
 
-Current Sprint: <a href="http://crowbar.sync.in/sprint1004">http://crowbar.sync.in/sprint1004</a>
+Current Sprint: <http://crowbar.sync.in/sprint1004>
 
 ## Call in information
     * Monday 7/16 at 10am CDT: Pre-briefing for Crowbar 2.0
-    * Session recording: <a href="http://youtu.be/9OEAFvczCGo">http://youtu.be/9OEAFvczCGo</a>
+    * Session recording: <http://youtu.be/9OEAFvczCGo>
 
-The Design Summit on 7/20 notes are posted <a href="http://crowbar.sync.in/crowbar2-summit">http://crowbar.sync.in/crowbar2-summit</a>
+The Design Summit on 7/20 notes are posted <http://crowbar.sync.in/crowbar2-summit>
 
 ## Topics being Covered
 
@@ -17,17 +17,17 @@ The Design Summit on 7/20 notes are posted <a href="http://crowbar.sync.in/crowb
    * Expected Audiences &amp; Goals        
    * Brief Format
    * Refactor / Design Objectives
-   * Legals <a href="https://github.com/dellcloudedge/crowbar/wiki/license">https://github.com/dellcloudedge/crowbar/wiki/license</a>
-   * Technical Background - <a href="http://crowbar.sync.in/crowbar2-core">http://crowbar.sync.in/crowbar2-core</a>
+   * Legals <https://github.com/dellcloudedge/crowbar/wiki/license>
+   * Technical Background - <http://crowbar.sync.in/crowbar2-core>
 * Presentation Topics
-   * Network Models (20 min) - <a href="http://crowbar.sync.in/crowbar2-network">http://crowbar.sync.in/crowbar2-network</a>
-   * Online Mode (20 min) - <a href="http://crowbar.sync.in/crowbar2-online">http://crowbar.sync.in/crowbar2-online</a>
-   * Pull From Source (20 min)  - <a href="http://crowbar.sync.in/crowbar2-pullsource">http://crowbar.sync.in/crowbar2-pullsource</a>       
-   * Heterogeneous Operating Systems (20 min) - <a href="http://crowbar.sync.in/crowbar2-multi-os">http://crowbar.sync.in/crowbar2-multi-os</a>
-   * Attribute Driven Recipes (20 min) - <a href="http://crowbar.sync.in/crowbar2-attributeconfig">http://crowbar.sync.in/crowbar2-attributeconfig</a>
+   * Network Models (20 min) - <http://crowbar.sync.in/crowbar2-network>
+   * Online Mode (20 min) - <http://crowbar.sync.in/crowbar2-online>
+   * Pull From Source (20 min)  - <http://crowbar.sync.in/crowbar2-pullsource>       
+   * Heterogeneous Operating Systems (20 min) - <http://crowbar.sync.in/crowbar2-multi-os>
+   * Attribute Driven Recipes (20 min) - <http://crowbar.sync.in/crowbar2-attributeconfig>
 * Closing (5 min)
 
-## Design objectives (from <a href="http://wp.me/pF6d2-sZ)">http://wp.me/pF6d2-sZ)</a>
+## Design objectives (from <http://wp.me/pF6d2-sZ)>
 
 Our technical objective for Crowbar 2.0 is to simplify and streamline development efforts as the development and user community grows. We are seeking to:
 
