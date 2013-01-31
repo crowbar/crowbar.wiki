@@ -1,6 +1,7 @@
 ## Overview
 
-* [[Getting-Started-(Newbie-Guide)]] (needs work)
+* [[Getting-Started-(Newbie-Guide)]] (sorry, this needs a LOT of work)
+* [[Architecture]]
 * [[Glossary]]
 * [[Build-Crowbar.ISO]] or developer [[Dev-tool-build]]
 
