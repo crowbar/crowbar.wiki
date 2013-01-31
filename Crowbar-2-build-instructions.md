@@ -13,7 +13,7 @@ Note: We are working on branch `release/development/master`
    1. verify: `rvm list` and `gem list`
    1. if rails is not in the gem list, `gem install rails`
 1. get the code
-   1. `git clone https://github.com/dellcloudedge/barclamp-crowbar.git`
+   1. `git clone https://github.com/crowbar/barclamp-crowbar.git`
    1. `mkdir /opt/dell`
    1. `mv barclamp-crowbar /opt/dell`
    1. `cd /opt/dell/barclamp-crowbar`

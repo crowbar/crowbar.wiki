@@ -1,6 +1,6 @@
 For all, see [[Barclamp List]]
 
-Content moving to https://github.com/dellcloudedge/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide .  Please make edits there!
+Content moving to https://github.com/crowbar/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide .  Please make edits there!
 
 **Overview**
 

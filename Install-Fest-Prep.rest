@@ -23,7 +23,7 @@ Videos:
 * OpenStack Knife Chef by Matt Ray http://youtu.be/SX3rnN7HEE4
 * Wrap Up http://youtu.be/hdKBD2ZjmUo
 
-* setting up environment to build using DevTool: https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build
+* setting up environment to build using DevTool: https://github.com/crowbar/crowbar/wiki/Dev-tool-build
 
 Note: Skype history at end of page...
 
@@ -48,7 +48,7 @@ We will have sessions at the top of every hour (recorded and posted).  The sessi
 ------------
 Stuff To Do
 ------------
-There is a collection of open items on [[this page|https://github.com/dellcloudedge/crowbar/wiki/Hack-Coordination ]]. Feel free to add your ideas and update status for stuff you're working on! 
+There is a collection of open items on [[this page|https://github.com/crowbar/crowbar/wiki/Hack-Coordination ]]. Feel free to add your ideas and update status for stuff you're working on! 
 
 We're actively working on the key components (keystone, nova and Horizon) - and will update the status as the github branch comes together.
 
@@ -181,7 +181,7 @@ Linux bridge plugin http://wiki.openstack.org/Quantum-Linux-Bridge-Plugin  and t
 +++++
 Crowbar
 +++++
-Crowbar Wiki / Github https://github.com/dellcloudedge/crowbar/wiki/
+Crowbar Wiki / Github https://github.com/crowbar/crowbar/wiki/
 
 Built Install ISO's http://crowbar.zehicle.com/
 
@@ -210,9 +210,9 @@ _Bleh, formatting on this stinks (it's ok in raw view).  Can someone clean it up
 
 This ISO does NOT include the OpenStack barclamps, those need to be downloaded (also on the above site) and imported (Utils…Import) as a second step!  We exposed the Import feature early so that we could use it for deploy day.  We are expecting to be updating the barclamps multiple times but want to spare you the full ISO download if just one barclamp changes.
 
-If you’d rather build the ISO then we have a developer focused build process documented: https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build.  We’re working on the “release/essex-hack/openstack-os-build'” branch tomorrow.
+If you’d rather build the ISO then we have a developer focused build process documented: https://github.com/crowbar/crowbar/wiki/Dev-tool-build.  We’re working on the “release/essex-hack/openstack-os-build'” branch tomorrow.
 
-Please see the https://github.com/dellcloudedge/crowbar/wiki/Install-Fest-Prep for event logistics.  We’re trying coordinate check-points and training sessions at the top of the hour so you can come and go as needed.  
+Please see the https://github.com/crowbar/crowbar/wiki/Install-Fest-Prep for event logistics.  We’re trying coordinate check-points and training sessions at the top of the hour so you can come and go as needed.  
 
 Rob
 
@@ -234,7 +234,7 @@ PS: As a deploy day bonus, I’ve got a t-shirt design http://www.zazzle.com/cro
 [12:43:31 AM] Greg Althaus: good night.
 [7:21:36 AM] Rob Hirschfeld: All - we'll be starting to setup all the comms channels in just under 2 hours
 [7:21:46 AM] Rob Hirschfeld: any suggestions for a Hashtag?
-[7:39:06 AM] Greg Althaus: Added an Issues section to https://github.com/dellcloudedge/crowbar/wiki/Hack-Coordination.  Lets put problems and workarounds there for people to get around problems.
+[7:39:06 AM] Greg Althaus: Added an Issues section to https://github.com/crowbar/crowbar/wiki/Hack-Coordination.  Lets put problems and workarounds there for people to get around problems.
 [7:44:03 AM] *** Rob Hirschfeld added Pedro Navarro Pérez ***
 [7:44:49 AM] *** Rob Hirschfeld added shohel ***
 [7:44:52 AM] *** Rob Hirschfeld added Judd Maltin ***
@@ -284,7 +284,7 @@ PS: As a deploy day bonus, I’ve got a t-shirt design http://www.zazzle.com/cro
 [9:33:55 AM] Michael Myers: Not hung…alt-f1.
 [9:34:25 AM] Greg Althaus: [7:39 AM] Greg Althaus: 
 
-<<< Added an Issues section to https://github.com/dellcloudedge/crowbar/wiki/Hack-Coordination.
+<<< Added an Issues section to https://github.com/crowbar/crowbar/wiki/Hack-Coordination.
 [9:34:29 AM] Michael Myers: For some reason, it's changing the startup init, but the other VTs work.
 [9:34:48 AM] Michael Myers: startup getty, that is.
 [9:34:53 AM] Christofer deHahn: greg, yes it does. I consider myself a network expert, and this system has cost me a few hairs. 8^)
@@ -295,10 +295,10 @@ PS: As a deploy day bonus, I’ve got a t-shirt design http://www.zazzle.com/cro
 [9:37:41 AM] Mark Christenson: alt-F1 worked .. thanks
 [9:37:45 AM] Christofer deHahn: I'm sure most of my issues are due to a lack of understanding of the system and I don't have the prototypical deployment scenario, i.e. lots of Dell nodes available.
 [9:40:04 AM] Pedro Navarro Pérez: It's really a pity because, here in Europe we have no time to hack
-[9:40:07 AM] Greg Althaus: Chris, we try to comprehend that.  If you haven't looked at it, look here: https://github.com/dellcloudedge/crowbar/wiki/Network--barclamp
+[9:40:07 AM] Greg Althaus: Chris, we try to comprehend that.  If you haven't looked at it, look here: https://github.com/crowbar/crowbar/wiki/Network--barclamp
 [9:40:17 AM] Bryan Taylor: ah here we are
 [9:40:20 AM] Bryan Taylor: hey all
-[9:40:33 AM] Greg Althaus: https://github.com/dellcloudedge/crowbar/wiki/Editing-the-network-json
+[9:40:33 AM] Greg Althaus: https://github.com/crowbar/crowbar/wiki/Editing-the-network-json
 [9:40:39 AM] Greg Althaus: hey
 [9:40:48 AM] Michael Myers: Not sure what's going on underneath, but all of the VTs are up, just not showing on the boot one (tty7 on here?) Can switch among them, though. I'll look, but no guarantees - Ubuntu does things differently, and I'm also going to be doing other paying work, heh.
 [9:41:55 AM] Greg Althaus: Mike, I doc'ed it on the wiki as a note.  Don't spend too much time on it.
@@ -421,7 +421,7 @@ PS: As a deploy day bonus, I’ve got a t-shirt design http://www.zazzle.com/cro
 [10:35:36 AM] Keith Hudgins: mainly here to assist as needed
 [10:35:58 AM] Andrew Weiss: From Boston, attending Purdue University....conducting academic research initiative using OpenStack...here simply to gain additional insight
 [10:36:10 AM] Yapeng Wu: Canada, try to get crowbar setup on xen cloud platform
-[10:36:27 AM] Haselwanter Edmund: bmeshjason did you try https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs?
+[10:36:27 AM] Haselwanter Edmund: bmeshjason did you try https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs?
 [10:36:34 AM] Randy Perryman: Nashua, NH @ Burlington today,  Crowbar/Openstack Dell Team
 [10:37:40 AM] Greg Althaus: Yapeng, nice!
 [10:37:45 AM] bmeshjason: Haselwanter: going to try that in a few min
@@ -537,7 +537,7 @@ To participate in the Audio call  US call in: 866-335-5847  ID # 7016850829#
 [11:38:22 AM] Greg Althaus: yes
 [11:38:30 AM] Christofer deHahn: I am going to have to put a monitor on this system. I cannot get past these EDID issues.
 [11:45:39 AM] *** Andi added primeministerp ***
-[11:52:30 AM] Michael Myers: https://github.com/dellcloudedge/crowbar/wiki/Editing-the-network-json for that network setup for those that missed it the first time around.
+[11:52:30 AM] Michael Myers: https://github.com/crowbar/crowbar/wiki/Editing-the-network-json for that network setup for those that missed it the first time around.
 [11:54:21 AM] Greg Althaus: we may have dropped.
 [11:54:24 AM] Greg Althaus: we are back
 [11:58:06 AM] Michael Myers: Looks like the path may now be /opt/dell/barclamps/network/chef/data_bags/crowbar/bc-template-network.json , though.
@@ -548,10 +548,10 @@ To participate in the Audio call  US call in: 866-335-5847  ID # 7016850829#
 [12:18:49 PM] Lee Thompson: (I'm trying to catch up)
 [12:19:39 PM] Greg Althaus: [10:36 AM] Haselwanter Edmund: 
 
-<<< https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs
+<<< https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs
 [12:19:50 PM] Greg Althaus: [Wednesday, March 07, 2012 11:57 PM] Rob Hirschfeld: 
 
-<<< https://github.com/dellcloudedge/crowbar/wiki/Install-Fest-Prep
+<<< https://github.com/crowbar/crowbar/wiki/Install-Fest-Prep
 [12:20:52 PM] Lee Thompson: thanks Greg
 [12:48:31 PM] Victor Lowther: Just pushed a fix to the Nova barclamp to have it use nova-rootwrap in Essex.
 [12:49:18 PM] bmeshjason: i can't seem to get these directions for virtualbox working
@@ -677,7 +677,7 @@ Installing barclamp nova from /opt/dell/barclamps/nova
 [1:32:49 PM] bmeshjason: i see my error
 [1:33:08 PM] bmeshjason: fixing the mysql import
 [1:33:12 PM] Christofer deHahn: /var/log/barclamps/glance.log says "Cannot find a cookbook names keystone"
-[1:33:14 PM] Greg Althaus: Neil, https://github.com/dellcloudedge/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs? may help
+[1:33:14 PM] Greg Althaus: Neil, https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs? may help
 [1:33:18 PM] Rob Hirschfeld: do people want me to talk about dev tool?
 [1:33:27 PM] Greg Althaus: import keystone first.
 [1:33:29 PM] Neil Jubinville: yeah I am there...

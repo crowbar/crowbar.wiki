@@ -13,8 +13,8 @@ Contributor licenses protect you and the project!  They are designed to ensure t
 We will accept small pushes and bug fixes without a CLA; however, we ask that you sign a Contributor License Agreement (CLA) if you plan to make regular or substantial code contributions.  The CLA is based upon the Apache 2 CLA.
 
 CLAs:
-   * Individual: https://github.com/dellcloudedge/crowbar/blob/master/license/Corporate%20Contributor%20License%20Agreement.pdf
-   * Corporate: https://github.com/dellcloudedge/crowbar/blob/master/license/Individual%20License%20Agreement.pdf
+   * Individual: https://github.com/crowbar/crowbar/blob/master/license/Corporate%20Contributor%20License%20Agreement.pdf
+   * Corporate: https://github.com/crowbar/crowbar/blob/master/license/Individual%20License%20Agreement.pdf
 
 # Guidelines for Pull Requests
 

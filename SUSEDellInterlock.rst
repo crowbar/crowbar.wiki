@@ -41,7 +41,7 @@ H       H      UI/Integration Tests         We need to make sure to have integra
 
 H       H      Use SUSE "SQL Barclamp"      SUSE has enabled Postgresql as part of their SQL Barclamp. This should be consolidated and brought into CB20 common.
 
-L       H      FHS compliancy               We should clean up all the FHS violations (https://github.com/dellcloudedge/crowbar/issues/833) in order to be more compliant with generally accepted standards. This will be critical for repo inclusion across the board.
+L       H      FHS compliancy               We should clean up all the FHS violations (https://github.com/crowbar/crowbar/issues/833) in order to be more compliant with generally accepted standards. This will be critical for repo inclusion across the board.
 
 L       H      API Tests                    Automated tests of all exposed APIs should be done. Metrics should be generated to show 100% coverage.
 

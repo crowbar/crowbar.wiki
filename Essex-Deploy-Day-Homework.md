@@ -53,13 +53,13 @@ any downloads, and we will have iso's ready to go on the day of the event.
 Experts who intent to hack on crowbar should set up a crowbar build environment before 
 deploy day, since it takes takes time do download everything, and do the initial build.
 
-   * Start with the Crowbar wiki https://github.com/dellcloudedge/crowbar/wiki
+   * Start with the Crowbar wiki https://github.com/crowbar/crowbar/wiki
    * Setup a Crowbar environment
    
       * On a Linux environment The easiest way to get up and running with Crowbar is to [set up a test
-     environment](https://github.com/dellcloudedge/crowbar/blob/master/test_framework/README.testing)
+     environment](https://github.com/crowbar/crowbar/blob/master/test_framework/README.testing)
       
       * On a windows/OSX environment, you can use [[Virtual Box|Running Crowbar in VirtualBox VMs]]
-   * Follow the [build directions](https://github.com/dellcloudedge/crowbar/wiki/Build-Crowbar.ISO) and [video](http://youtu.be/fWtEk1rPnHY)
+   * Follow the [build directions](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO) and [video](http://youtu.be/fWtEk1rPnHY)
    * Install OpenStack using the ISO that you built!
    * Learn how to [change and commit Crowbar code](http://youtu.be/T31tQbKhLL8)

@@ -89,12 +89,12 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
   <td> 9/6 </td><td> [[http://bit.ly/cb-sprint0906]] </td>
   <td> [[http://youtu.be/XCBRZwKeBTI]] </td>
   <td> [[http://youtu.be/KcljrDZCg2U]] (poor audio) </td>
-  <td> [[https://github.com/dellcloudedge/crowbar/wiki/Dev-tool-build]] </td></tr>
+  <td> [[https://github.com/crowbar/crowbar/wiki/Dev-tool-build]] </td></tr>
 <tr>
   <td> 8/30 </td><td> [[http://bit.ly/cb-sprint0830]] </td>
   <td> [[http://youtu.be/fNVS6sXpF6k]]</td>
   <td> [[http://youtu.be/3g-OJFRtD3M]] </td>
-  <td> [[https://github.com/dellcloudedge/crowbar/wiki/license]] </td></tr>
+  <td> [[https://github.com/crowbar/crowbar/wiki/license]] </td></tr>
 <tr><td> 8/23 </td><td> [[http://bit.ly/cb-sprint0823]] </td>
   <td> [[http://youtu.be/fD58583D5no]] </td><td> [[http://youtu.be/0rJuWBe9HfI]] </td><td> [[http://crowbar.sync.in/8]], [[http://crowbar.sync.in/crowbar2API]] </td></tr>
 <tr><td> 8/16 </td><td> [[http://bit.ly/cb-sprint0816]] </td><td> [[http://youtu.be/r-AzpnKD22Q]] </td><td> not recorded </td><td> - </td></tr>

@@ -18,7 +18,7 @@ Automation &amp; testing – we want more!
 Open development – we will continue to do check-ins, commits and pull-requests as our normal process.
 
 ## Legals
-If you want to be a contributor, please complete the company or individual agreements.  See <https://github.com/dellcloudedge/crowbar/wiki/License>
+If you want to be a contributor, please complete the company or individual agreements.  See <https://github.com/crowbar/crowbar/wiki/License>
 
 ## Technical Background
 

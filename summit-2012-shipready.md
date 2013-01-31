@@ -63,7 +63,7 @@ HP   - Developer Documentation updated
 LP   - UEFI boot capability (new, but required for available hardware)
 LP  - Chef not required for installation (Chef barclamp?)
 
-HP  - Clean up all the FHS violations (<https://github.com/dellcloudedge/crowbar/issues/833)>
+HP  - Clean up all the FHS violations (<https://github.com/crowbar/crowbar/issues/833)>
 LP   - fix partitioning issues (/ and /var must be separate - others?  Scott thinks there is a standard to look at)  
 
 HP   - Tempest barclamp included (in Betty)

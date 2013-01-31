@@ -8,4 +8,4 @@ Consult */var/logs* on the Admin server for error logs that may help identify yo
 For help from the community, sign up for the [[Crowbar-Listserv-(crowbar@lists.us.dell.com)]].  We can often resolve your problems quickly using the members of the list.
 
 ## Filing Defects
-If you would like to open a defect against Crowbar, please use the project GitHub Issues tracker ( https://github.com/dellcloudedge/crowbar/issues).  Please do not open issues against individual barclamps, we are currently consolidating defects against the parent Crowbar project.  This may change in the future. 
+If you would like to open a defect against Crowbar, please use the project GitHub Issues tracker ( https://github.com/crowbar/crowbar/issues).  Please do not open issues against individual barclamps, we are currently consolidating defects against the parent Crowbar project.  This may change in the future. 

@@ -4,7 +4,7 @@ Changes effective 9/14/2012: *Applies to Crowbar 1.5+ & Crowbar 2.x Deployment*
 
 The Crowbar Dev Tool is a git overlay that helps manage Crowbar releases, barclamp integration, and gated checkins to the Crowbar source base.
 
-This page documents how to use the dev tool to build the Crowbar ISO.  For more detailed documentation specifically on how to use the tool for regular development, see [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the main crowbar git repository.
+This page documents how to use the dev tool to build the Crowbar ISO.  For more detailed documentation specifically on how to use the tool for regular development, see [README.dev-and-workflow](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) in the main crowbar git repository.
 
 If you are planning to write code for Crowbar core or develop a barclamp, we highly recommend you follow the following steps to create your build server.  If you are NOT planning to edit Crowbar then include the `--no-github` flag or follow the read-only [[Build-Crowbar.ISO]] instructions.
 
@@ -90,7 +90,7 @@ See [[Packaging-Barclamps]] about building individual barclamps.
 
 ### Coding Steps
 
-We recommend you consult the ./dev command line help, and also [README.dev-and-workflow](https://github.com/dellcloudedge/crowbar/blob/master/README.dev-and-workflow) in the crowbar repository.
+We recommend you consult the ./dev command line help, and also [README.dev-and-workflow](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) in the crowbar repository.
 
 1. ./dev backup
    1. makes a copy into your personal forks (if you did not have any, you do now!)

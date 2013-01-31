@@ -13,7 +13,7 @@ Agenda:
 ><li>2.0 ship readiness<ul><li><a href="http://crowbar.sync.in/ShipReady">http://crowbar.sync.in/ShipReady</a></li
 ><li><a href="http://crowbar.sync.in/sprint1011">http://crowbar.sync.in/sprint1011</a></li
 ><li>testing<ul><li><a href="http://crowbar.sync.in/sprint1004">http://crowbar.sync.in/sprint1004</a></li
-><li><a href="https://github.com/dellcloudedge/crowbar/wiki/Automated-Testing">https://github.com/dellcloudedge/crowbar/wiki/Automated-Testing</a></li></ul
+><li><a href="https://github.com/crowbar/crowbar/wiki/Automated-Testing">https://github.com/crowbar/crowbar/wiki/Automated-Testing</a></li></ul
 ></li
 ><li>move to SUSE's postgres barclamp</li></ul
 ></li

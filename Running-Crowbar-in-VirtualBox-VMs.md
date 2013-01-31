@@ -62,7 +62,7 @@ VBoxManage startvm crowbar_admin
 
 
 ## Install Crowbar
-Steps taken from https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar
+Steps taken from https://github.com/crowbar/crowbar/wiki/Install-crowbar
 
 1. Boot using the ISO or physical DVD and it will set up Ubuntu 10.10 and stage Crowbar for install
 1. Log in as `crowbar`/`crowbar` (Note: for v1 and pre 9/1/11 ISOs, the username/password is `openstack`/`openstack`)

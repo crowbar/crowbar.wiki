@@ -3,7 +3,7 @@ These notes summarise what is shown [in this video](http://www.youtube.com/watch
 
 ***Important**: do not run crowbar's installer until network changes are made.*
 
-0. [Install from crowbar iso](https://github.com/dellcloudedge/crowbar/wiki/Install-crowbar)
+0. [Install from crowbar iso](https://github.com/crowbar/crowbar/wiki/Install-crowbar)
 0. Once installed and booted, login as crowbar:crowbar
 0. `sudo -i`
 0. `cd /opt/dell/barclamps/network/chef/data_bags/crowbar`

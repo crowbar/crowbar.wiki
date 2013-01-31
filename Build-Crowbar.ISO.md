@@ -2,7 +2,7 @@
 
 If you are planning to be **CROWBAR DEVELOPER**, please follow the [[Dev Tool Build]] instructions! It will allow you to build Crowbar and also submit pull requests if you find issues, develop code or contribute to documentation.  It requires that you have a GitHub account.
 
-[[https://github.com/dellcloudedge/crowbar/blob/master/README.build]]
+[[https://github.com/crowbar/crowbar/blob/master/README.build]]
 
 ## Notes:
 
@@ -46,7 +46,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 1. if you have not yet built/downloaded the Sledgehammer discovery image, do that now...
    1. `./build_sledgehammer.sh` (the first time will require lots of downloads, be patient)
    1. note: Sledgehammer does not change very often
-1. `git checkout release/fred/openstack-os-build` to retrieve the [[code path][https://github.com/dellcloudedge/crowbar/branches]] you want to build where release/[release]/[flavor] 
+1. `git checkout release/fred/openstack-os-build` to retrieve the [[code path][https://github.com/crowbar/crowbar/branches]] you want to build where release/[release]/[flavor] 
 1. Pull in the barclamps
    1. `git submodule init`
    1. `git submodule update`

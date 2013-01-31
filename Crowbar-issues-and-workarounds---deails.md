@@ -27,14 +27,14 @@ To increase max field size (all on the admin node):
 
 Update the rabbitmq cookbook files in /opt/dell/chef/cookbooks/rabbitmq/providers/user.rb and /opt/dell/chef/cookbooks/rabbitmq/recipes/default.rb with the changes here:
 
- https://github.com/dellcloudedge/barclamp-crowbar/commit/ab9683f21c4a5addbfbe9ff89ab15fde625f88b7
+ https://github.com/crowbar/barclamp-crowbar/commit/ab9683f21c4a5addbfbe9ff89ab15fde625f88b7
 
 execute (as root):
   knife cookbook upload rabbitmq -o /opt/dell/chef/cookbooks/
 
 Update the nova cookbook in /opt/dell/chef/cookbooks/nova/recipes/rabbit.rb with the changes here:
 
-  https://github.com/dellcloudedge/barclamp-nova/commit/525ec99952679f3d39861be34485d1d90d6afc8d
+  https://github.com/crowbar/barclamp-nova/commit/525ec99952679f3d39861be34485d1d90d6afc8d
 
 execute (as root):
 

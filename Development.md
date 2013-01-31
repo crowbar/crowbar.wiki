@@ -16,7 +16,7 @@ Contact us before you spend too much time on a problem or a new feature:
 
 ### Documentation for developers
 
-* Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0)
+* Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](https://github.com/crowbar/crowbar/wiki/Crowbar-2.0)
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
 * [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build) *Good Stuff!* 

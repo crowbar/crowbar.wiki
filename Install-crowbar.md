@@ -1,4 +1,4 @@
-For more information, please consult the [[Crowbar Deployment Guide|https://github.com/dellcloudedge/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf]].
+For more information, please consult the [[Crowbar Deployment Guide|https://github.com/crowbar/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf]].
 
 If you wish to [[change the default IP address|Changingdefaultipaddress]] for crowbar [[see here first|Changingdefaultipaddress]].
 

@@ -1,4 +1,4 @@
-<b>New information will be added at the top.  The master page for this information is </b><a href="https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0"><b>https://github.com/dellcloudedge/crowbar/wiki/Crowbar-2.0</b></a>
+<b>New information will be added at the top.  The master page for this information is </b><a href="https://github.com/crowbar/crowbar/wiki/Crowbar-2.0"><b>https://github.com/crowbar/crowbar/wiki/Crowbar-2.0</b></a>
 
 Current Sprint: <http://crowbar.sync.in/sprint1004>
 
@@ -17,7 +17,7 @@ The Design Summit on 7/20 notes are posted <http://crowbar.sync.in/crowbar2-summ
    * Expected Audiences &amp; Goals        
    * Brief Format
    * Refactor / Design Objectives
-   * Legals <https://github.com/dellcloudedge/crowbar/wiki/license>
+   * Legals <https://github.com/crowbar/crowbar/wiki/license>
    * Technical Background - <http://crowbar.sync.in/crowbar2-core>
 * Presentation Topics
    * Network Models (20 min) - <http://crowbar.sync.in/crowbar2-network>
