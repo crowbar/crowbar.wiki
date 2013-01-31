@@ -10,7 +10,6 @@
     * [[November 01|sprint-2012-11-01]]
     * [[October 25|sprint-2012-10-25]]
     * [[October 11|sprint-2012-10-11]]
-    * [[October 06|sprint-2012-10-06]]
     * [[October 04|sprint-2012-10-04]]
     * [[September 27|sprint-2012-09-27]]
     * [[September 20|sprint-2012-09-20]]
