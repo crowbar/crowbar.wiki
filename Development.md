@@ -1,5 +1,3 @@
-## Development
-
 Crowbar is Open Source for a reason.  If you find a problem and have a fix, or want to propose a cool new feature, you are very welcome - read on.
 
 ### Developer community resources
