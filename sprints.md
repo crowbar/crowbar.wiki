@@ -6,6 +6,7 @@
     * [[January 03|sprint-2013-01-03]]
 * 2012
     * [[December 20|sprint-2012-12-20]]
+    * [[December 06|sprint-2012-12-06]]
     * [[November 18|sprint-2012-11-18]]
     * [[November 01|sprint-2012-11-01]]
     * [[October 25|sprint-2012-10-25]]
@@ -21,7 +22,6 @@
     * [[August 09|sprint-2012-08-09]]
     * [[August 02|sprint-2012-08-02]]
     * [[July 26|sprint-2012-07-26]]
-    * [[June 12|sprint-2012-06-12]]
     * [[March 01|sprint-2012-03-01]]
     * [[February 02|sprint-2012-02-02]]
     * [[January 19|sprint-2012-01-19]]
