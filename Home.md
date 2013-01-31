@@ -34,4 +34,4 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 ## License
 
-See [[license]] and [[Licenses-for-Components]] for details.
+See [[license]] and [[licenses for components]] for details.
