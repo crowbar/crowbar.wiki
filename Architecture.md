@@ -1,1 +1,1 @@
-![Crowbar architecture diagram](architecture.png)
+![Crowbar architecture diagram](architecture-diagram.png)
