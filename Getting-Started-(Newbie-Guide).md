@@ -1,7 +1,5 @@
 If you are new to Crowbar, please take a minute to add to this page as you discover things!
 
-Some background information is on http://robhirschfeld.com/crowbar
-
 If you're using Rob's already compiled ISO images - http://crowbar.zehicle.com/ then openstack[####].iso contains the OpenStack options.  crowbar[####].iso is only a base install of CrowBar.
 
 There are various sources of information on which order to install the OpenStack components.
