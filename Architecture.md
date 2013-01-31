@@ -1,0 +1,1 @@
+![Crowbar architecture diagram](architecture.png)
