@@ -30,7 +30,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 ## Documentation
 
 * [[User documentation]]
-* The [[development page]] contains documentation for developers.
+* The [[development]] page contains documentation for developers.
 
 ## License
 
