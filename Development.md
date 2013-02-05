@@ -28,5 +28,4 @@ Contact us before you spend too much time on a problem or a new feature:
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging Barclamps]]
 * [[Upgrade Notes]]
-* [[admin_deploy.sh]] Script to deploy ISOs on VirtualBox quickly.
-* [[admin_setup.sh]] 
+
