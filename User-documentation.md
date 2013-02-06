@@ -1,3 +1,5 @@
+*Please note:* We are painfully aware that user documentation needs updating, restructuring, and some gaps filling.  This work is planned and hopefully will happen soon (see the [[Trello|Development]] boards for more information on current sprint work and backlogs).
+
 ## Overview
 
 * [[Getting-Started-(Newbie-Guide)]] (sorry, this needs a LOT of work)
