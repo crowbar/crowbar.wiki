@@ -18,9 +18,9 @@ Contact us before you spend too much time on a problem or a new feature:
 
 * Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](https://github.com/crowbar/crowbar/wiki/Crowbar-2.0)
 * [[Crowbar Tree/Branch Structure]]
-* [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow) *Great guide!*
-* [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build) *Good Stuff!* 
-* [Building Crowbar for Deployment](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO) *Another Great Guide!*
+* [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow)
+* [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build)
+* [Building Crowbar for Deployment](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO)
 * [[Automated Testing]]
 * [[Continuous Integration]] (CI)
 * [[Coding style guidelines]]
