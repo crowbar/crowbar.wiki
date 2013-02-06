@@ -17,6 +17,7 @@ Contact us before you spend too much time on a problem or a new feature:
 ### Documentation for developers
 
 * Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](https://github.com/crowbar/crowbar/wiki/Crowbar-2.0)
+* [How to set up a development environment](https://github.com/crowbar/crowbar/blob/master/dev-setup/README.md)
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow)
 * [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build)
@@ -28,4 +29,3 @@ Contact us before you spend too much time on a problem or a new feature:
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging Barclamps]]
 * [[Upgrade Notes]]
-
