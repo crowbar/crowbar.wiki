@@ -1,6 +1,13 @@
 ## What is Crowbar?
 
-Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://dell.com/cloud) as an [OpenStack](http://OpenStack.org) installer, but has since evolved to be an open-source general purpose tool. It is a platform for server provisioning and deployment from bare metal, providing server discovery, firmware upgrades, and operating system installation using [PXE Boot](http://en.wikipedia.org/wiki/Preboot_Execution_Environment). It can also deploy applications on top of functioning operating systems with [Chef](http://www.opscode.com/chef/).
+Crowbar is a platform for server provisioning and deployment from bare metal.
+###Features
+* server discovery
+* firmware upgrades
+* operating system installation via [PXE Boot](http://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
+* application deployment via [Chef](http://www.opscode.com/chef/).
+
+Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://dell.com/cloud) as an [OpenStack](http://OpenStack.org) installer.
 
 We are working to make this wiki complete, please help us out by updating the content!
 
