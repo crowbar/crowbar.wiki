@@ -15,7 +15,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
  * For details on the meetings please see our [**Calendar**](http://bit.ly/crowbar-calendar)
 
 <table>
-<tr><th>Week</th><th>Note Page</th><th>Planning Recording</th><th>Design Recording</th><th>Other Resources</th></tr>
+<tr><th colspan=2>Week</th><th>Planning Recording</th><th>Design Recording</th></tr>
 
 <tr>
   <td colspan=2> [[31 Jan|Sprint-2013-01-31]] </td>
