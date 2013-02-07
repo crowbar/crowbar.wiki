@@ -20,46 +20,38 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 <tr>
   <td colspan=2> [[31 Jan|Sprint-2013-01-31]] </td>
   <td> [[http://youtu.be/mVl5NPaiStA]] (audio issues) </td>
-  <td> [[OBS + API|http://youtu.be/L-hGsBSCzKA]] [[Obj Model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]]  </td>
-  <td> </td></tr>
+  <td> [[OBS + API|http://youtu.be/L-hGsBSCzKA]] [[Obj Model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]]  </td></tr>
 <tr>
-  <td> 17 Jan </td><td> [[17 Jan|Sprint-2013-01-17]] </td>
+  <td colspan=2> [[17 Jan|Sprint-2013-01-17]] </td>
   <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
-  <td> [[http://youtu.be/Tf09cntmj40]] [[http://youtu.be/YeSaOcqOkAI]] </td>
-  <td>  </td></tr>
+  <td> [[http://youtu.be/Tf09cntmj40]] [[http://youtu.be/YeSaOcqOkAI]] </td></tr>
 <tr>
-  <td> 03 Jan </td><td> [[http://bit.ly/cb-sprint03Jan12]] </td>
+  <td  colspan=2> [[03 Jan|http://bit.ly/cb-sprint03Jan12]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
-  <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/t83pf8CFiFI]] </td>
-  <td> Catch-up on design </td></tr>
+  <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/t83pf8CFiFI]] </td></tr>
 <tr>
-  <td> 12/20 </td><td> [[http://bit.ly/cb-sprint1220]] </td>
+  <td  colspan=2> [[12/20|http://bit.ly/cb-sprint1220]] </td>
   <td> [[http://youtu.be/PAXW35e3ApM]] </td>
-  <td> scheduled for 1/9/13 </td>
-  <td> Most work done on Trello </td></tr>
+  <td> scheduled for 1/9/13 </td></tr>
 <tr>
-  <td> 12/06 </td><td> [[http://bit.ly/cb-sprint1206]] </td>
+  <td  colspan=2> [[12/06|http://bit.ly/cb-sprint1206]] </td>
   <td> not recorded </td>
-  <td> [[http://youtu.be/Fdi6xD15TDU]] </td>
-  <td> Most work done on Trello </td></tr>
+  <td> [[http://youtu.be/Fdi6xD15TDU]] </td></tr>
 <tr>
 <tr>
-  <td> 11/18 </td><td> [[http://bit.ly/cb-sprint1118]] </td>
-  <td> not recorded </td>
-  <td> no meeting </td>
-  <td> Excellent Notes </td></tr>
+  <td  colspan=2> [[11/18|http://bit.ly/cb-sprint1118]] </td>
+  <td> not recorded, Excellent Notes </td>
+  <td> no meeting </td></tr>
 <tr>
 <tr>
   <td> 11/01 </td><td> [[http://bit.ly/cb-sprint1011]] </td>
   <td> not recorded </td>
-  <td> - </td>
   <td> last short sprint </td></tr>
 <tr>
 <tr>
   <td> 10/25 </td><td> [[http://bit.ly/cb-sprint1025]] </td>
   <td> [[http://youtu.be/Qbm95BdP4cU]] </td>
-  <td> BDD Training </td>
-  <td> - </td></tr>
+  <td> BDD Training </td></tr>
 <tr>
   <td> 10/11 </td><td> [[http://bit.ly/cb-sprint1011]] </td>
   <td> [[http://youtu.be/Oh0zAj5Hjn8]] </td>
