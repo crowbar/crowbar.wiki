@@ -1,4 +1,4 @@
-Crowbar 2 is an evolution of the framework to enable both initial (ala Crowbar 1) and continuous deployment.  The changes outlined below provide the foundation for upgrades and orchestration of complex deployments.  Creating this type of dynamic infrastructure is a journey, this is our next step.
+Crowbar 2 is an evolution of the framework to enable both initial (&agrave; la Crowbar 1.x) and continuous deployment.  The changes outlined below provide the foundation for upgrades and orchestration of complex deployments.  Creating this type of dynamic infrastructure is a journey, this is our next step.
 
 ## Background 
 We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) an in-person design review (http://crowbar.sync.in/crowbar2-summit).  
@@ -12,7 +12,8 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 ## Design Meetings
 
- * For details on the meetings please see our [**Calendar**](http://bit.ly/crowbar-calendar)
+ * For details on the meetings please see the community calendar (details on the [[development]] page).
+ * These design meetings are orthogonal to the sprint planning meetings, for which notes and outcomes are also available (again, see the [[development]] page for more info).
 
 <table>
 <tr><th colspan=2>Week</th><th>Planning Recording</th><th>Design Recording</th></tr>
