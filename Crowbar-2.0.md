@@ -3,7 +3,7 @@ Crowbar 2 is an evolution of the framework to enable both initial (&agrave; la C
 ## Background 
 We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) an in-person design review (http://crowbar.sync.in/crowbar2-summit).  
 
-_new to Crowbar 2.0 work? Start at the Technical Background_
+_New to Crowbar 2.0 work? Start at the Technical Background_
 
 ## Want to participate?  
 1. Sign an individual or corporate collaborator [[license]].
@@ -107,14 +107,15 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 ### Design Review
 
-1. Intro (http://youtu.be/9OEAFvczCGo)
-   1. Technical Background - http://crowbar.sync.in/crowbar2-core
-1. Presentation Topics - http://crowbar.sync.in/crowbar2 
-   1. Network Models (http://youtu.be/eTSTLecNlGM) - http://crowbar.sync.in/crowbar2-network
-   1. Online Mode (http://youtu.be/U05apbOqq0k) - http://crowbar.sync.in/crowbar2-online
-   1. Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource       
-   1. Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
-   1. Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
+1.  Intro (http://youtu.be/9OEAFvczCGo)
+    1. Technical Background - http://crowbar.sync.in/crowbar2-core
+1.  Presentation Topics - http://crowbar.sync.in/crowbar2
+    1. Network Models (http://youtu.be/eTSTLecNlGM) - http://crowbar.sync.in/crowbar2-network
+    1. Online Mode (http://youtu.be/U05apbOqq0k) - http://crowbar.sync.in/crowbar2-online
+    1. Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource       
+    1. Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
+    1. Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
+1.  [The install process is currently being redesigned](http://crowbar.sync.in/install-design) too.
 
 ### Refactoring Objectives (from http://wp.me/pF6d2-sZ)
 
