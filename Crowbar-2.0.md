@@ -20,7 +20,7 @@ _new to Crowbar 2.0 work? Start at the Technical Background_
 
 <tr>
   <td colspan=2> [[31 Jan|Sprint-2013-01-31]] </td>
-  <td> [[http://youtu.be/mVl5NPaiStA]] (audio issues) </td>
+  <td> [[Planning (audio issues)|http://youtu.be/mVl5NPaiStA]] [[Backlog Review|http://youtu.be/ucw-6ULFGac]] </td>
   <td> [[OBS + API|http://youtu.be/L-hGsBSCzKA]] [[Obj Model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]]  </td></tr>
 <tr>
   <td colspan=2> [[17 Jan|Sprint-2013-01-17]] </td>
