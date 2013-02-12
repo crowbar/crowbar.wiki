@@ -31,7 +31,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 ## Preparation
 1. if not super user then `su -` (sometimes `sudo su -`)
 1. `apt-get update` (replace apt-get with your distro's package manager)
-1. `apt-get install curl git build-essential debootstrap mkisofs binutils rpm ruby rubygems curl ruby-devel` (replace apt-get with your distro's package manager)
+1. `apt-get install curl git build-essential debootstrap mkisofs binutils rpm ruby rubygems ruby-dev` (replace apt-get with your distro's package manager)
 1. `gem install json`
 1. `mkdir -p ~/.crowbar-build-cache/iso`
 1. `curl -o ~/.crowbar-build-cache/iso/CentOS-6.2-x86_64-bin-DVD1.iso http://ucmirror.canterbury.ac.nz/linux/CentOS/6.2/isos/x86_64/CentOS-6.2-x86_64-bin-DVD1.iso` (look for your closest mirror because it will make a huge difference!)
@@ -41,7 +41,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 
 ## Build Crowbar (first build takes a while because components must be cached)
 1. if not super user then `su -` (sometimes `sudo su -`)
-1. `git clone git://github.com/dellcloudedge/crowbar.git`
+1. `git clone http://github.com/crowbar/crowbar.git`.
 1. `cd ~/crowbar`
 1. if you have not yet built/downloaded the Sledgehammer discovery image, do that now...
    1. `./build_sledgehammer.sh` (the first time will require lots of downloads, be patient)
