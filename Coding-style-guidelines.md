@@ -1,14 +1,15 @@
-This document is a work in progress.  Its scope is limited to coding *style*, and so does not aim to cover general coding guidelines, e.g. procedural topics such as peer code review, [[automated|automated testing]] / manual testing, version control workflow etc.
+This document is a work in progress.  Its scope is limited to coding *style*.
+The original discussion was captured at [[http://crowbar.sync.in/sprint0906]].
 
-The original discussion was captured at: http://crowbar.sync.in/sprint0906
+Please see the [[development]] page for links to other guidelines.
 
 ## Motivation
 
 The current codebase is already fairly consistent in terms of coding style.  Therefore the goal of this document is not to create extra work through any significant policy changes, merely to solidify and explicitly document the style conventions already in use, to minimise any future confusion and provide guidelines for new developers.  
 
-## Guidelines
+## Coding style guidelines
 
-TODO - These are not written yet.
+TODO - these are not written yet.
 
 However, rather than reinvent the wheel, we're looking for already accepted community practice.
 Lots of prior art which could be used, e.g.
