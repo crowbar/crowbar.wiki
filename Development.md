@@ -6,9 +6,6 @@ Contact us before you spend too much time on a problem or a new feature.
 
 To contribute code, you may also need to sign an individual or corporate [[collaborator's license agreement|license]].
 
-## Meetings
-
-
 * [Mailing list](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * [[IRC channel]]
 * We have regular [[meetings|Meetings]], usually via conference calls and screen-sharing, but sometimes in person too.
