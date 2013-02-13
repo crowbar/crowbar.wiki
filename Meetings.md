@@ -4,7 +4,7 @@
 
 Crowbar is currently developed in two-week [sprints](http://en.wikipedia.org/wiki/Sprint_(scrum\)#Sprint), loosely following [Kanban](http://en.wikipedia.org/wiki/Kanban) methodology.
 
-Each sprint starts with a process-oriented review/planning meeting where we go through the [[Trello boards|Development]].  Mid-sprint we also hold design meetings, which are mostly orthogonal to the sprint planning meetings and primarily technical in nature.  We use [etherpads](http://en.wikipedia.org/wiki/Etherpad) hosted at crowbar.sync.in to collaboratively take notes in Markdown format during meetings.  These are later transferred to this wiki here for safe archival.
+Each sprint starts with a process-oriented review/planning meeting where we go through the [[Trello boards|Development]].  Mid-sprint we also hold design meetings, which are mostly orthogonal to the sprint planning meetings and primarily technical in nature.  We use [etherpads](http://en.wikipedia.org/wiki/Etherpad) hosted at crowbar.sync.in to collaboratively take notes in [Markdown format](daringfireball.net/projects/markdown/syntax) during meetings.  These are later transferred to this wiki here for safe archival.
 
 Sometimes we hold an extra meeting or two within the sprint if two hours is insufficient to cover everything.
 
