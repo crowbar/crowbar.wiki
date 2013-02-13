@@ -1,6 +1,7 @@
 ## What is Crowbar?
 
 Crowbar is a platform for server provisioning and deployment from bare metal.
+
 ###Features
 * server discovery
 * firmware upgrades
@@ -33,6 +34,7 @@ Crowbar is currently undergoing a refactoring effort on trunk. The stable branch
 
 * [Rob Hirschfeld's Builds](http://crowbar.zehicle.com)
 * [Torrents of Rob's Builds](http://crowbar.newgoliath.com/torrent/)
+* [The source code](https://github.com/crowbar) is of course available here on github
 
 ## Documentation
 
