@@ -60,7 +60,7 @@ The notes for both meetings within the sprint are usually combined into a single
 </tr>
 <tr>
   <td> 2012/11/18 </td>
-  <td> [[sprint 2012-11-18]]
+  <td> [[notes|sprint 2012-11-18]]
        ([[etherpad source|http://bit.ly/cb-sprint1118]]) </td>
   <td> not recorded</td>
   <td> no meeting </td>
