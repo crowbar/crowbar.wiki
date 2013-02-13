@@ -3,8 +3,6 @@
 ## Overview
 
 * [[Getting-Started-(Newbie-Guide)]] (sorry, this needs a LOT of work)
-* ( **new**, still work in progress ) [Getting Started guide](https://github.com/crowbar/crowbar/blob/master/doc/gettingstarted.md)
-* ( **new**, still work in progress ) [Deployment guide](https://github.com/crowbar/crowbar/blob/master/doc/deployguide.md)
 * [[Architecture]]
 * [[Glossary]]
 * [[Build-Crowbar.ISO]] or developer [[Dev-tool-build]]
@@ -17,7 +15,9 @@
 * [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
 * [Installing Crowbar]( https://github.com/crowbar/crowbar/wiki/Install-crowbar) (Just the very basics)
    * Installing and [[Running Crowbar in VirtualBox VMs]] 
-   * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs ) 
+   * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs )
+* ( **new**, still work in progress ) [Getting Started guide](https://github.com/crowbar/crowbar/blob/master/doc/gettingstarted.md)
+* ( **new**, still work in progress ) [Deployment guide](https://github.com/crowbar/crowbar/blob/master/doc/deployguide.md)
 * [[Videos]] (LOTS of great material here!)
 
 ## Crowbar's barclamps
