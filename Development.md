@@ -11,7 +11,7 @@ Contact us before you spend too much time on a problem or a new feature:
     * [current sprint](https://trello.com/b/kuwlYdEN)
     * [backlog (work for future sprints)](https://trello.com/b/cKkPNcgH)
     * [archives (work completed in past sprints)](https://trello.com/b/woG5qAKt)
-* [[Roadmap]] (and [[Release-notes]])
+* [[Roadmap]] (and [[release notes|Release-notes]])
 
 ### Documentation for developers
 
