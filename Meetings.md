@@ -31,8 +31,8 @@ The notes for both meetings within the sprint are usually combined into a single
   <td> 2013/01/17 </td>
   <td> [[notes|sprint 2013-01-17]] </td>
   <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
-  <td> [[Install packaging|http://youtu.be/Tf09cntmj40]];
-       [[extra 2013/01/29 session on install packaging and attribute injection|http://youtu.be/YeSaOcqOkAI]] </td>
+  <td> [[Install packaging|http://youtu.be/Tf09cntmj40]] (2013/01/23);
+       [[install packaging and attribute injection|http://youtu.be/YeSaOcqOkAI]] (2013/01/29) </td>
 </tr>
 <tr>
   <td> 2013/01/03 </td>
