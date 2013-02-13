@@ -4,9 +4,6 @@ This page will attempt to describe the branch layout that we use and the dev too
 
 Things to note going in.
 
-1. jkjj
-1. lklk
-
 1. Crowbar uses submodules to keep references to current barclamps for that branch of crowbar.
 1. Crowbar uses branches to represent a collection of barclamps that should treated as a unit.
 
