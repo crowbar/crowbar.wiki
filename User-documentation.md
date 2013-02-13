@@ -1,8 +1,10 @@
-*Please note:* We are painfully aware that user documentation needs updating, restructuring, and some gaps filling.  This work is planned and hopefully will happen soon (see the [[Trello boards|Development]] for more information on current sprint work and backlogs).
+*Please note:* We are painfully aware that user documentation needs updating, restructuring, and some gaps filling.  This work has already started - we're currently in the process of moving any key documentation coupled to code from the wiki to the source tree.  However, any documentation which applies across all branches/releases should remain in the wiki.  See the [[Trello boards|Development]] for more information on current sprint work and backlogs.
 
 ## Overview
 
 * [[Getting-Started-(Newbie-Guide)]] (sorry, this needs a LOT of work)
+* ( **new**, still work in progress ) [Getting Started guide](https://github.com/crowbar/crowbar/blob/master/doc/gettingstarted.md)
+* ( **new**, still work in progress ) [Deployment guide](https://github.com/crowbar/crowbar/blob/master/doc/deployguide.md)
 * [[Architecture]]
 * [[Glossary]]
 * [[Build-Crowbar.ISO]] or developer [[Dev-tool-build]]
