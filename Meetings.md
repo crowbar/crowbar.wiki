@@ -36,8 +36,7 @@ The notes for both meetings within the sprint are usually combined into a single
 </tr>
 <tr>
   <td> 2013/01/03 </td>
-  <td> [[notes|sprint 2013-01-03]]
-       ([[etherpad source|http://bit.ly/cb-sprint03Jan12]]) </td>
+  <td> [[notes|sprint 2013-01-03]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
   <td> [[Rails engines and openSUSE status update|http://youtu.be/yWvJ9pSgSyM]] (2013/01/09);
        [[CMDB design|http://youtu.be/QlMuhgG79Co]] (2013/01/10);
@@ -45,36 +44,31 @@ The notes for both meetings within the sprint are usually combined into a single
 </tr>
 <tr>
   <td> 2012/12/20 </td>
-  <td> [[notes|sprint 2012-12-20]]
-       ([[etherpad source|http://bit.ly/cb-sprint1220]]) </td>
+  <td> [[notes|sprint 2012-12-20]] </td>
   <td> [[http://youtu.be/PAXW35e3ApM]] </td>
   <td> scheduled for 1/9/13 </td>
 </tr>
 <tr>
   <td> 2012/12/06 </td>
-  <td> [[notes|sprint 2012-12-06]]
-       ([[etherpad source|http://bit.ly/cb-sprint1206]]) </td>
+  <td> [[notes|sprint 2012-12-06]] </td>
   <td> not recorded </td>
   <td> [[Chef 10 vs. 11; Ruby 1.8 vs. 1.9; dev environments; initializers; migrations|http://youtu.be/Fdi6xD15TDU]] </td>
 </tr>
 <tr>
   <td> 2012/11/18 </td>
-  <td> [[notes|sprint 2012-11-18]]
-       ([[etherpad source|http://bit.ly/cb-sprint1118]]) </td>
+  <td> [[notes|sprint 2012-11-18]] </td>
   <td> not recorded</td>
   <td> no meeting </td>
 </tr>
 <tr>
   <td> 2012/11/01 </td>
-  <td> [[notes|sprint 2012-11-01]]
-       ([[etherpad source|http://bit.ly/cb-sprint1011]]) </td>
+  <td> [[notes|sprint 2012-11-01]] </td>
   <td> not recorded </td>
   <td> last short sprint </td>
 </tr>
 <tr>
   <td> 2012/10/25 </td>
-  <td> [[notes|sprint 2012-10-25]]
-       ([[etherpad source|http://bit.ly/cb-sprint1025]]) </td>
+  <td> [[notes|sprint 2012-10-25]] </td>
   <td> [[use of Trello boards|http://youtu.be/Qbm95BdP4cU]] </td>
   <td> BDD Training </td>
 </tr>
@@ -86,58 +80,50 @@ The notes for both meetings within the sprint are usually combined into a single
 </tr>
 <tr>
   <td> 2012/10/11 </td>
-  <td> [[notes|sprint 2012-10-11]]
-       ([[etherpad source|http://bit.ly/cb-sprint1011]]) </td>
+  <td> [[notes|sprint 2012-10-11]] </td>
   <td> [[build coordination; Ship Ready review|http://youtu.be/Oh0zAj5Hjn8]] </td>
   <td> [[held in person at the OpenStack Summit|http://crowbar.sync.in/OpenStackFall12Summit]] </td>
 </tr>
 <tr>
   <td> 2012/10/04 </td>
-  <td> [[notes|sprint 2012-10-04]]
-       ([[etherpad source|http://bit.ly/cb-sprint1004]]) </td>
+  <td> [[notes|sprint 2012-10-04]] </td>
   <td> not recorded, good notes though </td>
   <td> [[testing in 2.0; locking in 1.x|http://youtu.be/Sh-sKSgfipY]] </td>
 </tr>
 <tr>
   <td> 2012/09/27 </td>
-  <td> [[notes|sprint 2012-09-27]]
-       ([[etherpad source|http://crowbar.sync.in/sprint0927]]) </td>
+  <td> [[notes|sprint 2012-09-27]] </td>
   <td> [[http://youtu.be/DJ0Lv8RMPIE]] </td>
   <td> cancelled </td>
 </tr>
 <tr>
   <td> 2012/09/20 </td>
-  <td> [[notes|sprint 2012-09-20]]
-       ([[etherpad source|http://bit.ly/cb-sprint0920]]) </td>
+  <td> [[notes|sprint 2012-09-20]] </td>
   <td> not recorded </td>
   <td> [[OpenStack Summit planning; Pull from Source|http://youtu.be/xRhdwXJ2QDg]] </td>
 </tr>
 <tr>
   <td> 2012/09/13 </td>
-  <td> [[notes|sprint 2012-09-13]]
-       ([[etherpad source|http://bit.ly/cb-sprint0913]]) </td>
+  <td> [[notes|sprint 2012-09-13]] </td>
   <td> [[http://youtu.be/vTT9gZK74Wo]] </td>
   <td> [[BDD training (part 2)|http://youtu.be/Gnty_brR_k0]] </td>
 </tr>
 <tr>
   <td> 2012/09/06 </td>
-  <td> [[notes|sprint 2012-09-06]]
-       ([[etherpad source|http://bit.ly/cb-sprint0906]]) </td>
+  <td> [[notes|sprint 2012-09-06]] </td>
   <td> [[http://youtu.be/XCBRZwKeBTI]] </td>
   <td> [[coding/testing standards|http://youtu.be/KcljrDZCg2U]] (poor audio) </td>
 </tr>
 <tr>
   <td> 2012/08/30 </td>
-  <td> [[notes|sprint 2012-08-30]]
-       ([[etherpad source|http://bit.ly/cb-sprint0830]]) </td>
+  <td> [[notes|sprint 2012-08-30]] </td>
   <td> [[http://youtu.be/fNVS6sXpF6k]]</td>
   <td> postponed ([[brief discussion|http://youtu.be/3g-OJFRtD3M]]
        on [[guidelines for pull requests|License]]) </td>
 </tr>
 <tr>
   <td> 2012/08/23 </td>
-  <td> [[notes|sprint 2012-08-23]]
-       ([[etherpad source|http://bit.ly/cb-sprint0823]]) </td>
+  <td> [[notes|sprint 2012-08-23]] </td>
   <td> [[http://youtu.be/fD58583D5no]] </td>
   <td> [[Role ordering; Crowbar 2.0 API|http://youtu.be/0rJuWBe9HfI]]
        (see also [[CMDB workflow/objects etherpad|http://crowbar.sync.in/8]] and
@@ -145,29 +131,25 @@ The notes for both meetings within the sprint are usually combined into a single
 </tr>
 <tr>
   <td> 2012/08/16 </td>
-  <td> [[notes|sprint 2012-08-16]]
-       ([[etherpad source|http://bit.ly/cb-sprint0816]]) </td>
+  <td> [[notes|sprint 2012-08-16]] </td>
   <td> [[http://youtu.be/r-AzpnKD22Q]] </td>
   <td> not recorded </td>
 </tr>
 <tr>
   <td> 2012/08/09 </td>
-  <td> [[notes|sprint 2012-08-09]]
-       ([[etherpad source|http://bit.ly/cb-sprint0809]]) </td>
+  <td> [[notes|sprint 2012-08-09]] </td>
   <td> [[http://youtu.be/plF0gAzl-8E]] </td>
   <td> [[renaming of proposals; service and queue operations|http://youtu.be/TH1cesbdVkU]] </td>
 </tr>
 <tr>
   <td> 2012/08/02 </td>
-  <td> [[notes|sprint 2012-08-02]]
-       ([[etherpad source|http://bit.ly/cb-sprint0802]]) </td>
+  <td> [[notes|sprint 2012-08-02]] </td>
   <td> not recorded </td>
   <td> [[network barclamp changes; API changes; heterogeneous OS design|http://youtu.be/ccxJmkqxFYw]]</td>
 </tr>
 <tr>
   <td> 2012/07/26 </td>
-  <td> [[notes|sprint 2012-07-26]]
-       ([[etherpad source|http://bit.ly/CB-Sprint0726]]) </td>
+  <td> [[notes|sprint 2012-07-26]] </td>
   <td> not recorded </td>
   <td> not recorded </td>
 </tr>
