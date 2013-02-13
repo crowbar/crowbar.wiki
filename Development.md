@@ -6,7 +6,7 @@ Contact us before you spend too much time on a problem or a new feature:
 
 * [Mailing list](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * [[IRC channel]]
-* [[Online meetings|Meetings]]
+* We have regular [[meetings|Meetings]], usually via conference calls and screen-sharing, but sometimes in person too.
 * We use Trello boards for tracking all work.  There are three boards:
     * [current sprint](https://trello.com/b/kuwlYdEN)
     * [backlog (work for future sprints)](https://trello.com/b/cKkPNcgH)
