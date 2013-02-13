@@ -24,8 +24,8 @@ The notes for both meetings within the sprint are usually combined into a single
   <td> [[notes|sprint 2013-01-31]] </td>
   <td> [[Planning (audio issues)|http://youtu.be/mVl5NPaiStA]]
        [[Backlog Review|http://youtu.be/ucw-6ULFGac]] </td>
-  <td> [[OBS + API|http://youtu.be/L-hGsBSCzKA]],
-       [[Obj Model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]] </td>
+  <td> [[Object model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]] (2013/02/05);
+       [[OBS + API|http://youtu.be/L-hGsBSCzKA]] (2013/02/06) </td>
 </tr>
 <tr>
   <td> 2013/01/17 </td>
