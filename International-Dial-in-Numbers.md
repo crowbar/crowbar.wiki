@@ -1,4 +1,4 @@
-This page was created as a international resource for call-in bridges
+This page was created as a international resource for call-in bridges.  See [[Meetings]] for more details.
 
 ## Verizon
 
