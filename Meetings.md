@@ -10,7 +10,10 @@ Sometimes we hold an extra meeting or two within the sprint if two hours is insu
 
 ## Future meetings
 
-Please see the [Community Events and Meetings Google Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone).
+Anyone is welcome to attend community meetings.  Please see the [Community Events and Meetings Google Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone).
+
+We are currently using https://join.me/dellcrowbar for voice and screen-share.
+Dial-in numbers including international can be found by clicking the Phone icon then 'Join by Phone' then the globe icon, and are also captured on [[this page|International dial in numbers]].
 
 ## Previous meetings
 
