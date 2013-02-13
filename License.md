@@ -18,5 +18,5 @@ CLAs:
 
 ## Guidelines for Pull Requests
 
-See [[coding style guidelines]].
+See [[contributor guidelines]].
 
