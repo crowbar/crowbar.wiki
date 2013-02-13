@@ -6,11 +6,15 @@ Each sprint starts with a process-oriented review/planning meeting where we go t
 
 Sometimes we hold an extra meeting or two within the sprint if two hours is insufficient to cover everything.
 
-For details on future meetings, please see the community calendar (details on the [[development]] page).
+## Future meetings
 
-## List of previous meetings
+Please see the [Community Events and Meetings Google Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone)
 
-The notes for both meetings within the sprint are usually combined into a single document.
+## Previous meetings
+
+Here is a list of all notes and video recordings from previous meetings.
+
+The notes for all meetings within a sprint are usually combined into a single document, linked in the second column of the following table:
 
 <table>
 <tr>
