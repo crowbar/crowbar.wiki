@@ -2,7 +2,12 @@ Crowbar is Open Source for a reason.  If you find a problem and have a fix, or w
 
 ### Developer community resources
 
-Contact us before you spend too much time on a problem or a new feature:
+Contact us before you spend too much time on a problem or a new feature.
+
+To contribute code, you may also need to sign an individual or corporate [[collaborator's license agreement|license]].
+
+## Meetings
+
 
 * [Mailing list](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * [[IRC channel]]
@@ -21,6 +26,7 @@ We're currently in the process of moving any key documentation which is coupled 
 
 * See also [[user documentation]] 
 * ( **new**, still work in progress ) [Developer's Guide](https://github.com/crowbar/crowbar/blob/master/doc/devguide.md) which lives in the source tree
+* [[Crowbar 2 Build Instructions]] has rough notes on how to get hacking quickly with 2.0 (latest git `master`).
 * [How to set up a development environment](https://github.com/crowbar/crowbar/blob/master/dev-setup/README.md)
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow)

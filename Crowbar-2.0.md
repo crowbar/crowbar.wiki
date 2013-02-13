@@ -1,40 +1,28 @@
 Crowbar 2 is an evolution of the framework to enable both initial (&agrave; la Crowbar 1.x) and continuous deployment.  The changes outlined below provide the foundation for upgrades and orchestration of complex deployments.  Creating this type of dynamic infrastructure is a journey, this is our next step.
 
-## Background 
-We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) an in-person design review (http://crowbar.sync.in/crowbar2-summit).  
+## Want to participate?
 
-_New to Crowbar 2.0 work? Start at the Technical Background_
+In addition to the technical information on this page, please see the [[development]] page.
 
-## Want to participate?  
-1. Sign an individual or corporate collaborator [[license]].
-1. Want edge access? See [[Crowbar 2 Build Instructions]].
-1. We're on IRC (Freenet) on the #crowbar channel ([see here for a real-time view as well as historical logs](http://crowbar.newgoliath.com/irc/#home))
+## Background
 
-## Meetings
-
-Please see [[meetings]].
-
-## Background Information
+We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) and in-person design review (http://crowbar.sync.in/crowbar2-summit).
 
    * Main Etherpad: http://bit.ly/CB-Planning
-   * Design Pre-Brief (Monday 7/16): http://youtu.be/9OEAFvczCGo
-   * Design Summit (Friday 7/20): 
+   * Design Pre-Brief (Monday 2012/07/16): http://youtu.be/9OEAFvczCGo
+   * Design Summit (Friday 2012/07/20):
       * Etherpad nodes: http://bit.ly/CB-Planning
       * Rob blog summary - http://wp.me/pF6d2-tZ
 
-## Technical Background (new to Crowbar 2.0 work? Start here!)
-
-### Design Review
-
-1.  Intro (http://youtu.be/9OEAFvczCGo)
-    1. Technical Background - http://crowbar.sync.in/crowbar2-core
-1.  Presentation Topics - http://crowbar.sync.in/crowbar2
-    1. Network Models (http://youtu.be/eTSTLecNlGM) - http://crowbar.sync.in/crowbar2-network
-    1. Online Mode (http://youtu.be/U05apbOqq0k) - http://crowbar.sync.in/crowbar2-online
-    1. Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource       
-    1. Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
-    1. Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
-1.  [The install process is currently being redesigned](http://crowbar.sync.in/install-design) too.
+*   Intro (http://youtu.be/9OEAFvczCGo)
+    *  Technical Background - http://crowbar.sync.in/crowbar2-core
+*   Presentation Topics - http://crowbar.sync.in/crowbar2
+    *  Network Models (http://youtu.be/eTSTLecNlGM) - http://crowbar.sync.in/crowbar2-network
+    *  Online Mode (http://youtu.be/U05apbOqq0k) - http://crowbar.sync.in/crowbar2-online
+    *  Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource
+    *  Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
+    *  Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
+*   [The install process is currently being redesigned](http://crowbar.sync.in/install-design) too.
 
 ### Refactoring Objectives (from http://wp.me/pF6d2-sZ)
 
