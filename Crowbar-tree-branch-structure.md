@@ -13,7 +13,6 @@ Releases are collections of branches in the crowbar repo that define a point in 
 
 The current releases for Crowbar are:
 * development - The tip or Head of the crowbar tree
-   * active database models - rails3anddb feature branch (to be merged by 9/1/12)
 * fledermaus - Crowbar 1.2 / OpenStack 1.2 
 * elefante - Crowbar 1.3 / Cloudera Hadoop 1.6
 * fred - Crowbar 1.4 / Cloudera Hadoop 1.7 / OpenStack 1.3
