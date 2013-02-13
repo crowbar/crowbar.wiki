@@ -22,7 +22,6 @@ Crowbar 2.0 is under heavy development and design. Join in!  See [Crowbar 2.0](h
 We're currently in the process of moving any key documentation which is coupled to code from the wiki to the source tree.  However, any documentation which applies across all branches/releases should remain in the wiki.
 
 * See also [[user documentation]] 
-* [[Contributor guidelines]] - covers procedural topics such as peer code review
 * ( **new**, still work in progress ) [Developer's Guide](https://github.com/crowbar/crowbar/blob/master/doc/devguide.md) which lives in the source tree
 * [[Crowbar 2 Build Instructions]] has rough notes on how to get hacking quickly with 2.0 (latest git `master`).
 * [How to set up a development environment](https://github.com/crowbar/crowbar/blob/master/dev-setup/README.md)
@@ -30,10 +29,11 @@ We're currently in the process of moving any key documentation which is coupled 
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow)
 * [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build)
 * [Building Crowbar for Deployment](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO)
-* [[Automated Testing]]
+* [[Automated testing]]
 * [[Continuous Integration]] (CI)
+* [[Contributor guidelines]] - covers procedural topics such as peer code review
 * [[Coding style guidelines]]
-* [[Tips and Tricks]]
+* [[Tips and tricks]]
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
-* [[Packaging Barclamps]]
-* [[Upgrade Notes]]
+* [[Packaging barclamps]]
+* [[Upgrade notes]]
