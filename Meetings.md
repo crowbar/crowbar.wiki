@@ -1,4 +1,4 @@
-There is also an [[overview of all development information|development]].
+(See also the overview page for [[development]].)
 
 ## Development cadence
 
