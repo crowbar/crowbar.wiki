@@ -10,8 +10,8 @@ Contact us before you spend too much time on a problem or a new feature:
     * Notes from all previous [[sprint meetings|sprints]]
     * Notes and/or videos of previous design meetings are listed on the [[Crowbar 2.0]] page.
 * We use Trello boards for tracking all work.  There are three boards:
-    * [current sprint](https://trello.com/b/dJeebwwf)
-    * [backlog (work for future sprints)](https://trello.com/b/dSNKQk7N)
+    * [current sprint](https://trello.com/b/kuwlYdEN)
+    * [backlog (work for future sprints)](https://trello.com/b/cKkPNcgH)
     * [archives (work completed in past sprints)](https://trello.com/b/woG5qAKt)
 * [[Roadmap]] (and [[Release-notes]])
 
