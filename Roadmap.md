@@ -1,3 +1,5 @@
+For current and planned future activity, see [[development]].
+
 ## Current Status (definitions: [[Crowbar-tree-branch-structure]])
 * Head: 2.0 !
 * Stable: v1.5 "Betty" tag
