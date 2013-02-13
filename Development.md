@@ -7,8 +7,7 @@ Contact us before you spend too much time on a problem or a new feature:
 * [Mailing list](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * [[IRC channel]]
 * [Community Events and Meetings Calendar](https://www.google.com/calendar/embed?src=artbef8h9746o09febiq98684k@group.calendar.google.com) (shown in Central Time) and [ICS feed](https://www.google.com/calendar/ical/artbef8h9746o09febiq98684k%40group.calendar.google.com/public/basic.ics) (add this to your google calendar to get event times in your timezone)
-    * Notes from all previous [[sprint meetings|sprints]]
-    * Notes and/or videos of previous design meetings are listed on the [[Crowbar 2.0]] page.
+    * More information about previous meetings are listed on the [[meetings]] page.
 * We use Trello boards for tracking all work.  There are three boards:
     * [current sprint](https://trello.com/b/kuwlYdEN)
     * [backlog (work for future sprints)](https://trello.com/b/cKkPNcgH)
