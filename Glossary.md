@@ -19,7 +19,7 @@ _Please add to this page if you discover new terms which are missing._
 
 ### Crowbar UI & Chef Items
 
-* **barclamp** - A set of Chef cookbooks, templates and other necessary logic for applying a particular role to a node, or to some set of nodes.
+* **[barclamp](https://github.com/crowbar/crowbar/wiki/Barclamp)** - A set of data, templates and other necessary logic for applying a particular role to a node, or to some set of nodes.
 * **proposal** - the old name for **configuration**
 * **configuration** a collection of barclamp-specific settings and a list of role assignments to nodes against which the barclamp will trigger configuration management tasks when the configuration is applied
 * **role** - a subset of configuration that has been or will be applied to a node so that it can serve a particular purpose (e.g. run a particular system service or OpenStack component)
