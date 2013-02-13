@@ -4,7 +4,7 @@ This page will attempt to describe the branch layout that we use and the dev too
 
 Things to note going in.
 1. Crowbar uses submodules to keep references to current barclamps for that branch of crowbar.
-1. Crowbar users branches to represent a collection of barclamps that should treated as a unit.
+1. Crowbar uses branches to represent a collection of barclamps that should treated as a unit.
 
 ## Releases
 
@@ -17,8 +17,9 @@ The current releases for Crowbar are:
 * elefante - Crowbar 1.3 / Cloudera Hadoop 1.6
 * fred - Crowbar 1.4 / Cloudera Hadoop 1.7 / OpenStack 1.3
 * essex-hack - Deprecated release holding the fred release while we were working on elefante on development.
+* rails3anddb - Old branch from when work on rails 3 and DB refactoring began, now merged into master.
 
-With in a release, there are a set of branches.  These branches define an inheriting hierarchy to all for shared code across the solutions.
+Within a release, there are a set of branches.  These branches define an inheriting hierarchy to all for shared code across the solutions.
 The branches are:
 * master - Top of hierarchy.  Contains common barclamp references and code for all solutions.
 * openstack-os-build - The OpenStack Open Source Solution (master is merged into this by dev tool)
