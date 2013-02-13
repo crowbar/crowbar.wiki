@@ -24,52 +24,52 @@ _New to Crowbar 2.0 work? Start at the Technical Background_
 </tr>
 <tr>
   <td> 2013/01/31 </td>
-  <td> [[sprint-2013-01-31]] </td>
+  <td> [[sprint 2013-01-31]] </td>
   <td> [[Planning (audio issues)|http://youtu.be/mVl5NPaiStA]] [[Backlog Review|http://youtu.be/ucw-6ULFGac]] </td>
   <td> [[OBS + API|http://youtu.be/L-hGsBSCzKA]] [[Obj Model|http://www.youtube.com/watch?v=fZQ7bvzUb0o]]  </td>
 </tr>
 <tr>
   <td> 2013/01/17 </td>
-  <td> [[sprint-2013-01-17]] </td>
+  <td> [[sprint 2013-01-17]] </td>
   <td> [[http://youtu.be/H2xbSXu4C7w]] </td>
   <td> [[http://youtu.be/Tf09cntmj40]] [[http://youtu.be/YeSaOcqOkAI]] </td>
 </tr>
 <tr>
   <td> 2013/01/03 </td>
-  <td> [[sprint-2013-01-03]] [bit.ly](http://bit.ly/cb-sprint03Jan12) </td>
+  <td> [[sprint 2013-01-03]] [[bit.ly|http://bit.ly/cb-sprint03Jan12]] </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
   <td> Engines: [[http://youtu.be/yWvJ9pSgSyM]], CMDB: [[http://youtu.be/QlMuhgG79Co]] and UI Review: [[http://youtu.be/t83pf8CFiFI]] </td>
 </tr>
 <tr>
   <td> 2012/12/20 </td>
-  <td> [[sprint-2012-12-20]] [bit.ly](http://bit.ly/cb-sprint1220) </td>
+  <td> [[sprint 2012-12-20]] [[bit.ly|http://bit.ly/cb-sprint1220]] </td>
   <td> [[http://youtu.be/PAXW35e3ApM]] </td>
   <td> scheduled for 1/9/13 </td>
 </tr>
 <tr>
   <td> 2012/12/06 </td>
-  <td> [[sprint-2012-12-06]] [bit.ly](http://bit.ly/cb-sprint1206) </td>
+  <td> [[sprint 2012-12-06]] [[bit.ly|http://bit.ly/cb-sprint1206]] </td>
   <td> not recorded </td>
   <td> [[http://youtu.be/Fdi6xD15TDU]] </td>
 </tr>
 <tr>
 <tr>
   <td> 2012/11/18 </td>
-  <td> [[sprint-2012-11-18]] [bit.ly](http://bit.ly/cb-sprint1118) </td>
+  <td> [[sprint 2012-11-18]] [[bit.ly|http://bit.ly/cb-sprint1118]] </td>
   <td> not recorded, Excellent Notes </td>
   <td> no meeting </td>
 </tr>
 <tr>
 <tr>
   <td> 2012/11/01 </td>
-  <td> [[sprint-2012-11-01]] [bit.ly](http://bit.ly/cb-sprint1011) </td>
+  <td> [[sprint 2012-11-01]] [[bit.ly|http://bit.ly/cb-sprint1011]] </td>
   <td> not recorded </td>
   <td> last short sprint </td>
 </tr>
 <tr>
 <tr>
   <td> 2012/10/25 </td>
-  <td> [[sprint-2012-10-25]] [bit.ly](http://bit.ly/cb-sprint1025) </td>
+  <td> [[sprint 2012-10-25]] [[bit.ly|http://bit.ly/cb-sprint1025]] </td>
   <td> [[http://youtu.be/Qbm95BdP4cU]] </td>
   <td> BDD Training </td>
 </tr>
@@ -82,77 +82,77 @@ _New to Crowbar 2.0 work? Start at the Technical Background_
 </tr>
 <tr>
   <td> 2012/10/04 </td>
-  <td> [[sprint-2012-10-04]] [bit.ly](http://bit.ly/cb-sprint1004) </td>
+  <td> [[sprint 2012-10-04]] [[bit.ly|http://bit.ly/cb-sprint1004]] </td>
   <td> Not recorded, Excellent Notes! </td>
   <td> [[http://youtu.be/Sh-sKSgfipY]] </td>
   <td> - </td>
 </tr>
 <tr>
   <td> 2012/09/27 </td>
-  <td> [[sprint-2012-09-27]] [bit.ly](http://bit.ly/cb-sprint0927) </td>
+  <td> [[sprint 2012-09-27]] [[bit.ly|http://bit.ly/cb-sprint0927]] </td>
   <td> [[http://youtu.be/DJ0Lv8RMPIE]] </td>
   <td> cancelled </td>
   <td> [[http://crowbar.sync.in/OpenStackFall12Summit]] </td>
 </tr>
 <tr>
   <td> 2012/09/20 </td>
-  <td> [[sprint-2012-09-20]] [bit.ly](http://bit.ly/cb-sprint0920) </td>
+  <td> [[sprint 2012-09-20]] [[bit.ly|http://bit.ly/cb-sprint0920]] </td>
   <td> not recorded </td>
   <td> [[http://youtu.be/xRhdwXJ2QDg]] </td>
   <td> [[http://crowbar.sync.in/OpenStackFall12Summit]] </td>
 </tr>
 <tr>
   <td> 2012/09/13 </td>
-  <td> [[sprint-2012-09-13]] [bit.ly](http://bit.ly/cb-sprint0913) </td>
+  <td> [[sprint 2012-09-13]] [[bit.ly|http://bit.ly/cb-sprint0913]] </td>
   <td> [[http://youtu.be/vTT9gZK74Wo]] </td>
   <td> [[http://youtu.be/Gnty_brR_k0]] </td>
   <td> - </td>
 </tr>
 <tr>
   <td> 2012/09/06 </td>
-  <td> [[sprint-2012-09-06]] [bit.ly](http://bit.ly/cb-sprint0906) </td>
+  <td> [[sprint 2012-09-06]] [[bit.ly|http://bit.ly/cb-sprint0906]] </td>
   <td> [[http://youtu.be/XCBRZwKeBTI]] </td>
   <td> [[http://youtu.be/KcljrDZCg2U]] (poor audio) </td>
   <td> [[https://github.com/crowbar/crowbar/wiki/Dev-tool-build]] </td>
 </tr>
 <tr>
   <td> 2012/08/30 </td>
-  <td> [[sprint-2012-08-30]] [bit.ly](http://bit.ly/cb-sprint0830) </td>
+  <td> [[sprint 2012-08-30]] [[bit.ly|http://bit.ly/cb-sprint0830]] </td>
   <td> [[http://youtu.be/fNVS6sXpF6k]]</td>
   <td> [[http://youtu.be/3g-OJFRtD3M]] </td>
   <td> [[https://github.com/crowbar/crowbar/wiki/license]] </td>
 </tr>
 <tr>
   <td> 2012/08/23 </td>
-  <td> [[sprint-2012-08-23]] [bit.ly](http://bit.ly/cb-sprint0823) </td>
+  <td> [[sprint 2012-08-23]] [[bit.ly|http://bit.ly/cb-sprint0823]] </td>
   <td> [[http://youtu.be/fD58583D5no]] </td>
   <td> [[http://youtu.be/0rJuWBe9HfI]] </td>
   <td> [[http://crowbar.sync.in/8]], [[http://crowbar.sync.in/crowbar2API]] </td>
 </tr>
 <tr>
   <td> 2012/08/16 </td>
-  <td> [[sprint-2012-08-16]] [bit.ly](http://bit.ly/cb-sprint0816) </td>
+  <td> [[sprint 2012-08-16]] [[bit.ly|http://bit.ly/cb-sprint0816]] </td>
   <td> [[http://youtu.be/r-AzpnKD22Q]] </td>
   <td> not recorded </td>
   <td> - </td>
 </tr>
 <tr>
   <td> 2012/08/09 </td>
-  <td> [[sprint-2012-08-09]] [bit.ly](http://bit.ly/cb-sprint0809) </td>
+  <td> [[sprint 2012-08-09]] [[bit.ly|http://bit.ly/cb-sprint0809]] </td>
   <td> [[http://youtu.be/plF0gAzl-8E]] </td>
   <td> [[http://youtu.be/TH1cesbdVkU]] </td>
   <td> - </td>
 </tr>
 <tr>
   <td> 2012/08/02 </td>
-  <td> [[sprint-2012-08-02]] [bit.ly](http://bit.ly/cb-sprint0802) </td>
+  <td> [[sprint 2012-08-02]] [[bit.ly|http://bit.ly/cb-sprint0802]] </td>
   <td> not recorded </td>
   <td> [[http://youtu.be/ccxJmkqxFYw]]</td>
   <td> - </td>
 </tr>
 <tr>
   <td> 2012/07/26 </td>
-  <td> [[sprint-2012-07-26]] [bit.ly](http://bit.ly/CB-Sprint0726) </td>
+  <td> [[sprint 2012-07-26]] [[bit.ly|http://bit.ly/CB-Sprint0726]] </td>
   <td> not recorded </td>
   <td> not recorded </td>
   <td> - </td>
