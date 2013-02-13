@@ -39,10 +39,9 @@ The notes for both meetings within the sprint are usually combined into a single
   <td> [[notes|sprint 2013-01-03]]
        ([[etherpad source|http://bit.ly/cb-sprint03Jan12]]) </td>
   <td> [[http://youtu.be/EbQlNArbF2c]] </td>
-  <td> CMDB design; in-/out-bound paths for attribute injection; Rails Engines; sharing between barclamps
-       [[Rails engines 2013/01/09|http://youtu.be/yWvJ9pSgSyM]],
-       [[CMDB design 2013/01/10|http://youtu.be/QlMuhgG79Co]], and
-       [[UI review 2013/01/15|http://youtu.be/t83pf8CFiFI]] </td>
+  <td> [[Rails engines and openSUSE status update|http://youtu.be/yWvJ9pSgSyM]] (2013/01/09);
+       [[CMDB design|http://youtu.be/QlMuhgG79Co]] (2013/01/10);
+       [[UI review|http://youtu.be/t83pf8CFiFI]] (2013/01/15)</td>
 </tr>
 <tr>
   <td> 2012/12/20 </td>
