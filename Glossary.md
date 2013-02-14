@@ -1,5 +1,7 @@
 _Please add to this page if you discover new terms which are missing._
 
+See also [[Architecture]].
+
 ### Deployment Architecture
 
 * **Node** – A server which is managed by Crowbar.
