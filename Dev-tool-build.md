@@ -13,7 +13,9 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 ### Pre-requisites:
 
 * A GitHub account (https://github.com/).  They are free for personal open source use.
-* A 40GB Ubuntu 12.04 server (VM is ok) is recommended for this process!  
+* A 40GB Ubuntu 12.04.1 server (VM is ok) is recommended for this process!  
+   * `sudo apt-get update` before taking any other steps (+ coffee break)
+   * You'll like want to `sudo apt-get install openssh-server' so you can access it
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamps
    * builds nested tags with the release information
