@@ -14,6 +14,7 @@ TODO - these are not written yet.
 However, rather than reinvent the wheel, we're looking for already accepted community practice.
 Lots of prior art which could be used, e.g.
 
+* https://github.com/SUSE/style-guides/blob/master/Ruby.md
 * https://github.com/styleguide
 * http://www.caliban.org/ruby/rubyguide.shtml
 * http://wiki.opscode.com/display/chef/Cookbook+Style+Guide+Draft
