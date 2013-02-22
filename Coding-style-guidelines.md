@@ -18,7 +18,6 @@ Lots of prior art which could be used, e.g.
 * https://github.com/styleguide
 * http://www.caliban.org/ruby/rubyguide.shtml
 * http://wiki.opscode.com/display/chef/Cookbook+Style+Guide+Draft
-* http://en.opensuse.org/openSUSE:Ruby_coding_conventions
 
 ## Enforcement of guidelines
 
