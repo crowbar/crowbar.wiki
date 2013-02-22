@@ -15,14 +15,14 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 * A GitHub account (https://github.com/).  They are free for personal open source use.
 * A 40GB Ubuntu 12.04.1 server (VM is ok) is recommended for this process!  
    * `sudo apt-get update` before taking any other steps (+ coffee break)
-   * You'll like want to `sudo apt-get install openssh-server' so you can access it
+   * You'll like want to `sudo apt-get install openssh-server` so you can access it
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamps
    * builds nested tags with the release information
 * A copy of CentOS 6.2 install DVD from bittorrent or your favortie CentOS mirror.  
    * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
-   * This page uses Ubuntu 12.04 server x64 iso as the example
+   * This page uses Ubuntu 12.04.1 server x64 iso as the example
 * `sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers`
    * note: this will allow passwordless sudo for users in the admin group. The build process performs some high level kung-fu, some of which requires root access. if running as non-root, you'll be prompted for password unless you setup Passwordless SUDO permissions for your user. 
    * if the above does not work, using your username instead of 'crowbar', try `echo 'crowbar ALL=(ALL) NOPASSWD: ALL' >/etc/sudoers.d/crowbar; chmod 400 /etc/sudoers.d/crowbar`
@@ -35,7 +35,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 
 1. If you don't want to use HTTPS, then make sure that your build server's public key is registered with your Github account
 1. `sudo apt-get update`
-1. `sudo apt-get install git rpm ruby rubygems1.8 curl build-essential debootstrap mkisofs binutils`
+1. `sudo apt-get install git rpm ruby rubygems1.9.1 curl build-essential debootstrap mkisofs binutils markdown erlang`
 1. `sudo gem install json net-http-digest_auth`
 1. `git clone https://github.com/crowbar/crowbar.git`
 1. `cd ~/crowbar` directory
