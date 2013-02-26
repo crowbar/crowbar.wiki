@@ -4,7 +4,7 @@ Crowbar is maintained by Dell (http://dell.com/crowbar) under the Apache 2 licen
 
 ## Component licenses
 
-We are planning to move this into /crowbar_framework/doc/default/[barclamp]/license.md for each barclamp to create a consolidated list specific to your install.  Until then, see [[Licenses for Components]] (please update!).
+We are moving this into `crowbar_framework/doc/$BARCLAMP/license.md for each barclamp to create a consolidated list specific to your install.  Until then, see [[Licenses for Components]] (please update!).
 
 ## Contributor license agreements
 
