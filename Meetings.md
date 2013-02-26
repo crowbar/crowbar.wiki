@@ -31,7 +31,8 @@ The notes for all meetings within a sprint are usually combined into a single do
   <td> 2013/02/14 </td>
   <td> [[notes|sprint 2013-02-14]] </td>
   <td> [[Planning|http://youtu.be/RkM3_q-e6Rw]] </td>
-  <td> [[Provisioner Design Review|http://youtu.be/_u6tY6cFpvM]] [[Sprint Design: Model, Test, Packaging|http://youtu.be/NKIBzIcFbt0]] </td>
+  <td> [[Provisioner Design Review|http://youtu.be/_u6tY6cFpvM]];
+       [[Sprint Design: Model, Test, Packaging|http://youtu.be/NKIBzIcFbt0]] </td>
 </tr>
 <tr>
   <td> 2013/01/31 </td>
