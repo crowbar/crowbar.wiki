@@ -31,7 +31,7 @@ We're currently in the process of moving any key documentation which is coupled 
 * [Building Crowbar for Deployment](https://github.com/crowbar/crowbar/wiki/Build-Crowbar.ISO)
 * [[Automated testing]]
 * [[Continuous Integration]] (CI)
-* [[Contributor guidelines]] - covers procedural topics such as peer code review
+* [Contributor guidelines](https://github.com/crowbar/crowbar/blob/master/doc/devguide/contributing.md) - covers procedural topics such as peer code review
 * [[Coding style guidelines]]
 * [[Tips and tricks]]
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)

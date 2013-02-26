@@ -16,7 +16,6 @@ CLAs:
    * Individual: https://github.com/crowbar/crowbar/blob/master/license/Corporate%20Contributor%20License%20Agreement.pdf
    * Corporate: https://github.com/crowbar/crowbar/blob/master/license/Individual%20License%20Agreement.pdf
 
-## Guidelines for Pull Requests
+## Guidelines for pull requests
 
-See [[contributor guidelines]].
-
+See the [contributor guidelines](https://github.com/crowbar/crowbar/blob/master/doc/devguide/contributing.md).
