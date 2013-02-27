@@ -11,7 +11,7 @@ This document aims to cover the various Crowbar automated test suites contained 
 
 ## Test suite documentation
 
-The `crowbar_framework/doc/default/crowbar/devguide/` subdirectory of the `crowbar` barclamp contains [test suite documentation](https://github.com/crowbar/barclamp-crowbar/tree/master/crowbar_framework/doc/default/crowbar/devguide/testing).
+The `doc/devguide/` subdirectory of the `crowbar` barclamp contains [test suite documentation](https://github.com/crowbar/barclamp-crowbar/tree/master/doc/devguide/testing).
 
 ## Roadmap for future work
 
