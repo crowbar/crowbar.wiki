@@ -28,6 +28,12 @@ The notes for all meetings within a sprint are usually combined into a single do
   <th>Design meeting session(s)</th>
 </tr>
 <tr>
+  <td> 2013/02/28 </td>
+  <td> [[notes|sprint 2013-02-28]] </td>
+  <td> [[Planning|http://youtu.be/w0p5wqOMQkU]] </td>
+  <td> </td>
+</tr>
+<tr>
   <td> 2013/02/14 </td>
   <td> [[notes|sprint 2013-02-14]] </td>
   <td> [[Planning|http://youtu.be/RkM3_q-e6Rw]] </td>
