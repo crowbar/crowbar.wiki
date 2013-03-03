@@ -36,8 +36,9 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
 1. If you don't want to use HTTPS, then make sure that your build server's public key is registered with your Github account
 1. `sudo apt-get update`
 1. `sudo apt-get install git rpm ruby rubygems1.9.1 curl build-essential debootstrap mkisofs binutils markdown erlang debhelper`
-1. `sudo apt-get install ruby1.9.1 ruby1.9.1-dev rubygems1.9.1 irb1.9.1 ri1.9.1 rdoc1.9.1' (to make Ruby 1.9.3 the default)
+1. `sudo apt-get install ruby1.9.1 ruby1.9.1-dev rubygems1.9.1 irb1.9.1 ri1.9.1 rdoc1.9.1' 
 1. `sudo apt-get install build-essential libopenssl-ruby1.9.1 libssl-dev zlib1g-dev` 
+1. `sudo update-alternatives --config ruby` (to make Ruby 1.9.3 the default)
 1. `sudo gem install json net-http-digest_auth`
 1. `git clone https://github.com/crowbar/crowbar.git`
 1. `cd ~/crowbar` directory
