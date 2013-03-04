@@ -19,8 +19,6 @@ Tip: Want to watch it on video? http://youtu.be/vIQLK4MXcqg
 * It is important to use the dev tool for managing branches & releases because it:
    * takes care of synchronization with all the barclamps
    * builds nested tags with the release information
-* A copy of CentOS 6.2 install DVD from bittorrent or your favortie CentOS mirror.  
-   * This install DVD will need to go in $ISO_LIBRARY (usually $HOME/.crowbar-build-cache/iso) or can be accessed using a host share
 * A copy of your target Crowbar OS.  
    * This page uses Ubuntu 12.04.1 server x64 iso as the example
 * `sudo sed -ie "s/%admin ALL=(ALL) ALL/%admin ALL=(ALL) NOPASSWD: ALL/g" /etc/sudoers`
