@@ -8,10 +8,6 @@ Note: We are working on branch `release/development/master`
 1 `sudo -i`
 1. `apt-get update`
 1. `apt-get install curl git-core ruby ssh`
-1. read https://github.com/galthaus/railsready
-   1. `wget --no-check-certificate -O crowbar.sh https://raw.github.com/galthaus/railsready/master/crowbar.sh && bash crowbar.sh'
-   1. verify: `rvm list` and `gem list`
-   1. if rails is not in the gem list, `gem install rails`
 1. get the code
    1. `git clone https://github.com/crowbar/barclamp-crowbar.git`
    1. `mkdir /opt/dell`
