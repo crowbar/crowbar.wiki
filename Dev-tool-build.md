@@ -47,7 +47,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
    1. git config --global user.name "Your Name"
    1. git config --global user.email you@example.com
 1. `./dev fetch`
-1. `./build_sledgehammer.sh`
+1. ` sudo ./build_sledgehammer.sh`
    1. this builds the "discovery image" called Sledgehammer.  
    1. this step take a long time.  It helps if you've pre-fetched the CentOS ISO (see [[Build-Crowbar.ISO]])
    1. It does not change often and does not need to be repeated once it has been built.
