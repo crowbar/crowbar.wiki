@@ -5,6 +5,7 @@ If you wish to [[change the default IP address|Changingdefaultipaddress]] for cr
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
 1. Optional: Burn the ISO to a DVD (you can get them from http://crowbar.zehicle.com)
+1. Minimum system requirements: 8gb RAM and 20gb HDD. 1 NIC
 1. Boot using the ISO or physical DVD and it will setup Ubuntu 12.04 or CentOS and stage Crowbar for install
 1. Log in as `crowbar/crowbar`  (for v1 and pre 9/1/11 ISOs, the auth is `openstack/openstack`)
 1. `sudo -i`
