@@ -1,5 +1,7 @@
 This document aims to cover the various Crowbar automated test suites contained within the Crowbar git repos.  Automated execution of these test suites e.g. via CI infrastructure is context-dependent and falls outside the scope of this document - please see [[Continuous Integration]] for futher details.
 
+FIXME: this document is being moved to the `doc/devguide/` subdirectory of the `crowbar` barclamp, which contains a [testing page](https://github.com/crowbar/barclamp-crowbar/tree/master/doc/devguide/testing).
+
 ## Existing test coverage
 
 * Rails RSpec tests, focusing on testing models and non-visible controller actions (REST API)
@@ -9,10 +11,6 @@ This document aims to cover the various Crowbar automated test suites contained 
 * Self-test from CLI during installation
 * Tempest barclamp
 
-## Test suite documentation
-
-The `doc/devguide/` subdirectory of the `crowbar` barclamp contains [test suite documentation](https://github.com/crowbar/barclamp-crowbar/tree/master/doc/devguide/testing).
-
 ## Roadmap for future work
 
 Known gaps in testing:
@@ -21,4 +19,3 @@ Known gaps in testing:
   * reinstall of node
   * non-green field
   * update of a proposal
-* code coverage report
