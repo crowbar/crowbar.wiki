@@ -1,6 +1,6 @@
 The latest openSUSE 12.2 base ISO image of Crowbar 2 are [currently published regularly](http://download.opensuse.org/repositories/systemsmanagement:/crowbar:/2.0:/staging/images/).
 
-The image there is always built from the most recent git checkouts.  Depending on how busy the [OBS (Open Build Service)](http://build.opensuse.org) is, it can take quite some time from when the latest git sources are pushed to it until the prepared ISO is dropped off at the above location.  More details are available on how [the `systemsmanagement:crowbar:2.0:staging` build service projects is fed from github](https://en.opensuse.org/OpenStack_and_Crowbar_development_process).
+The image there is always built from the most recent git checkouts.  Depending on how busy the [OBS (Open Build Service)](http://build.opensuse.org) is, it can take quite some time from when the latest git sources are pushed to it until the prepared ISO is dropped off at the above location.  More details are available on how [the `systemsmanagement:crowbar:2.0:staging` build service project is fed from github](https://en.opensuse.org/OpenStack_and_Crowbar_development_process).
 
 To install the ISO you'll need a VM (or real Hardware) that is able to access the internet via the `192.168.124.0/24` network. Currently the ISO uses a hardcoded IP (`192.168.124.10`) and hostname (`crowbar-dev.crowbar.site`).
 
