@@ -25,6 +25,7 @@ We're currently in the process of moving any key documentation which is coupled 
 * ( **new**, still work in progress ) [Developer's Guide](https://github.com/crowbar/crowbar/blob/master/doc/devguide.md) which lives in the source tree
 * [[Crowbar 2 Build Instructions]] has rough notes on how to get hacking quickly with 2.0 (latest git `master`).
 * [How to set up a development environment](https://github.com/crowbar/crowbar/blob/master/dev-setup/README.md)
+* [[Crowbar 2 development snapshot ISOs for openSUSE]] gives information on the state of the lastest openSUSE based images
 * [[Crowbar Tree/Branch Structure]]
 * [Automating workflow with the ./dev tool](https://github.com/crowbar/crowbar/blob/master/README.dev-and-workflow)
 * [Developing and Building Crowbar](https://github.com/crowbar/crowbar/wiki/Dev-tool-build)
