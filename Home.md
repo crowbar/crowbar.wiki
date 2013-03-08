@@ -14,13 +14,13 @@ We are working to make this wiki complete, please help us out by updating the co
 
 ## News & Events
 
-Crowbar is currently undergoing a refactoring effort on trunk. The stable branch is "Fred".
+Crowbar is currently undergoing a refactoring effort on the trunk (`master` branch). The stable branch is "Fred".
 
 * Activity
-    * [[In The News]] Page Added!  Please help us maintain.
     * [[Crowbar 2.0]] Refactor - Community Collaboration info and Crowbar 2.0 background and design
+       * See our [[development]] page for more information.
+    * Crowbar [[in the news]] Page Added!  Please help us maintain.
     * Preparing minor updates to Fred (called Betty & Wilma)
-    * See our [[development]] page for more information.
 * [Rob Hirschfeld's blog](http://robhirschfeld.com/crowbar)
 
 ## Community Support and Contacts
