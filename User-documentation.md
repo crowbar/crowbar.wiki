@@ -1,4 +1,4 @@
-*Please note:* We are painfully aware that user documentation needs updating, restructuring, and some gaps filling.  This work has already started - we're currently in the process of moving any key documentation coupled to code from the wiki to the source tree.  However, any documentation which applies across all branches/releases should remain in the wiki.  See the [[Trello boards|Development]] for more information on current sprint work and backlogs.
+*Please note:* We are painfully aware that user documentation needs updating, restructuring, and some gaps filling.  This work has already started - we're currently in the process of moving any key documentation coupled to code from the wiki into [the source tree](https://github.com/crowbar/crowbar/tree/master/doc/).  However, any documentation which applies across all branches/releases should remain in the wiki.  See the [[Trello boards|Development]] for more information on current sprint work and backlogs.
 
 ## Overview
 
