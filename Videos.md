@@ -111,6 +111,8 @@ For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the De
 
 ## Crowbar 2 BDD Training 2013-03-01
 
+https://www.youtube.com/watch?v=DBtHheWt04c
+
  Published on Mar 1, 2013 
 
 90 Minutes. BDD overview and demonstration
@@ -120,6 +122,8 @@ Audio has background noise - was recorded as live training.
 # Design
 
 ## Crowbar 2 Provisioner Review 2013-02-19
+
+https://www.youtube.com/watch?v=_u6tY6cFpvM&list=UU0CVIIVkyPTlTUWIZl21D9A&index=4
 
  Published on Feb 19, 2013 
 
