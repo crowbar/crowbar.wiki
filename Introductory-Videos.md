@@ -54,4 +54,10 @@ This video explains the process for adding and editing documentation in Crowbar2
 
 Streamed live on Sep 21, 2012 
 
+## Crowbar Dev Tool ISO Build
+
+https://www.youtube.com/watch?v=fQDNFT2za7A&list=UU0CVIIVkyPTlTUWIZl21D9A&index=15
+
+Crowbar Devtool manages the barclamp dependencies for development and building Crowbar. This short video shows how to create an new ISO using the DevTool
+
 
