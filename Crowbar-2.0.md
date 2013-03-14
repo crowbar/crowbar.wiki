@@ -22,6 +22,7 @@ We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://c
     *  Pull From Source (http://youtu.be/Bo4V6Dax3LU)  - http://crowbar.sync.in/crowbar2-pullsource
     *  Heterogeneous Operating Systems (http://youtu.be/xL-2eefqH8s) - http://crowbar.sync.in/crowbar2-multi-os
     *  Attribute Driven Recipes (http://youtu.be/wtUNJfrHU1Q) - http://crowbar.sync.in/crowbar2-attributeconfig
+       * [[Crowbar2ChefIntegration]]
 *   [The install process is currently being redesigned](http://crowbar.sync.in/install-design) too.
 
 ### Refactoring Objectives (from http://wp.me/pF6d2-sZ)
