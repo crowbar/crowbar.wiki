@@ -1,5 +1,34 @@
 # Videos for Newbies
 
+## OpenStack in 10 minutes 
+https://www.youtube.com/watch?v=J4BpqwMuIc8
+Quick example of what OpenStack looks like and how it gets deployed by Crowbar
+
+## Crowbar Install
+https://www.youtube.com/watch?v=YSsCb5sJT5k
+Shows how to install Crowbar as a Dev Platform on a VMware workstation. This is the pre-requisite learning how to use Crowbar.
+
+## Intro to Crowbar 15 mins 
+https://www.youtube.com/watch?v=YhX0tEIu1eY
+Overview of how Crowbar operates by building a single node instance. Builds on the how to Install Crowbar video
+
+## Crowbar in 10 minutes
+https://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=72
+Published on Mar 27, 2012
+Quick Demo of how Crowbar works
+
+## DevOpsDays Demo of Crowbar 
+https://www.youtube.com/watch?v=74MW0qTrWQ4&list=UU0CVIIVkyPTlTUWIZl21D9A&index=70
+A very fast demo of Crowbar for DevOpsDays
+
+## ChefConf Crowbar Essex and Knife OpenStack
+https://www.youtube.com/watch?v=IXLKS-NHplU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=66
+Presentation about Crowbar and OpenStack Essex that includes using Opscode Knife to control both the physical hardware (knife) and virtual environment (knife openstack) from the same command prompt.
+
+## ChefConf Ignite Dell Topic
+Published on May 21, 2012
+https://www.youtube.com/watch?v=N8gHwGazfek&list=UU0CVIIVkyPTlTUWIZl21D9A&index=67
+5 minutes about the history of Crowbar at Dell
 
 # A Little More Advanced
 
