@@ -40,6 +40,7 @@ Crowbar is currently undergoing a refactoring effort on the trunk (`master` bran
 
 * [[User documentation]]
 * The [[development]] page contains documentation for developers.
+* We make cool videos to get you up to speed quickly: [[IntroductoryVideos]]  [[DeveloperVideos]]
 
 ## License
 
