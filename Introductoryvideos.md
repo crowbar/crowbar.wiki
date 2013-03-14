@@ -1,4 +1,3 @@
-
 # Videos for Newbies
 
 ## OpenStack in 10 minutes 
@@ -42,4 +41,17 @@ https://www.youtube.com/watch?v=N8gHwGazfek&list=UU0CVIIVkyPTlTUWIZl21D9A&index=
 5 minutes about the history of Crowbar at Dell
 
 # A Little More Advanced
+
+
+## Creating Documentation in Crowbar 2.x
+https://www.youtube.com/watch?v=eWHeEWiOEvo&list=UU0CVIIVkyPTlTUWIZl21D9A&index=47
+
+Published on Jul 29, 2012 
+
+This video explains the process for adding and editing documentation in Crowbar2. This is an important community capability.
+
+## SUSEcon Dell Crowbar Rob
+
+Streamed live on Sep 21, 2012 
+
 
