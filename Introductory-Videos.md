@@ -42,6 +42,14 @@ https://www.youtube.com/watch?v=N8gHwGazfek&list=UU0CVIIVkyPTlTUWIZl21D9A&index=
 
 # A Little More Advanced
 
+## Change Crowbar Default Network
+
+ Uploaded on Sep 29, 2011 
+
+This explains how to change the default networking in Crowbar 1.0 from 192.168.124.xxx
+MUST BE DONE BEFORE INSTALL!
+NOTE: Changes in 1.1
+
 
 ## Creating Documentation in Crowbar 2.x
 https://www.youtube.com/watch?v=eWHeEWiOEvo&list=UU0CVIIVkyPTlTUWIZl21D9A&index=47
