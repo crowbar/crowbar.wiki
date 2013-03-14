@@ -1,7 +1,5 @@
 Please add videos about Crowbar to this page
 
-**Basics**
-
 # Videos for Newbies
 
 ## OpenStack in 10 minutes 
@@ -94,6 +92,23 @@ Published on Sep 16, 2012
 
 For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the DevTool to make it easier for teams to use. This means we have eliminate submodules and allowed users to maintain multiple upstream repositories.
 
+# Advanced Users and Developers
+
+## Crowbar 2.0
+
+* Design Videos on [[Crowbar 2.0]] 
+* Dev Topics for Crowbar 2
+   * Documentation Add/Edit: http://youtu.be/eWHeEWiOEvo
+
+**Development Topics**
+------------------
+* Using DevTool Building:  http://youtu.be/fWtEk1rPnHY
+* Creating Barclamps: [http://www.youtube.com/watch?v=vSazhFcXd4k](http://www.youtube.com/watch?v=vSazhFcXd4k)
+* Install Barclamps from TARs: [http://youtu.be/Bd06NUkwqek](http://youtu.be/Bd06NUkwqek)
+* Dev Tricks: [http://www.youtube.com/watch?v=6ZYoikaMQrs](http://www.youtube.com/watch?v=6ZYoikaMQrs)
+
+
+
 
 **General Content**
 ---------------
@@ -110,19 +125,6 @@ For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the De
 -------------
 * Changing Default Networking: [http://www.youtube.com/watch?v=G5YEuipVJz8](http://www.youtube.com/watch?v=G5YEuipVJz8)
 * Using Alias & Group feature in 1.3: [http://youtu.be/_DG5RXSF96A](http://youtu.be/_DG5RXSF96A)
-
-**Crowbar 2.0**
----------------
-* Design Videos on [[Crowbar 2.0]] 
-* Dev Topics for Crowbar 2
-   * Documentation Add/Edit: http://youtu.be/eWHeEWiOEvo
-
-**Development Topics**
-------------------
-* Using DevTool Building:  http://youtu.be/fWtEk1rPnHY
-* Creating Barclamps: [http://www.youtube.com/watch?v=vSazhFcXd4k](http://www.youtube.com/watch?v=vSazhFcXd4k)
-* Install Barclamps from TARs: [http://youtu.be/Bd06NUkwqek](http://youtu.be/Bd06NUkwqek)
-* Dev Tricks: [http://www.youtube.com/watch?v=6ZYoikaMQrs](http://www.youtube.com/watch?v=6ZYoikaMQrs)
 
 **Legacy Videos**
 -------------
