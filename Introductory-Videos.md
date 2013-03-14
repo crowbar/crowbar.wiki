@@ -60,4 +60,9 @@ https://www.youtube.com/watch?v=fQDNFT2za7A&list=UU0CVIIVkyPTlTUWIZl21D9A&index=
 
 Crowbar Devtool manages the barclamp dependencies for development and building Crowbar. This short video shows how to create an new ISO using the DevTool
 
+## Crowbar DevTool commit and push
 
+https://www.youtube.com/watch?v=T31tQbKhLL8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=65
+
+
+DevTool to create a push request into the Crowbar project
