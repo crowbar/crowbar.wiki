@@ -50,6 +50,13 @@ This explains how to change the default networking in Crowbar 1.0 from 192.168.1
 MUST BE DONE BEFORE INSTALL!
 NOTE: Changes in 1.1
 
+## OpenStack Essex Install using Crowbar (4 NIC version)
+https://www.youtube.com/watch?v=t_hnfYL8xYU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=64
+
+ Published on May 28, 2012 
+
+This deployment uses a special network configuraiton of 4 NICs in VMware workstation to get around VLAN limitations with VMware networking.
+
 
 ## Creating Documentation in Crowbar 2.x
 https://www.youtube.com/watch?v=eWHeEWiOEvo&list=UU0CVIIVkyPTlTUWIZl21D9A&index=47
