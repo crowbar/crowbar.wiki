@@ -107,6 +107,23 @@ For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the De
 * Install Barclamps from TARs: [http://youtu.be/Bd06NUkwqek](http://youtu.be/Bd06NUkwqek)
 * Dev Tricks: [http://www.youtube.com/watch?v=6ZYoikaMQrs](http://www.youtube.com/watch?v=6ZYoikaMQrs)
 
+# Testing Topics
+
+## Crowbar 2 BDD Training 2013-03-01
+
+ Published on Mar 1, 2013 
+
+90 Minutes. BDD overview and demonstration
+Includes running dev web server and writing new tests.
+Audio has background noise - was recorded as live training.
+
+# Design
+
+## Crowbar 2 Provisioner Review 2013-02-19
+
+ Published on Feb 19, 2013 
+
+Victor Lowther takes us through how the Provisioner Barclamp works
 
 
 
