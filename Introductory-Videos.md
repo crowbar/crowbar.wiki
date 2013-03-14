@@ -66,3 +66,11 @@ https://www.youtube.com/watch?v=T31tQbKhLL8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=
 
 
 DevTool to create a push request into the Crowbar project
+
+## Crowbar Dev Tool 2.0
+
+https://www.youtube.com/watch?v=vIQLK4MXcqg&list=UU0CVIIVkyPTlTUWIZl21D9A&index=34
+
+Published on Sep 16, 2012 
+
+For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the DevTool to make it easier for teams to use. This means we have eliminate submodules and allowed users to maintain multiple upstream repositories.
