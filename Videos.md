@@ -125,6 +125,14 @@ Audio has background noise - was recorded as live training.
 
 Victor Lowther takes us through how the Provisioner Barclamp works
 
+## Crowbar Data Model Review
+
+https://www.youtube.com/watch?v=NKIBzIcFbt0&list=UU0CVIIVkyPTlTUWIZl21D9A&index=3
+
+ Published on Feb 21, 2013 
+
+Topics include: test-unit vs rspec, model design, packaging, template overrides.
+
 
 
 **General Content**
