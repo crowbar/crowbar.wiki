@@ -2,6 +2,7 @@
 
 ## OpenStack in 10 minutes 
 https://www.youtube.com/watch?v=J4BpqwMuIc8
+
 Quick example of what OpenStack looks like and how it gets deployed by Crowbar
 
 ## Crowbar Install
