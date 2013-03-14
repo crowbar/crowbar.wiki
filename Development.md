@@ -38,3 +38,4 @@ We're currently in the process of moving any key documentation which is coupled 
 * [[Barclamp: create & install steps]].  (only works on Crowbar 1.1 builds!)
 * [[Packaging barclamps]]
 * [[Upgrade notes]]
+* [[Crowbar2ChefIntegration]]
