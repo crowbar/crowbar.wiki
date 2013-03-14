@@ -18,7 +18,6 @@
 1. lorem
 1. lorem
 
-
 ## Crowbar Orchestration Connection Points
 
 1. lorem
