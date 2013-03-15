@@ -1,100 +1,52 @@
-Please add videos about Crowbar to this page
+Please add videos about Crowbar to this page.
 
-# Videos for Newbies
+## Videos for Newbies
 
-## OpenStack in 10 minutes 
-https://www.youtube.com/watch?v=J4BpqwMuIc8
+*   [OpenStack in 10 minutes](https://www.youtube.com/watch?v=J4BpqwMuIc8) - 
+    Quick example of what OpenStack looks like and how it gets deployed by Crowbar
+*   [Crowbar Install](https://www.youtube.com/watch?v=YSsCb5sJT5k) - 
+    Shows how to install Crowbar as a Dev Platform on a VMware workstation. This is the pre-requisite learning how to use Crowbar.
+*   [Intro to Crowbar (15 mins)](https://www.youtube.com/watch?v=YhX0tEIu1eY) - 
+    Overview of how Crowbar operates by building a single node instance. Builds on the how to Install Crowbar video
+*   [Crowbar in 10 minutes](https://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=72)
+    (Mar 27, 2012) -
+    Quick Demo of how Crowbar works
+*   [DevOpsDays Demo of Crowbar](https://www.youtube.com/watch?v=74MW0qTrWQ4&list=UU0CVIIVkyPTlTUWIZl21D9A&index=70) - 
+    A very fast demo of Crowbar for DevOpsDays
+*   [ChefConf Crowbar Essex and Knife
+    OpenStack](https://www.youtube.com/watch?v=IXLKS-NHplU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=66) - 
+    Presentation about Crowbar and OpenStack Essex that includes using Opscode Knife to control both the physical hardware (knife) and virtual environment (knife openstack) from the same command prompt.
+*   [ChefConf Ignite Dell Topic](https://www.youtube.com/watch?v=N8gHwGazfek&list=UU0CVIIVkyPTlTUWIZl21D9A&index=67)
+    (May 21, 2012) -
+    5 minutes about the history of Crowbar at Dell
 
-Quick example of what OpenStack looks like and how it gets deployed by Crowbar
+## A Little More Advanced
 
-## Crowbar Install
-https://www.youtube.com/watch?v=YSsCb5sJT5k
+*   Change Crowbar Default Network
+    (Sep 29, 2011) - this explains how to change the default networking in Crowbar 1.0 from `192.168.124.xxx`.
+    MUST BE DONE BEFORE INSTALL!
+    NOTE: Changes in 1.1
+*   [OpenStack Essex Install using Crowbar (4 NIC version)](https://www.youtube.com/watch?v=t_hnfYL8xYU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=64) 
+    (May 28, 2012) -
+    This deployment uses a special network configuration of 4 NICs in VMware workstation to get around VLAN limitations with VMware networking.
+*   [Creating Documentation in Crowbar 2.x](https://www.youtube.com/watch?v=eWHeEWiOEvo&list=UU0CVIIVkyPTlTUWIZl21D9A&index=47)
+    (Jul 29, 2012) - This video explains the process for adding and editing documentation in Crowbar2. This is an important community capability.
 
-Shows how to install Crowbar as a Dev Platform on a VMware workstation. This is the pre-requisite learning how to use Crowbar.
+### SUSEcon Dell Crowbar
 
-## Intro to Crowbar 15 mins 
-https://www.youtube.com/watch?v=YhX0tEIu1eY
+(streamed live on Sep 21, 2012)
 
-Overview of how Crowbar operates by building a single node instance. Builds on the how to Install Crowbar video
-## Crowbar in 10 minutes
+*   [Crowbar Dev Tool ISO Build](https://www.youtube.com/watch?v=fQDNFT2za7A&list=UU0CVIIVkyPTlTUWIZl21D9A&index=15) - 
+    Crowbar Devtool manages the barclamp dependencies for development and building Crowbar. This short video shows how to create an new ISO using the DevTool
+*   [Crowbar DevTool commit and push](https://www.youtube.com/watch?v=T31tQbKhLL8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=65) - 
+    DevTool to create a push request into the Crowbar project
+*   [Crowbar Dev Tool 2.0](https://www.youtube.com/watch?v=vIQLK4MXcqg&list=UU0CVIIVkyPTlTUWIZl21D9A&index=34)
+    (Sep 16, 2012) -
+    For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the DevTool to make it easier for teams to use. This means we have eliminate submodules and allowed users to maintain multiple upstream repositories.
 
-https://www.youtube.com/watch?v=U2ARSHuDAWs&list=UU0CVIIVkyPTlTUWIZl21D9A&index=72
+## Advanced Users and Developers
 
-Published on Mar 27, 2012
-
-Quick Demo of how Crowbar works
-
-## DevOpsDays Demo of Crowbar 
-https://www.youtube.com/watch?v=74MW0qTrWQ4&list=UU0CVIIVkyPTlTUWIZl21D9A&index=70
-
-A very fast demo of Crowbar for DevOpsDays
-
-## ChefConf Crowbar Essex and Knife OpenStack
-https://www.youtube.com/watch?v=IXLKS-NHplU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=66
-
-Presentation about Crowbar and OpenStack Essex that includes using Opscode Knife to control both the physical hardware (knife) and virtual environment (knife openstack) from the same command prompt.
-
-## ChefConf Ignite Dell Topic
-
-Published on May 21, 2012
-
-https://www.youtube.com/watch?v=N8gHwGazfek&list=UU0CVIIVkyPTlTUWIZl21D9A&index=67
-
-5 minutes about the history of Crowbar at Dell
-
-# A Little More Advanced
-
-## Change Crowbar Default Network
-
- Uploaded on Sep 29, 2011 
-
-This explains how to change the default networking in Crowbar 1.0 from 192.168.124.xxx
-MUST BE DONE BEFORE INSTALL!
-NOTE: Changes in 1.1
-
-## OpenStack Essex Install using Crowbar (4 NIC version)
-https://www.youtube.com/watch?v=t_hnfYL8xYU&list=UU0CVIIVkyPTlTUWIZl21D9A&index=64
-
- Published on May 28, 2012 
-
-This deployment uses a special network configuraiton of 4 NICs in VMware workstation to get around VLAN limitations with VMware networking.
-
-
-## Creating Documentation in Crowbar 2.x
-https://www.youtube.com/watch?v=eWHeEWiOEvo&list=UU0CVIIVkyPTlTUWIZl21D9A&index=47
-
-Published on Jul 29, 2012 
-
-This video explains the process for adding and editing documentation in Crowbar2. This is an important community capability.
-
-## SUSEcon Dell Crowbar Rob
-
-Streamed live on Sep 21, 2012 
-
-## Crowbar Dev Tool ISO Build
-
-https://www.youtube.com/watch?v=fQDNFT2za7A&list=UU0CVIIVkyPTlTUWIZl21D9A&index=15
-
-Crowbar Devtool manages the barclamp dependencies for development and building Crowbar. This short video shows how to create an new ISO using the DevTool
-
-## Crowbar DevTool commit and push
-
-https://www.youtube.com/watch?v=T31tQbKhLL8&list=UU0CVIIVkyPTlTUWIZl21D9A&index=65
-
-
-DevTool to create a push request into the Crowbar project
-
-## Crowbar Dev Tool 2.0
-
-https://www.youtube.com/watch?v=vIQLK4MXcqg&list=UU0CVIIVkyPTlTUWIZl21D9A&index=34
-
-Published on Sep 16, 2012 
-
-For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the DevTool to make it easier for teams to use. This means we have eliminate submodules and allowed users to maintain multiple upstream repositories.
-
-# Advanced Users and Developers
-
-## Crowbar 2.0
+### Crowbar 2.0
 
 * Design Videos on [[Crowbar 2.0]] 
 * Dev Topics for Crowbar 2
@@ -107,9 +59,9 @@ For Crowbar 2 (and "Betty 1.5 & Wilma 1.6") we have substantially updated the De
 * Install Barclamps from TARs: [http://youtu.be/Bd06NUkwqek](http://youtu.be/Bd06NUkwqek)
 * Dev Tricks: [http://www.youtube.com/watch?v=6ZYoikaMQrs](http://www.youtube.com/watch?v=6ZYoikaMQrs)
 
-# Testing Topics
+## Testing Topics
 
-## Crowbar 2 BDD Training 2013-03-01
+### Crowbar 2 BDD Training 2013-03-01
 
 https://www.youtube.com/watch?v=DBtHheWt04c
 
@@ -119,9 +71,9 @@ https://www.youtube.com/watch?v=DBtHheWt04c
 Includes running dev web server and writing new tests.
 Audio has background noise - was recorded as live training.
 
-# Design
+## Design
 
-## Crowbar 2 Provisioner Review 2013-02-19
+### Crowbar 2 Provisioner Review 2013-02-19
 
 https://www.youtube.com/watch?v=_u6tY6cFpvM&list=UU0CVIIVkyPTlTUWIZl21D9A&index=4
 
@@ -129,7 +81,7 @@ https://www.youtube.com/watch?v=_u6tY6cFpvM&list=UU0CVIIVkyPTlTUWIZl21D9A&index=
 
 Victor Lowther takes us through how the Provisioner Barclamp works
 
-## Crowbar Data Model Review
+### Crowbar Data Model Review
 
 https://www.youtube.com/watch?v=NKIBzIcFbt0&list=UU0CVIIVkyPTlTUWIZl21D9A&index=3
 
