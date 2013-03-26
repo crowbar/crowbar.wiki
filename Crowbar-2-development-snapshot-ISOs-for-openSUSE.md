@@ -1,4 +1,4 @@
-The latest openSUSE 12.2 base ISO image of Crowbar 2 are [currently published regularly](http://download.opensuse.org/repositories/systemsmanagement:/crowbar:/2.0:/staging/images/).
+The latest openSUSE 12.2 and 12.3 based ISO images of Crowbar 2 are [currently published regularly](http://download.opensuse.org/repositories/systemsmanagement:/crowbar:/2.0:/staging/images/).
 
 The image there is always built from the most recent git checkouts.  Depending on how busy the [OBS (Open Build Service)](http://build.opensuse.org) is, it can take quite some time from when the latest git sources are pushed to it until the prepared ISO is dropped off at the above location.  More details are available on how [the `systemsmanagement:crowbar:2.0:staging` build service project is fed from github](https://en.opensuse.org/OpenStack_and_Crowbar_development_process).
 
@@ -9,8 +9,6 @@ When booting the ISO, it will wipe the first harddisk in you test machine (askin
     # /opt/dell/bin/install-crowbar-native.sh crowbar-dev.crowbar.site
 
 This will deploy all the barclamps, run the install actions and start a `chef-client` run to bring all the services up to allow clients to pxe boot the sledgehammer image. (Currently this is still the "zombie provisioner mode" that does not need any interaction with the crowbar API.)
-
-Unfortunately the final `chef-client` run during the install process is currently still failing.  There is already [a pull request to fix that](https://github.com/crowbar/barclamp-provisioner/pull/107).
 
 From here you can e.g. update a barclamps to the latest git checkout for development. Simply rsync the barclamp from you git checkout to the admin node and call:
 
