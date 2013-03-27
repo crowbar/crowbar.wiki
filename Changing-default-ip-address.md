@@ -11,7 +11,7 @@ These notes summarise what is shown [in this video](http://www.youtube.com/watch
 
 0. Edit the parameters under `"admin" : {…}` (You can ignore VLAN settings currently).
 
-0. Change the various settings (IP address, Subnet, etc). Note that there should be a value for `router`, however the installer doesn't currently use it. There are different DHCP ranges:
+0. Change the various settings (IP address, Subnet, etc). See the help desks https://github.com/crowbar/barclamp-network/blob/master/doc/barclamps/crowbar/network.md. There are different DHCP ranges:
 
 	* **`admin`: this is the IP range for crowbar administrative nodes.**
 	* `dhcp`: this is the IP range for nodes receiving/changing roles via discovery and control process
