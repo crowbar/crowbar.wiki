@@ -1,6 +1,7 @@
 This document aims to cover the various Crowbar automated test suites contained within the Crowbar git repos.  Automated execution of these test suites e.g. via CI infrastructure is context-dependent and falls outside the scope of this document - please see [[Continuous Integration]] for futher details.
 
-**FIXME: this document is being moved** to the `doc/devguide/` subdirectories of the [`crowbar`](https://github.com/crowbar/crowbar/tree/master/doc/devguide/testing) and [`barclamp-crowbar`](https://github.com/crowbar/barclamp-crowbar/tree/master/doc/devguide/testing) repositories.
+**FIXME: this document is being moved** to the `doc/devguide/` subdirectory of the [`crowbar`](https://github.com/crowbar/crowbar/tree/master/doc/devguide/testing.md) repository.  There are
+auxiliary pages in the `doc/devguide/` subdirectory of other barclamps, e.g. [`barclamp-crowbar`](https://github.com/crowbar/barclamp-crowbar/tree/master/doc/devguide/testing).
 
 ## Existing test coverage
 
