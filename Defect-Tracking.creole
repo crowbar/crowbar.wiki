@@ -1,44 +1,46 @@
-This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar IRC channel. Updated 7/24/2012
+This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar IRC channel. Updated 5/16/2013
 
 
 
 | Formatted ID | Creation Date | Name | State |
-| DE162 | Jul 18, 2011 | Crowbar UI https is not supported for (FROM DE67) | Deferred |
-| DE407 | Oct 11, 2011 | Nodes in Ready Retrying that are turned off stay flashing red | Deferred |
-| DE482 | Nov 16, 2011 | Nova floating and fixed must be proper subnets - Nova Failed to install | Deferred |
-| DE518 | Dec 1, 2011 | Nova: euca2ools not installed by default on fresh nova deploy (doc) | Deferred |
-| DE527 | Dec 5, 2011 | Nodes that are not managed by the admin are permitted to register with Chef | Deferred |
-| DE600 | Dec 13, 2011 | UI: apply proposal button is sync - the page doesn't refresh until proposal fully applied | Deferred |
-| DE617 | Dec 15, 2011 | UI: Drag and drop is not enabled in IE8 | Deferred |
-| DE622 | Dec 17, 2011 | Swift: not all ring parameters updated | Deferred |
-| DE630 | Jan 4, 2012 | Bond0 moved to Bond1 when Public added requiring a reboot | Deferred |
-| DE695 | Feb 27, 2012 | GUI - Number of drives is actually number of discovered volumes | Deferred |
-| DE749 | Mar 29, 2012 | error message when proposal queued waiting for dependency is misleading | Deferred |
-| DE753 | Apr 4, 2012 | Nova proposal queued waiting for "" instance of glance, if no glance proposal exists (using defaults) | Deferred |
-| DE776 | Apr 26, 2012 | Mass Delete/Reset/Update in the GUI | Deferred |
-| DE791 | May 3, 2012 | Switch View shows the virtual switches | Deferred |
-| DE802 | May 8, 2012 | can't use knife ssh on nodes that are waiting to be allocated | Deferred |
-| DE811 | May 8, 2012 | Removal of Slave node in bonded mode causes loss of connectivity | Deferred |
-| DE815 | May 9, 2012 | team_mode is required for all conduits | Deferred |
-| DE817 | May 9, 2012 | Delete node does not delete Nagios and Ganglia instances | Deferred |
-| DE826 | May 10, 2012 | Log export attempts to include logs from nodes in Discovered state | Deferred |
-| DE828 | May 11, 2012 | node failed to find private key after reset | Deferred |
-| DE830 | May 11, 2012 | Download of log export randomly downloads incomplete archive in IE 8 | Deferred |
-| DE837 | May 11, 2012 | Network barclamp libraries attempt to save nodes that aren't the running node | Deferred |
-| DE842 | May 15, 2012 | Reset then allocate goes thru two installs | Deferred |
-| DE846 | May 18, 2012 | swift fails if proxy installed on storage node | Deferred |
-| DE879 | Jun 14, 2012 | Horizon cannot be deployed without Nova - Internal Server Error - Dashboard with Swift only Deployment - | Deferred |
-| DE888 | Jun 22, 2012 | GUI Confusion - Successful application in the Gui - Success is in Red | Deferred |
-| DE897 | Jun 25, 2012 | Intermintent - # disks show as -1 on admin node on VmWare | Deferred |
-| DE898 | Jun 25, 2012 | Feature Request: Reset Button needs to keep information | Deferred |
-| DE899 | Jun 25, 2012 | Reset Nodes after rediscover still has links for Nagios/Ganglia on Dashboard | Deferred |
-| DE900 | Jun 25, 2012 | Selecting Raw when drives sda/sdb/sdc are all mounted in use causes Nova to fail to deploy | Deferred |
-| DE904 | Jun 26, 2012 | Multijson encode is depricated - This error is on install of Admin node | Deferred |
-| DE911 | Jun 27, 2012 | Feature Req: There are no indicators that Chef-Client failed | Deferred |
-| DE915 | Jun 28, 2012 | Redhat Network Warning during Install - CAP_SYS_MODULE | Deferred |
-| DE921 | Jun 29, 2012 | Feature Request: Need crowbar restart button on Import Barclamp page | Deferred |
-| DE928 | Jul 3, 2012 | qemu-kvm reports depricated in trunk | Deferred |
-| DE936 | Jul 10, 2012 | nova-volume raw select first disk does not select the physically first disk | Deferred |
-| DE938 | Jul 16, 2012 | can't remove client nodes from nagios proposal | Submitted |
-| DE954 | Aug 14, 2012 | [Field Reported] Keystone has the Admin IP assigned in DB for Public IP | Submitted |
-| DE955 | Aug 16, 2012 | rsyslog issue - reported by Adam Spiers (SUSE) on the github issue tracking list | Submitted |
+| DE1209 | May 14, 2013 | Nova barclamp needs to be cleaned up | Submitted |
+| DE1210 | May 14, 2013 | crowbar chef UI heading | Submitted |
+| DE1212 | May 14, 2013 | rabbitmq showed queed and now it does not | Submitted |
+| DE67 | Jun 20, 2011 | INSTALL: connecting with HTTPS produces bad SSL message error | Open |
+| DE632 | Jan 4, 2012 | Timezone hardcoded to US/Central, and not configurable | Open |
+| DE1015 | Oct 3, 2012 | Success status lines on gui in different color than error messages | Open |
+| DE1022 | Oct 10, 2012 | MTU enabled with Bonded 10G fails to install | Open |
+| DE1040 | Nov 9, 2012 | if there are powered off nodes, with BMC's addresses in the crowbar range, duplicate IP's are assgined | Open |
+| DE1057 | Dec 4, 2012 | Openstack Dashboard login fails for certain deployments | Open |
+| DE1070 | Dec 10, 2012 | eqlx driver error path produces double exception | Open |
+| DE1118 | Feb 13, 2013 | nodes with multiple NIC's pause during RHEL install | Open |
+| DE1142 | Mar 20, 2013 | Nova Dashboard URL using internal only | Open |
+| DE1143 | Mar 21, 2013 | Hadoop installs the PostGRE DB to the Edge Node | Open |
+| DE1149 | Apr 3, 2013 | user guide link 404's on github | Open |
+| DE1159 | Apr 29, 2013 | Chef UI login page | Open |
+| DE1166 | May 1, 2013 | Need to remove SQLlite option from Quantum barclamp | Open |
+| DE1167 | May 1, 2013 | UI group status not updated correctly | Open |
+| DE1174 | May 6, 2013 | Hadoop 2.3 : Need to discuss/support the notion of rack_id in Crowbar. | Open |
+| DE1176 | May 6, 2013 | Can't create a new group in Crowbar | Open |
+| DE1179 | May 7, 2013 | Cinder UI | Open |
+| DE1180 | May 7, 2013 | cinder UI | Open |
+| DE1181 | May 7, 2013 | NoVNC console does not work | Open |
+| DE1182 | May 7, 2013 | Rabbit MQ does not default a PWD. | Open |
+| DE1183 | May 7, 2013 | Glance- Backing type swift (UI) | Open |
+| DE1184 | May 7, 2013 | Quantum DB back-end (UI) | Open |
+| DE1185 | May 7, 2013 | Network options are also in the Nova barclamp as well as Quantum | Open |
+| DE1186 | May 7, 2013 | Nova Barclmap (UI) Cinder should not be true/false | Open |
+| DE1187 | May 7, 2013 | SSH does not work | Open |
+| DE1191 | May 7, 2013 | Warnings in Nagios | Open |
+| DE1192 | May 7, 2013 | Online Help link in Crowbar goes to an outdated URL | Open |
+| DE1193 | May 7, 2013 | UI and Crowbar does not enforce single proposal | Open |
+| DE1195 | May 8, 2013 | Cinder Proposal fails to apply with "type" set to "local" | Open |
+| DE1196 | May 8, 2013 | Quantum flat network issues | Open |
+| DE1198 | May 9, 2013 | DHCP server listens on all networks | Open |
+| DE1199 | May 9, 2013 | chef-server process is listening all interfaces | Open |
+| DE1200 | May 9, 2013 | Config files with passwords are world readable | Open |
+| DE1201 | May 9, 2013 | Logging Levels are set to maximum in the Quantum.conf file | Open |
+| DE1203 | May 10, 2013 | Swift fails to deploy | Open |
+| DE1204 | May 10, 2013 | Converting from eth0 to Bond0 | Open |
+| DE1205 | May 13, 2013 | Nova Dashboard shown in incorrect order | Open |
+| DE1208 | May 14, 2013 | Unable to login to Horizon if Cinder installed on non-controller machine | Open |
