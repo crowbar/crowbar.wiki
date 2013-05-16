@@ -1,3 +1,5 @@
+This page assumes a basic level of familiarity with [Openstack Networking](http://docs.openstack.org/trunk/openstack-network/admin/content/ch_preface.html).
+
 To start with, the Chef cookbooks for Openstack Networking that Pebbles uses will have support for operating in 3 modes:
 
  * Flat mode
