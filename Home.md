@@ -12,6 +12,9 @@ Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://d
 
 We are working to make this wiki complete, please help us out by updating the content!
 
+###Current Release
+The release currently under development is [[Pebbles]], which will be the base of our next [[Openstack Grizzly]] and [[Cloudera Hadoop]] solutions.  It is based on the Crowbar 1.x codebase.
+
 ## News & Events
 
 Crowbar is currently undergoing a refactoring effort on the trunk (`master` branch). The stable branch is "Fred".
