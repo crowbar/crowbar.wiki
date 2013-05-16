@@ -1,0 +1,6 @@
+[[Pebbles]] is the name of the Crowbar release currently under development.  It is currently targeted to be the final release of Crowbar based on the 1.x codebase.  It will support an [[Openstack Grizzly]] solution running on top of Ubuntu 12.04 LTS and a [[Cloudera Hadoop]] solution running on top of either RHEL 6.4 or CentOS 6.4.
+
+Some notable changes from the earlier [[Fred]] based releases include:
+ * Updates to the provisioner and deployer to allow installing non-admin nodes either in BIOS mode or UEFI mode.  The admin node still must be deployed in BIOS mode for now -- this is due mainly to the build process not knowing how to build an ISO that boots properly on a UEFI enabled system.
+ * A backport of the network cookbook from the [[Crowbar 2.0]] release.  This allows Crowbar to have much finer grained control over how it creates and manages [[conduit-based networks]], and confines all network manipulation to happen during the compile phase of a chef-client run, making it easier to recover from an unexpected loss of network connectivity.
+ * RHEL and CentOS support was updated from 6.2 to 6.4, and we have support for building on Fedora 18.
