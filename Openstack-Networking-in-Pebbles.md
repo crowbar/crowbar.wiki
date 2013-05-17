@@ -58,7 +58,7 @@ Flat mode is the simplest useful mode that Quantum can operate in.  It assumes t
         inet6 fe80::5054:ff:fe12:340e/64 scope link 
            valid_lft forever preferred_lft forever
 
-All traffic in between the instances will wind up travelling over bond0.500, which was created for the nova_fixed network.  When the nova-compute role as applied to this node, it will wind up transforming the network configuration into
+All traffic in between the instances will wind up travelling over bond0.500, which was created for the nova_fixed network.  When the nova-compute role is applied to this node, it will wind up transforming the network configuration into
 
     root@hypo:~# ip addr show
     1: lo: <LOOPBACK,UP,LOWER_UP> mtu 16436 qdisc noqueue state UNKNOWN 
