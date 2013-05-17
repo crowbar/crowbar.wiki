@@ -14,7 +14,7 @@ The [[Network Barclamp]] in Crowbar is responsible for creating and managing net
 
 The [[Openstack Networking Barclamp]] in Crowbar is responsible for creating the OVS bridges that Openstack Networking will need on top of the appropriate device. 
 
-For the discussion of the rest of the modes, assume that the network barclamp has [this configuration](https://github.com/crowbar/crowbar/blob/master/test_framework/network-team.json) and a starting network  configuration of:
+For the discussion of the rest of the modes, assume that the network barclamp has [this configuration](https://github.com/crowbar/crowbar/blob/master/test_framework/network-team.json) and a starting network  configuration of the following on a node that will become an OpenStack Compute node:
 
     root@hypo:~# ip addr show 
     1: lo: <LOOPBACK,UP,LOWER_UP> mtu 16436 qdisc noqueue state UNKNOWN 
@@ -31,6 +31,7 @@ For the discussion of the rest of the modes, assume that the network barclamp ha
     4: eth2: <BROADCAST,MULTICAST> mtu 1500 qdisc pfifo_fast state DOWN qlen 1000
         link/ether 52:54:00:12:34:0f brd ff:ff:ff:ff:ff:ff
 
+Note that the above configuration is shown before the network barclamp applies it's configuration to the node, so no bond has been created yet.
 
 ## Flat mode
 
@@ -98,9 +99,9 @@ All traffic in between the instances will wind up travelling over bond0.500, whi
         inet6 fe80::c4a5:3cff:fe84:c14d/64 scope link 
            valid_lft forever preferred_lft forever
 
-with bond0.500 bound to br-fixed to provide connectivity between the instances and the physical network that the tenant traffic should run on.  Per our usual configuration, we run the tenant traffic on vlan 500, but it can be run over a dedicated physical network as well if the conduit mapping allows it.
+with bond0.500 bound to br-fixed to provide connectivity between the instances and the physical network that the tenant traffic should run on.  This binding can be seen by running "sudo ovs-vsctl show" on the compute node.  Per our usual configuration, we run the tenant traffic on vlan 500, but it can be run over a dedicated physical network as well if the conduit mapping allows it.
 
-You may also note that br-fixed does not have an IP address attached to it -- we do this deliberatly in an effort to segregate tenant traffic from everything else.
+You may also note that br-fixed does not have an IP address attached to it -- we do this deliberately in an effort to segregate tenant traffic from everything else.
 
 ## GRE tunneling mode
 
