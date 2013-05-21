@@ -33,6 +33,8 @@ For the discussion of the rest of the modes, assume that the network barclamp ha
 
 Note that the above configuration is shown before the network barclamp applies it's configuration to the node, so no bond has been created yet.
 
+By default, all of the networks created for Openstack Networking by Crowbar do not have connectivity to the outside world.  Instead, we allocate an IP address for the public network to any nodes that run the quantum server service, and we create a virtual router that allows for the usual floating IP address mechanism to work.  Under any of the modes, if you want to talk to a tenant from anything other than another tenant, you must add a floating IP address to that tenant.
+
 ## Flat mode
 
 Flat mode is the simplest useful mode that Quantum can operate in.  It assumes that all the VM instances that Openstack Compute creates will share a single flat network, which is usually bound to a dedicated physical network.  Flat mode does not allow for tenant segregation at the network level.  In flat mode, the network barclamp will transform the starting config into
@@ -211,4 +213,10 @@ As you can see, br-tunnel is bound to its peers at 192.168.130.11, 192.168.130,1
 
 ## Tenant VLAN mode
 
-TBA
+In order to operate in tenant VLAN mode, you must:
+
+ 1 Define a conduit that does not share the same underlying physical nics with anything else.
+ 2 Configure the nova_fixed network to use that conduit, and make sure that the use_vlan and use_bridge settings in nova_fixed are set to false.
+ 3 Configure the physical switches to allow VLAN tagged traffic in the range you want to be able to travel over the ports attached to the nics bound in step 1.
+
+Once that is finished, Tenant VLAN mode should be operable.
