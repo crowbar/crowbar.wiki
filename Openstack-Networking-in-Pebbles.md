@@ -33,7 +33,7 @@ For the discussion of the rest of the modes, assume that the network barclamp ha
 
 Note that the above configuration is shown before the network barclamp applies it's configuration to the node, so no bond has been created yet.
 
-By default, all of the networks created for Openstack Networking by Crowbar do not have connectivity to the outside world.  Instead, we allocate an IP address for the public network to any nodes that run the quantum server service, and we create a virtual router that allows for the usual floating IP address mechanism to work.  Under any of the modes, if you want to talk to a tenant from anything other than another tenant, you must add a floating IP address to that tenant.
+By default, all of the networks created for Openstack Networking by Crowbar do not have connectivity to the outside world.  Instead, we allocate an IP address for the public network to any nodes that run the quantum server service, and we create a virtual router that allows for the usual floating IP address mechanism to work.  Under any of the modes, if you want to talk to an instance from anything other than another instance, you must add a floating IP address to that instance.
 
 ## Flat mode
 
