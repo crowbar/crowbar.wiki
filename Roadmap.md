@@ -6,10 +6,13 @@ For current and planned future activity, see [[development]].
 
 # Releases & Sprints (reverse chronological order)
 
-## (in process) [[Crowbar 2.0]]
+## (in progress) [[Crowbar 2.0]]
 * See [[Crowbar 2.0]] page for details
 
-## (in process) v1.6 "Wilma": Cloudera Hadoop Update
+## (in progress) v1.6 "Pebbles"
+* Grizzly-based release
+
+## v1.? "Wilma": Cloudera Hadoop Update
 * UEFI booting for >2 TB disk drives
 
 ## v1.5 "Betty": OpenStack Essex 2
