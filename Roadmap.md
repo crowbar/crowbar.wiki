@@ -12,8 +12,20 @@ For current and planned future activity, see [[development]].
 ## (in progress) v1.6 "Pebbles"
 * Grizzly-based release
 
-## v1.? "Wilma": Cloudera Hadoop Update
+## Hadoop 2.3 Release (in progress)  
+### based on "Pebbles" 1.6 Crowbar
+* Incorporates Cloudera Manager 4.5.2, Impala 1.0 GA
+* RedHat 6.4 / Centos 6.4 update
+
+## Hadoop 2.2 Release 
+### based on "Wilma" Crowbar
+* Incorporates CDH 4.2 and Cloudera Manager 4.5 
+* Incorporates Cloudera Navigator and BDR 
+
+## Hadoop 2.1 Release 
+### based on "Fred" Crowbar
 * UEFI booting for >2 TB disk drives
+* support for PowerEdge C8000 hardware
 
 ## v1.5 "Betty": OpenStack Essex 2
 * Update to include latest Essex bits
