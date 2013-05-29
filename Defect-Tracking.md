@@ -1,6 +1,6 @@
 This is a list of some of the Defects that we are currently tracking. If you have any questions please ask on the Crowbar IRC channel. Updated 5/29/2013
 
-
+----
 
 | Formatted ID | Creation Date | Name | State |
 | DE1100 | Jan 15, 2013 | duplicate nodes in Chef (only) after a delete | Deferred |
