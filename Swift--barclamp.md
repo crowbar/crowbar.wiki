@@ -21,9 +21,6 @@ Once you’ve ensured the above is ok, just create a proposal for swift, choose 
 We encourage you to create several swift-storage nodes, as well as several swift-proxy nodes.  swift-dispersion and swift-ring-compute both need to be on the same hosts that are also of role swift-proxy.
 
 ## Testing your swift-proxy installation
-The following is copied and further detailed here:
-
-Hey You!
 
 You got Swift Object Storage all setup with multiple swift-proxy and swift-storage nodes.  You've got it authenticating against Keystone.  Isn't Crowbar helpful?  Now how can the skeptic test it?  Things have changed with Grizzy - these are the commands that work:
 
