@@ -13,10 +13,87 @@ A few quick tidbits and a warning:
 1. You need to have at least as many storage nodes as zones (the defaults are currently setup for easy testing w/ just 2 storage nodes)
 1. The default disk <-> zone mapping is pretty rudimentary, and uses a simple round robin scheme… 
 1. If you choose to use keystone authentication, you must first install keystone and its dependencies
-1. Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
+1. Pre-Pebbles (Crowbar 1.6): Swift-proxy and swift-proxy-acct are almost the same, with the distinction that swift-proxy-acct has swauth account management enabled. You probably want the –acct if you’re deploying w/ swauth
+1. In Pebbles, Crowbar 1.6, swift-proxy-acct is not available.  Keystone authentication is your only option.
 
 Once you’ve ensured the above is ok, just create a proposal for swift, choose your nodes and have at it ;)
-All that said, I’m chasing an issue where you need to run a few chef-client runs manually on the storage nodes, then the proxy nodes to get the deployment to a full working state. Should be fixed shortly.
+
+We encourage you to create several swift-storage nodes, as well as several swift-proxy nodes.  swift-dispersion and swift-ring-compute both need to be on the same hosts that are also of role swift-proxy.
+
+## Testing your swift-proxy installation
+The following is copied and further detailed here:
+
+Hey You!
+
+You got Swift Object Storage all setup with multiple swift-proxy and swift-storage nodes.  You've got it authenticating against Keystone.  Isn't Crowbar helpful?  Now how can the skeptic test it?  Things have changed with Grizzy - these are the commands that work:
+
+0) ssh into one of your swift-proxy boxen
+
+check to see that you can authenticate at all with default parameters:
+
+1) $ swift -V 2 -A http://<keystone server>:5000/v2.0 -U admin:admin -K crowbar --verbose stat
+
+2) Create a nice sized file with plenty of randomness and grab a checksum:
+
+crowbar@d08-00-27-cf-03-a3:~$ dd if=/var/log/syslog of=garbage count=2000
+1547+1 records in
+1547+1 records out
+792094 bytes (792 kB) copied, 0.0132542 s, 59.8 MB/s
+crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
+6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
+
+ # authenticate, create container, create object, put all the verbose output into create_object file
+
+$ swift -V 2 -A http://<keystone server>:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
+
+ # inspect create_object file, note proxy written to in last stanza
+
+DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
+
+ # edit curl statement to get the file from the other proxy
+ # note changes:
+ #  -o is the output filename: garbage_new
+ #   ip address of other swift-proxy
+ #   adding -k to overlook ssl certificate issues
+ #   removing -i so we don't get http headers in our new file
+ #   changing -X PUT to -X GET
+
+crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv
+
+ # desired output:
+(none)
+
+ # compare the new and old files:
+crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage*
+6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
+6f23ae4396da7ffdfcfd7d61ae7a0862  garbage_new
+
+Same contents!
+
+ # edit curl statement again to test that the change of host really works
+ # by creating an intentional host connect timeout
+ # note changes:
+ #   change ip address of swift-proxy (to a host that is not running swift-proxy)
+
+
+crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv ... [snip]
+
+ # desired output:
+
+curl: (7) couldn't connect to host
+
+## extra notes, to find your swift service endpoints:
+
+$ keystone --os-username 'admin' --os-password 'crowbar'  --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 service-list
+
+| dbf1153ac0ec4f918feec60a486aaed7 |    swift    | object-store | Openstack Swift Object Store Service |
+
+$ keystone --os-username 'admin' --os-password 'crowbar' --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 endpoint-list
+
+| c58b89d2ee6642d98457912ab5ea9a9b | RegionOne | https://192.168.126.4:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.84:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.84:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
+| cf159ffa086f475487043db5584af158 | RegionOne | https://192.168.126.2:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.82:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.82:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
+
+
 
 
 
