@@ -28,7 +28,7 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
 check to see that you can authenticate at all with default parameters:
 
-1) $ swift -V 2 -A http://<keystone server>:5000/v2.0 -U admin:admin -K crowbar --verbose stat
+1) $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose stat
 
 2) Create a nice sized file with plenty of randomness and grab a checksum:
 
@@ -41,7 +41,7 @@ crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
 
  # authenticate, create container, create object, put all the verbose output into create_object file
 
-$ swift -V 2 -A http://<keystone server>:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
+$ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
 
  # inspect create_object file, note proxy written to in last stanza
 
@@ -91,7 +91,7 @@ $ keystone --os-username 'admin' --os-password 'crowbar' --os-tenant-name admin 
 | cf159ffa086f475487043db5584af158 | RegionOne | https://192.168.126.2:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.82:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.82:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
 
 
-
+# HISTORICAL:
 
 
 
