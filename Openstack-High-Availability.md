@@ -25,3 +25,5 @@ Many of the architectural designs presented in this document are in alignment wi
 [Dashboard (Horizon)](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability-Dashboard-Horizon)
 
 [Image Service (Glance)](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Image-Service-Glance)
+
+[Identity service (Keystone)](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Identity-Service---Keystone)
