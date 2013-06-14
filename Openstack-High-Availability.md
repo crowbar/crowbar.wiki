@@ -17,3 +17,4 @@ The reader of this document is assumes to be familiar with OpenStack components 
 The initial version of this document is primarily focused on the Grizzly release of OpenStack, but also takes into account the direction of the community’s long-term roadmap as it moves towards the Havana release and beyond. 
 
 Many of the architectural designs presented in this document are in alignment with suggested architecture designs contained in the OpenStack High-Availability Guide and also best practices with in the IT industry today.
+[Physical Architecture](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability---Physical-Architecture)
