@@ -1,3 +1,5 @@
+Author = Keith Tobin Keith_Tobin@dell.com
+
 In this document we set out the high-level architecture and the architectural requirements for a high-availability implementation of OpenStack Nova. This document does not address the physical hardware, management, operations, or the swift object storage. It does not focus on the details of implementation of the architecture presented as these will be covered in separate documents and delivered as part of an agile approach. The document will be delivered using an agile methodology and contain just enough information to enable the development teams to start sprint planning. As the development cycle matures, each section in the document will be fleshed further out. This approach enables the development and infrastructure teams’ pipelines to start being filled. At a high level, the following is a list of focus areas:
 
 * Stage 1 - Database high-availability
