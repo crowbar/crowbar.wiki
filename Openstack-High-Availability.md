@@ -19,4 +19,5 @@ The initial version of this document is primarily focused on the Grizzly release
 Many of the architectural designs presented in this document are in alignment with suggested architecture designs contained in the OpenStack High-Availability Guide and also best practices with in the IT industry today.
 
 [Physical Architecture](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability---Physical-Architecture)
+
 [Logical Architecture](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability-Logical-Architecture)
