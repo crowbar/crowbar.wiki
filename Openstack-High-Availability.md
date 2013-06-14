@@ -21,3 +21,5 @@ Many of the architectural designs presented in this document are in alignment wi
 [Physical Architecture](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability---Physical-Architecture)
 
 [Logical Architecture](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability-Logical-Architecture)
+
+[Dashboard (Horizon)](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability-Dashboard-(Horizon))
