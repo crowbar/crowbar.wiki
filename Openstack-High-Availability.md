@@ -35,3 +35,5 @@ Many of the architectural designs presented in this document are in alignment wi
 [RabbitMQ](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-RabbitMQ)
 
 [Database](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Database)
+
+[Load Balancer](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Load-Balancer)
