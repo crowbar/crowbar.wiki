@@ -39,7 +39,7 @@ _note:_ use sudo as instructed.  Do not use the Dev tool as root!
    1. For Trunk CB2 Dev on Ruby 1.9 you need the following
       1. `sudo update-alternatives --config ruby` (to make Ruby 1.9.1 the default. ruby -v will report version 1.9.3)
       1. `sudo update-alternatives --config gem` (to make Gem 1.9 the default, gem -v will report version 1.9)
-      1. `sudo gem install ruby1.9.1-dev`
+      1. `sudo gem install ruby1.9.1-dev builder`
       1. continue with steps below
 1. `sudo gem install json net-http-digest_auth kwalify bundler rake rcov rspec`
 1. `git clone https://github.com/crowbar/crowbar.git`
