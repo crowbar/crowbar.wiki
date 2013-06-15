@@ -11,6 +11,6 @@ Keystone can be back-ended by a number of providers such as AD, LDAP, etc. In th
 * Native out-of-the-box MySQL
 * Active Directory
 
-Keystone uses a MySQL database to store persistent data. In this architecture, to ensure high-availability and resilience, Keystone will be using the Percona MySQL deployment outlined in the Database section. 
+Keystone uses a MySQL database to store persistent data. In this architecture, to ensure high-availability and resilience, Keystone will be using the Percona MySQL deployment outlined in the [Database](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Database) section. 
 
 The resilience and high-availability of Active Directory when used as a Keystone backend is outside the scope of this document. But where the AD instance itself is resilient and highly-available, the design presented here is such that the complete integrated solution of Keystone and AD will meet all the requirements for resilience and high-availability. An important factor in maintain resilience and high availability is inter-connect between AD and Keystone. This inter-connect must also be resilient and highly available.
