@@ -31,3 +31,5 @@ Many of the architectural designs presented in this document are in alignment wi
 [Networking (Quantum)](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Networking---Quantum)
 
 [Compute (Nova)](https://github.com/crowbar/crowbar/wiki/Openstack-High-Availability-Compute---Nova)
+
+[RabbitMQ](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-RabbitMQ)
