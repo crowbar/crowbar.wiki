@@ -14,7 +14,7 @@ This architectural arrangement has two levels of load-balancing, incoming SQL qu
 
 There are other SQL solutions that we will be looking at but in the first instance we have focused on MySQL Percona. Other SQL products we will look into are:
 
-* MySQL Percona
+* [MySQL Percona](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Database-Percona)
 * MySQL Galera
 * Postgres
 
