@@ -37,3 +37,5 @@ Many of the architectural designs presented in this document are in alignment wi
 [Database](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Database)
 
 [Load Balancer](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Load-Balancer)
+
+[Deployment Barclamps](https://github.com/crowbar/crowbar/wiki/OpenStack-High-Availability-Deployment-Barclamps)
