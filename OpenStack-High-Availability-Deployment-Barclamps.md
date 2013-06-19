@@ -1,6 +1,6 @@
 This section outlines the barclamps required and the barclamp functionality required to realize the high-availability architecture presented in the document. The following diagram gives a visual list of the barclamps required:
 
-%diagram here
+![Image 13](http://farm4.staticflickr.com/3707/9084262670_375b6cbbd6_z.jpg)
 
 ## network-barclamp
 Responsible for the install and configuration of the network each nodes on the system. This barclamp exist in Crowbar today. 
