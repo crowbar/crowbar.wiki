@@ -1,6 +1,6 @@
 For more information, please consult the [[Crowbar Deployment Guide|https://github.com/crowbar/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf]].
 
-If you wish to [change the default IP address](https://github.com/crowbar/crowbar/wiki/Changing-default-ip-address) for crowbar [[see here first|Changingdefaultipaddress]].
+If you wish to [change the default IP address](https://github.com/crowbar/crowbar/wiki/Changing-default-ip-address) for crowbar [see here first](https://github.com/crowbar/crowbar/wiki/Changing-default-ip-address).
 
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
