@@ -1,6 +1,6 @@
 For more information, please consult the [[Crowbar Deployment Guide|https://github.com/crowbar/barclamp-crowbar/raw/master/crowbar_framework/public/crowbar_deployment_guide.pdf]].
 
-If you wish to [[change the default IP address|Changingdefaultipaddress]] for crowbar [[see here first|Changingdefaultipaddress]].
+If you wish to [change the default IP address](https://github.com/crowbar/crowbar/wiki/Changing-default-ip-address) for crowbar [[see here first|Changingdefaultipaddress]].
 
 After you have completed the [[Build Crowbar.ISO]] step, you are ready to install Crowbar!
 
@@ -21,7 +21,7 @@ Universal Time is now:  Thu Jul 19 21:17:30 UTC 2012.
 </pre>
 
 1. Make sure the date/time is synchronized `date MMDDHHMM`
-1. If you want to change the default IP ranges (192.168.124.x) or VLANs (100, 300, 500, etc), read [[change the default IP address|Changingdefaultipaddress]]
+1. If you want to change the default IP ranges (192.168.124.x) or VLANs (100, 300, 500, etc), read [Change default IP address](https://github.com/crowbar/crowbar/wiki/Changing-default-ip-address)
    1. For a VMware installation of OpenStack, we recommend using FOUR host-only networks and turn off VLANs in the network.json file
    1. For installation on physical equipment, please review the network.json file and ensure that you are matching the network VLAN maps
 1. Go to the install directory
