@@ -2,5 +2,4 @@ Compute nodes are the workhorse of OpenStack. Compute is the component that supp
 
 The Compute nodes use remote ISCSI storage for VM ephemeral volumes. The advantage of storing the ephemeral volume on remote storage is that when a Compute node failure occurs, the VMs can be restarted on other available Compute nodes in the cluster. 
 
-%Diagram here
-
+![Image 06](http://farm4.staticflickr.com/3739/9084262566_5ffae563d5_z.jpg)
