@@ -1,10 +1,10 @@
 Quantum is responsible for providing the OpenStack tenants with networking capabilities. Quantum achieves this by creating a Quantum API which abstracts the underlying network. In the following architecture, we use the OVS (Open vSwitch) plugin to provide the physical network implementation of quantum networking. 
 
-%diagram here
+![Image 04](http://farm4.staticflickr.com/3756/9082041549_07143a9637_z.jpg)
 
 This architecture employs an active/active configuration for the Quantum servers. The Quantum server component is installed on three or more server nodes. This arrangement provides an enterprise level of resilience and ensures that a split-brain situation will not occur. The Quantum server components are placed behind the system load-balancer to balance incoming HTTP requests. In the event of a failed node, the load-balancer will remove the node from its list of nodes available to handle requests and incoming HTTP requests will be distributed between the remaining nodes.
 
-%Diagram here
+![Image 05](http://farm4.staticflickr.com/3739/9084262566_5ffae563d5_z.jpg)
 
 The Quantum server nodes will use the system Database outlined in this document. This Percona MySQL database is resilient and highly available, and meets the requirements outlined.
 
