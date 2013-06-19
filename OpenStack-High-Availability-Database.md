@@ -8,7 +8,7 @@ The database is a foundation component for many OpenStack components. It acts as
 
 Percona MySQL is deployed and configured on three or more nodes to form a database cluster. The following diagram shows a logical view of the deployed architecture:
 
-%Diagram here
+![Image 07](http://farm8.staticflickr.com/7351/9082041461_f55b47d3f8_z.jpg)
 
 This architectural arrangement has two levels of load-balancing, incoming SQL queries are first balanced on a per-session basis to the HAProxy load balancers in the second layer. This is achieved using a combination of [OSPF](http://en.wikipedia.org/wiki/Open_Shortest_Path_First) and [Quagga](http://www.nongnu.org/quagga/). The second stage load-balancing uses HAProxy to balance incoming SQL queries to the nodes in the third layer. The third layer is the MySQL node running on each server node.
 
