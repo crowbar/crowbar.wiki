@@ -4,22 +4,34 @@ This is a list of some of the Defects that we are currently tracking. If you hav
 
 
 | Formatted ID | Creation Date | Name | State |
-| DE986 | Sep 11, 2012 | Problem using unallocated system as Nova Volume | Doc | 
-| DE978 | Sep 6, 2012 | nagios pid file fail to read | Doc | 
-| DE806 | May 8, 2012 | Alias name match prevention is fooled by capitalization - can cause BIND failure | Doc | 
-| DE476 | Nov 9, 2011 | network barclamp dosesn't clean up vlan interface on node when switching from signle to dual | Doc | 
+| DE1302 | Jun 18, 2013 | Barclamp Create and Edit button labels have different font sizes. | Deferred | 
+| DE1304 | Jun 18, 2013 | (Copy of) Barclamp Create and Edit button labels have different font sizes. | Deferred | 
+| DE1296 | Jun 17, 2013 | bluepill status - Server not running (1293 orig defect) | Deferred | 
+| DE1293 | Jun 14, 2013 | bluepill status - Server not running | Deferred | 
+| DE1276 | Jun 12, 2013 | Cloudera Manager License Key (Optional) field in Clouderamanager barclamp Create/Edit UI should display more than one line. | Deferred | 
+| DE1277 | Jun 12, 2013 | Cloudera Manager License Key (Optional) field in the Clouderamanager barclamp Create/Edit UI extends beyond the browser frame in Chrome. | Deferred | 
+| DE1241 | May 29, 2013 | Add UUID consistency checking to configure-disks.rb. | Deferred | 
+| DE1242 | May 29, 2013 | Improve disk formatting robustness and error handling (mkfs.ext4) in configure-disks.rb. | Deferred | 
+| DE1235 | May 24, 2013 | not enforiceing required roles | Deferred | 
+| DE1225 | May 17, 2013 | opening create proposal automatically creates one | Deferred | 
+| DE1229 | May 17, 2013 | closing UI proposal automatically jumps to all barclamps view | Deferred | 
+| DE1174 | May 6, 2013 | Hadoop 2.3 : Need to discuss/support the notion of rack_id in Crowbar. | Deferred | 
+| DE1161 | Apr 30, 2013 | All files that are managed by crowbar need to be marked | Deferred | 
+| DE1155 | Apr 10, 2013 | crowbar automatically chooses a node for cinder without checking that a node has more than 1 disk | Deferred | 
+| DE1143 | Mar 21, 2013 | Hadoop installs the PostGRE DB to the Edge Node | Deferred | 
+| DE1100 | Jan 15, 2013 | duplicate nodes in Chef (only) after a delete | Deferred | 
 | DE1299 | Jun 18, 2013 | More Quantum cleanup | Fixed | 
 | DE1306 | Jun 18, 2013 | Quantum add/edit form shows raw view | Fixed | 
 | DE1291 | Jun 14, 2013 | Clouderamanager barclamp proposal fails to apply when auto mode is selected as the install mode. | Fixed | 
 | DE1270 | Jun 11, 2013 | Remove VLAN from network mode in quantum proposal add/edit form | Fixed | 
-| DE1263 | Jun 10, 2013 | Nagios Error causes chef-client runs to fail | Fixed | 
 | DE1266 | Jun 10, 2013 | Admin install fails with numbers in domain name | Fixed | 
+| DE1263 | Jun 10, 2013 | Nagios Error causes chef-client runs to fail | Fixed | 
 | DE1261 | Jun 8, 2013 | BMC address is not updated after BMC Update - Hadoop 2.3 | Fixed | 
 | DE1258 | Jun 7, 2013 | (Copy of 1254) dell_raid barclamp fails to install properly. | Fixed | 
 | DE1254 | Jun 5, 2013 | dell_raid barclamp fails to install properly. | Fixed | 
-| DE1245 | May 30, 2013 | Cannot have database barclamp and mysql barclamp present in the same build at the same time. | Fixed | 
 | DE1248 | May 30, 2013 | libcurl dependency needs the Cache Updated | Fixed | 
 | DE1249 | May 30, 2013 | Log File Location Change Causes Sledgehammer to have problems | Fixed | 
+| DE1245 | May 30, 2013 | Cannot have database barclamp and mysql barclamp present in the same build at the same time. | Fixed | 
 | DE1239 | May 28, 2013 | Chef run fails on Controller node | Fixed | 
 | DE1233 | May 23, 2013 | Quantum Barclamp in GRE deployed without a network defined | Fixed | 
 | DE1220 | May 17, 2013 | Only raw view is available in quantum create/edit proposal | Fixed | 
@@ -27,40 +39,37 @@ This is a list of some of the Defects that we are currently tracking. If you hav
 | DE1208 | May 14, 2013 | Unable to login to Horizon if Cinder installed on non-controller machine | Fixed | 
 | DE1212 | May 14, 2013 | rabbitmq showed queued and now it does not | Fixed | 
 | DE1201 | May 9, 2013 | Logging Levels are set to maximum in the Quantum.conf file | Fixed | 
-| DE1195 | May 8, 2013 | Cinder Proposal fails to apply with "type" set to "local" | Fixed | 
 | DE1196 | May 8, 2013 | Quantum  flat network issues | Fixed | 
-| DE1179 | May 7, 2013 | Cinder UI | Fixed | 
-| DE1180 | May 7, 2013 | cinder UI | Fixed | 
-| DE1181 | May 7, 2013 | NoVNC console does not work | Fixed | 
+| DE1195 | May 8, 2013 | Cinder Proposal fails to apply with "type" set to "local" | Fixed | 
 | DE1182 | May 7, 2013 | Rabbit MQ does not default a PWD. | Fixed | 
 | DE1184 | May 7, 2013 | Quantum DB back-end (UI) | Fixed | 
 | DE1185 | May 7, 2013 | Network options are also in the Nova barclamp as well as Quantum | Fixed | 
-| DE1190 | May 7, 2013 | Nagios Nova issues | Fixed | 
 | DE1193 | May 7, 2013 | UI and Crowbar does not enforce single proposal | Fixed | 
+| DE1179 | May 7, 2013 | Cinder UI | Fixed | 
+| DE1180 | May 7, 2013 | cinder UI | Fixed | 
+| DE1181 | May 7, 2013 | NoVNC console does not work | Fixed | 
+| DE1190 | May 7, 2013 | Nagios Nova issues | Fixed | 
 | DE1168 | May 2, 2013 | Creating a security group via quantum CLI fails | Fixed | 
 | DE1166 | May 1, 2013 | Need to remove SQLlite option from Quantum barclamp | Fixed | 
 | DE1156 | Apr 10, 2013 | modidy text for cinder barclamp | Fixed | 
 | DE1149 | Apr 3, 2013 | user guide link 404's on github | Fixed | 
-| DE1070 | Dec 10, 2012 | eqlx driver error path produces double exception | Fixed | 
-| DE1057 | Dec 4, 2012 | Openstack Dashboard login fails for certain deployments | Fixed | 
-| DE950 | Aug 1, 2012 | dev setup fails after github password change | Fixed | 
 | DE1309 | Jun 19, 2013 | mkfs.xfs not installed on nodes nor is it in the Packages | Open | 
-| DE1303 | Jun 18, 2013 | Cancelling the creation of a proposal throws an error at next create | Open | 
 | DE1307 | Jun 18, 2013 | Versions on Docs are mismatched | Open | 
+| DE1303 | Jun 18, 2013 | Cancelling the creation of a proposal throws an error at next create | Open | 
 | DE1253 | May 31, 2013 | clean up sqlite from the code | Open | 
 | DE1252 | May 30, 2013 | Hadoop 2.3 : Crowbar admin node has 2 IP addresses on admin (production) network | Open | 
 | DE1243 | May 29, 2013 | CPU Package Power limit notification Error | Open | 
-| DE1221 | May 17, 2013 | Forget (Delete) button did not delete from chef client/node | Open | 
-| DE1222 | May 17, 2013 | Allocated installing node transitioned to Discovered | Open | 
-| DE1226 | May 17, 2013 | UI for all barclamps | Open | 
 | DE1227 | May 17, 2013 | move pull from source to the bottom of each proposal instead of the top | Open | 
+| DE1221 | May 17, 2013 | Forget (Delete) button did not delete from chef client/node | Open | 
+| DE1226 | May 17, 2013 | UI for all barclamps | Open | 
 | DE1228 | May 17, 2013 | swift UI | Open | 
-| DE1217 | May 16, 2013 | Tempest does not select a default node | Open | 
+| DE1222 | May 17, 2013 | Allocated installing node transitioned to Discovered | Open | 
 | DE1218 | May 16, 2013 | Swift txt in barclamp page | Open | 
-| DE1199 | May 9, 2013 | chef-server process is listening all interfaces | Open | 
+| DE1217 | May 16, 2013 | Tempest does not select a default node | Open | 
 | DE1200 | May 9, 2013 | Config files with passwords are world readable | Open | 
-| DE1191 | May 7, 2013 | Warnings in Nagios | Open | 
+| DE1199 | May 9, 2013 | chef-server process is listening all interfaces | Open | 
 | DE1192 | May 7, 2013 | Online Help link in Crowbar goes to an outdated URL | Open | 
+| DE1191 | May 7, 2013 | Warnings in Nagios | Open | 
 | DE1167 | May 1, 2013 | UI group status not updated correctly | Open | 
 | DE1159 | Apr 29, 2013 | Chef UI login page | Open | 
 | DE1142 | Mar 20, 2013 | Nova Dashboard URL using internal only | Open | 
