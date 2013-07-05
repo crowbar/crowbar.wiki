@@ -9,7 +9,7 @@
 
 ## Basic Crowbar
 
-* [Dell Crowbar Deployment Guide](https://github.com/crowbar/barclamp-crowbar/blob/release/fred/master/crowbar_framework/public/crowbar_deployment_guide.pdf?raw=true) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
+* [Dell Crowbar Deployment Guide](https://github.com/crowbar/barclamp-crowbar/raw/release/mesa-1.6/master/crowbar_framework/public/crowbar_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
 * [Dell Crowbar User's Guide](https://github.com/crowbar/barclamp-crowbar/raw/release/mesa-1.6/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
 * [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
 * [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
