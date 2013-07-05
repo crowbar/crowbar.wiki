@@ -33,6 +33,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 1. `apt-get update` (replace apt-get with your distro's package manager)
 1. `apt-get install curl git build-essential debootstrap mkisofs binutils rpm ruby rubygems ruby-dev` (replace apt-get with your distro's package manager)
 1. `gem install json`
+1. `gem install kwalify`
 1. `mkdir -p ~/.crowbar-build-cache/iso`
 1. `curl -o ~/.crowbar-build-cache/iso/CentOS-6.2-x86_64-bin-DVD1.iso http://ucmirror.canterbury.ac.nz/linux/CentOS/6.2/isos/x86_64/CentOS-6.2-x86_64-bin-DVD1.iso` (look for your closest mirror because it will make a huge difference!)
 1. Download your target operating system
