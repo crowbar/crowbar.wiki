@@ -12,9 +12,10 @@ For current and planned future activity, see [[development]].
 ## (in progress) v1.6 "Pebbles"
 * Grizzly-based release
 
-## Hadoop 2.3 Release (in progress)  
+## Hadoop 2.3 Release (completed 2013/7/1 )  
 ### based on "Pebbles" 1.6 Crowbar
 * Incorporates Cloudera Manager 4.5.2, Impala 1.0 GA
+* Auto-deployment of Cluster using the Cloudera Manager API
 * RedHat 6.4 / Centos 6.4 update
 
 ## Hadoop 2.2 Release 
