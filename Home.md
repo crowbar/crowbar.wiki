@@ -10,7 +10,7 @@ Crowbar is a platform for server provisioning and deployment from bare metal.
 
 Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://dell.com/cloud) as an [OpenStack](http://OpenStack.org) installer.
 
-We are working to make this wiki complete, please help us out by updating the content!
+Please contribute your updates to the content of this wiki!
 
 ###Current Release
 The release currently under development is [[Pebbles]], which will be the base of our next [[Openstack Grizzly]] and [[Cloudera Hadoop]] solutions.  It is based on the Crowbar 1.x codebase.
