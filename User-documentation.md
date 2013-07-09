@@ -11,8 +11,8 @@
 
 * [Dell Crowbar Deployment Guide](https://github.com/crowbar/barclamp-crowbar/raw/release/mesa-1.6/master/crowbar_framework/public/crowbar_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, OpenStack Install)
 * [Dell Crowbar User's Guide](https://github.com/crowbar/barclamp-crowbar/raw/release/mesa-1.6/master/crowbar_framework/public/crowbar_users_guide.pdf) (How to use Crowbar once it's installed)
-* [Dell Cloudera Apache Hadoop Deployment Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
-* [Dell Cloudera Apache Hadoop User's Guide - Fred, 2.0](https://github.com/crowbar/barclamp-clouderamanager/raw/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
+* [Dell Cloudera Apache Hadoop Deployment Guide - 2.3 Release](https://github.com/crowbar/barclamp-clouderamanager/raw/release/hadoop-2.3/master/crowbar_framework/public/dell_cloudera_apache_hadoop_deployment_guide.pdf) (Site Prep, Network & Hardware Install, Crowbar Install, Cloudera Install)
+* [Dell Cloudera Apache Hadoop User's Guide - 2.3 Release ](https://github.com/crowbar/barclamp-clouderamanager/raw/release/hadoop-2.3/master/crowbar_framework/public/dell_cloudera_apache_hadoop_users_guide.pdf) (How to use the Crowbar Hadoop barclamps)
 * [Installing Crowbar]( https://github.com/crowbar/crowbar/wiki/Install-crowbar) (Just the very basics)
    * Installing and [[Running Crowbar in VirtualBox VMs]] 
    * Installing and [Running Crowbar in VMware VMs] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VMWare-VMs )
