@@ -6,6 +6,12 @@ In addition to the technical information on this page, please see the [[developm
 
 ## Background
 
+### Recent Pivot
+
+See the [[Crowbar 2.0 FAQ]]
+
+### Project Kickoff
+
 We kicked off the Crowbar 2.0 refactoring with an open online briefing (http://crowbar.sync.in/crowbar2) and in-person design review (http://crowbar.sync.in/crowbar2-summit).
 
    * Main Etherpad: http://bit.ly/CB-Planning
