@@ -1,6 +1,4 @@
-# Crowbar 2.0 FAQ #
-
-Addresses both political and technical changes.
+Organizational and Technical Background
 
 ## Why do we need a redesign?
 
@@ -25,7 +23,6 @@ Our first attempts at re-designing Crowbar last year suffered from the following
    * We want a more open architecture to allow plugins in a variety of places.
    
    
-
 ## What are the big changes?
 
     introduction of a database
@@ -58,22 +55,21 @@ The Annealer is somewhat like a scheduler.  It drives the node-roles through the
 
 Jigs are abstraction layers between the Crowbar Annealer and any node control product, like Chef, Puppet, scripts, Ansible, etc.  They report node-role state back to the Annealer.
 
-The Script Jig installs Crowbar and all other Jigs.
+The Script Jig installs Crowbar and all other Jigs.  It SSHes into the node, copies the appropriate scripts into place, and supplies attribute data through JSON.
 
 ## Why do we need a database? (instead of Chef or NoSQL)
 
-We've chosen PostgreSQL as our database.  We choose not to depend upon Chef-Server to manage our Crowbar specific data, offering users more choices in how (or if) they run the Chef-Server.
+We've chosen PostgreSQL as our database.  Initially it was a significant performance gain, but we chose not to depend upon Chef-Server to manage our Crowbar specific data.  The change offers system architects more choices in how (or if) they run the Chef-Server.  It also gives barclamp creators greater flexibility in storing attribute data and delivering it across nodes, roles and even barclamps.
 
 
 ## How has the installation process changed?
 
-
-
+The Script Jig now does the majority of the installation procedures.
 
 ## Why is it taking so long?
 
-We took some wrong turns both technically and with regards to community engagement.  Thanks to our friends at SuSe, we're learning a great deal about producing great open products and interacting well with the community.
+We took some wrong turns both technically and with regards to community engagement.  Thanks to our friends at SUSE, we're learning a great deal about producing great open products and interacting well with the community.
 
-Dell is determined to support the open source community, and the process has been incremental.  We don't have many folks who are accostomed to Open Source development processes, and it's taken a while for us to get organized.  The Crowbar team has gone through a re-organization and some hiring to help improve community interaction.
+Dell is determined to support the open source community, and the process has been incremental.  We don't have many folks who are accustomed to Open Source development processes, and it's taken a while for us to get organized.  The Crowbar team has gone through a re-organization and some hiring to help improve community interaction.
 
 We welcome your participation!  Hopefully this FAQ is a step in the right direction.  Thank you, Adam Spiers.
