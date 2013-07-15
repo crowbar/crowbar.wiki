@@ -1,0 +1,79 @@
+# Crowbar 2.0 FAQ #
+
+Addresses both political and technical changes.
+
+## Why do we need a redesign?
+
+### From Crowbar 1
+
+Crowbar depends upon a variety of products - Chef foremost among them. The Crowbar team wants to take advantage of the significant advances these products, but also give the user freedom to choose replacements.  This gives us the opportunity to also re-design crowbar's core, based upon what we've learned over theast two years, and the evolving strenghts of the products.  Crowbar 1 was specifically designed to work with Chef 10, and ceased to function properly when upgrading to Chef 11.
+
+Crowbar 2's vision is significantly expanded from Crowbar 1.
+   * CMDB agnostic through the Jig system
+   * RDBMS backed (instead of Chef's database)
+
+Crowbar 1 was designed specifically to work with Chef 10.  Significant gains are made by upgrading to Chef 11, including removing much code that worked around Chef 10's problems.
+
+### Recent re-design
+
+Our first attempts at re-designing Crowbar last year suffered from the following flaws, which we hope to address with the mid-2013 redesign:
+
+   * Overly complex data model in Crowbar Core.
+   * Jobs system was over engineered and didn't respond to direct solution needs
+   * CMDB/Jig system was over-designed, and too tightly controlled the client
+   * There was no clear orchestration <-> eventual consistency feature (now the Annealer)
+   * We want a more open architecture to allow plugins in a variety of places.
+   
+   
+
+## What are the big changes?
+
+    introduction of a database
+
+    introduction of the jig
+
+    model redesign, including state machine
+
+    switching to upstream non-Crowbar-specific community cookbooks
+
+    Chef 11
+
+    Ruby 1.9
+
+    Rails 3.2
+
+    Linux Packaging
+
+    integrated documentation model (based on markdown)
+
+    consistent API w/ validation
+
+
+## What is the Annealer?
+
+The Annealer is somewhat like a scheduler.  It drives the node-roles through their life-cycles on the appropriate Jigs.  There is an implied state machine created by the dependencies of node-roles between each other.  It drives the implied state machine, reporting on its state at every phase of "annealing."
+
+    
+## What is the jig, and why do we need it?
+
+Jigs are abstraction layers between the Crowbar Annealer and any node control product, like Chef, Puppet, scripts, Ansible, etc.  They report node-role state back to the Annealer.
+
+The Script Jig installs Crowbar and all other Jigs.
+
+## Why do we need a database? (instead of Chef or NoSQL)
+
+We've chosen PostgreSQL as our database.  We choose not to depend upon Chef-Server to manage our Crowbar specific data, offering users more choices in how (or if) they run the Chef-Server.
+
+
+## How has the installation process changed?
+
+
+
+
+## Why is it taking so long?
+
+We took some wrong turns both technically and with regards to community engagement.  Thanks to our friends at SuSe, we're learning a great deal about producing great open products and interacting well with the community.
+
+Dell is determined to support the open source community, and the process has been incremental.  We don't have many folks who are accostomed to Open Source development processes, and it's taken a while for us to get organized.  The Crowbar team has gone through a re-organization and some hiring to help improve community interaction.
+
+We welcome your participation!  Hopefully this FAQ is a step in the right direction.  Thank you, Adam Spiers.
