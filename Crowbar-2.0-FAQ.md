@@ -21,30 +21,19 @@ Our first attempts at re-designing Crowbar last year suffered from the following
    * CMDB/Jig system was over-designed, and too tightly controlled the client
    * There was no clear orchestration <-> eventual consistency feature (now the Annealer)
    * We want a more open architecture to allow plugins in a variety of places.
-   
-   
+
 ## What are the big changes?
 
-    introduction of a database
-
-    introduction of the jig
-
-    model redesign, including state machine
-
-    switching to upstream non-Crowbar-specific community cookbooks
-
-    Chef 11
-
-    Ruby 1.9
-
-    Rails 3.2
-
-    Linux Packaging
-
-    integrated documentation model (based on markdown)
-
-    consistent API w/ validation
-
+* introduction of a database
+* introduction of the jig
+* model redesign, including state machine
+* switching to upstream non-Crowbar-specific community cookbooks
+* Chef 11
+* Ruby 1.9
+* Rails 3.2
+* Linux Packaging
+* integrated documentation model (based on markdown)
+* consistent API w/ validation
 
 ## What is the Annealer?
 
@@ -60,7 +49,6 @@ The Script Jig installs Crowbar and all other Jigs.  It SSHes into the node, cop
 ## Why do we need a database? (instead of Chef or NoSQL)
 
 We've chosen PostgreSQL as our database.  Initially it was a significant performance gain, but we chose not to depend upon Chef-Server to manage our Crowbar specific data.  The change offers system architects more choices in how (or if) they run the Chef-Server.  It also gives barclamp creators greater flexibility in storing attribute data and delivering it across nodes, roles and even barclamps.
-
 
 ## How has the installation process changed?
 
