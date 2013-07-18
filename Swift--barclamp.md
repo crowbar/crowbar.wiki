@@ -41,11 +41,11 @@ check to see that you can authenticate at all with default parameters:
 
  # authenticate, create container, create object, put all the verbose output into create_object file
 
-$ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
+    $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
 
  # inspect create_object file, note proxy written to in last stanza
 
-DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
+   DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
 
  # edit curl statement to get the file from the other proxy
  # note changes:
@@ -55,15 +55,15 @@ DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f
  #   removing -i so we don't get http headers in our new file
  #   changing -X PUT to -X GET
 
-crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv
+    crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv
 
  # desired output:
-(none)
+    (none)
 
  # compare the new and old files:
-crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage*
-6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
-6f23ae4396da7ffdfcfd7d61ae7a0862  garbage_new
+    crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage*
+    6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
+    6f23ae4396da7ffdfcfd7d61ae7a0862  garbage_new
 
 Same contents!
 
@@ -73,25 +73,25 @@ Same contents!
  #   change ip address of swift-proxy (to a host that is not running swift-proxy)
 
 
-crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv ... [snip]
+    crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv ... [snip]
 
  # desired output:
 
-curl: (7) couldn't connect to host
+    curl: (7) couldn't connect to host
 
 ## extra notes, to find your swift service endpoints:
 
-$ keystone --os-username 'admin' --os-password 'crowbar'  --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 service-list
+    $ keystone --os-username 'admin' --os-password 'crowbar'  --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 service-list
 
-| dbf1153ac0ec4f918feec60a486aaed7 |    swift    | object-store | Openstack Swift Object Store Service |
+    | dbf1153ac0ec4f918feec60a486aaed7 |    swift    | object-store | Openstack Swift Object Store Service |
 
-$ keystone --os-username 'admin' --os-password 'crowbar' --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 endpoint-list
+    $ keystone --os-username 'admin' --os-password 'crowbar' --os-tenant-name admin --os-auth-url http://192.168.124.82:35357/v2.0 endpoint-list
 
-| c58b89d2ee6642d98457912ab5ea9a9b | RegionOne | https://192.168.126.4:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.84:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.84:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
-| cf159ffa086f475487043db5584af158 | RegionOne | https://192.168.126.2:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.82:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.82:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
+    | c58b89d2ee6642d98457912ab5ea9a9b | RegionOne | https://192.168.126.4:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.84:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.84:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
+    | cf159ffa086f475487043db5584af158 | RegionOne | https://192.168.126.2:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.82:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.82:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
 
 
-# HISTORICAL:
+# HISTORICAL - Use at your own peril.
 
 
 
