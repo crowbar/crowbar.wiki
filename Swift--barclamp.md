@@ -32,12 +32,12 @@ check to see that you can authenticate at all with default parameters:
 
 2) Create a nice sized file with plenty of randomness and grab a checksum:
 
-`crowbar@d08-00-27-cf-03-a3:~$ dd if=/var/log/syslog of=garbage count=2000
-1547+1 records in
-1547+1 records out
-792094 bytes (792 kB) copied, 0.0132542 s, 59.8 MB/s
-crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
-6f23ae4396da7ffdfcfd7d61ae7a0862  garbage`
+    crowbar@d08-00-27-cf-03-a3:~$ dd if=/var/log/syslog of=garbage count=2000
+    1547+1 records in
+    1547+1 records out
+    792094 bytes (792 kB) copied, 0.0132542 s, 59.8 MB/s
+    crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
+    6f23ae4396da7ffdfcfd7d61ae7a0862  garbage`
 
  # authenticate, create container, create object, put all the verbose output into create_object file
 
