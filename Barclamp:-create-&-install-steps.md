@@ -41,7 +41,7 @@ Assuming that you already created the foo barclamp in /barclamps, here are the s
 
 1.     From the Crowbar server, become the super admin: sudo –i
 1.     Run the barclamp install script: /opt/dell/bin/barclamp_install /barclamps/foo
-   1.         “/barclamps/foo” is the path to your barclamp. If could be anything!
+   1.         “/barclamps/foo” is the path to your barclamp. It could be anything!
    1.         The core barclamps are in /opt/dell/barclamps.
    1.         In a vm, you could mount a shared folder to access the barclamp (e.g.: /mnt/hgfs/barclamps)
 
