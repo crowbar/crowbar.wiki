@@ -1,12 +1,10 @@
 See all, [[Barclamp List]]
 
-//This is a Creole document//
-
 ## Overview
 
 This barclamp deploys Openstack Swift.
+
 Here are a few quick notes about what's required:
-A few quick tidbits and a warning:
 
 1. Swift storage nodes will use all available disks (other than the first one /dev/sda) on a node.  To install swift you need to have your storage nodes w/ at least 2 disks
 1. Swift uses the ‘storage’ and ‘public’ networks. The proxy nodes communicate with the storage nodes over the  ‘storage’ network. By default it uses vlan 200. If this network is not functional, setup will fail
@@ -18,7 +16,7 @@ A few quick tidbits and a warning:
 
 Once you’ve ensured the above is ok, just create a proposal for swift, choose your nodes and have at it ;)
 
-We encourage you to create several swift-storage nodes, as well as several swift-proxy nodes.  swift-dispersion and swift-ring-compute both need to be on the same hosts that are also of role swift-proxy.
+We encourage you to create several swift-storage nodes, as well as several swift-proxy nodes.  swift-dispersion and swift-ring-compute both need to be on hosts that are also of role swift-proxy.
 
 ## Testing your swift-proxy installation
 
@@ -26,9 +24,11 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
 0) ssh into one of your swift-proxy boxen
 
-check to see that you can authenticate at all with default parameters:
+    ssh crowbar@proxy1
 
-1) $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose stat
+1) check to see that you can authenticate at all with default parameters:
+
+    $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose stat
 
 2) Create a nice sized file with plenty of randomness and grab a checksum:
 
@@ -39,43 +39,45 @@ check to see that you can authenticate at all with default parameters:
     crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
     6f23ae4396da7ffdfcfd7d61ae7a0862  garbage`
 
- # authenticate, create container, create object, put all the verbose output into create_object file
+3) authenticate, create container, create object, put all the verbose output into create_object file
 
     $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
 
- # inspect create_object file, note proxy written to in last stanza
+4) inspect create_object file, note proxy written to in last stanza
 
-   DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
+    DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
 
- # edit curl statement to get the file from the other proxy
- # note changes:
- #  -o is the output filename: garbage_new
- #   ip address of other swift-proxy
- #   adding -k to overlook ssl certificate issues
- #   removing -i so we don't get http headers in our new file
- #   changing -X PUT to -X GET
+5) edit curl statement to get the file from the other proxy
+
+note changes:
+* -o is the output filename: garbage_new
+* ip address of other swift-proxy
+* adding -k to overlook ssl certificate issues
+* removing -i so we don't get http headers in our new file
+* changing -X PUT to -X GET
 
     crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv
 
- # desired output:
+desired output:
+
     (none)
 
- # compare the new and old files:
+7) compare the new and old files:
+
     crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage*
     6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
     6f23ae4396da7ffdfcfd7d61ae7a0862  garbage_new
 
 Same contents!
 
- # edit curl statement again to test that the change of host really works
- # by creating an intentional host connect timeout
- # note changes:
- #   change ip address of swift-proxy (to a host that is not running swift-proxy)
+8) edit curl statement again to test that the change of host really works by creating an intentional host connect timeout
 
+note changes:
+* change ip address of swift-proxy (to a host that is not running swift-proxy)
 
     crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv ... [snip]
 
- # desired output:
+desired output:
 
     curl: (7) couldn't connect to host
 
