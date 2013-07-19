@@ -31,7 +31,7 @@ if you're using an older version of Ubuntu, you might need to do the following  
 ## Preparation
 1. if not super user then `su -` (sometimes `sudo su -`)
 1. `apt-get update` (replace apt-get with your distro's package manager)
-1. `apt-get install curl git build-essential debootstrap mkisofs binutils rpm ruby rubygems ruby-dev` (replace apt-get with your distro's package manager)
+1. `apt-get install curl git build-essential debootstrap mkisofs binutils cabextract rpm ruby rubygems ruby-dev` (replace apt-get with your distro's package manager)
 1. `gem install json`
 1. `gem install kwalify`
 1. `mkdir -p ~/.crowbar-build-cache/iso`
