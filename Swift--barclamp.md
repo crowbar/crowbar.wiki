@@ -28,7 +28,7 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
 1) check to see that you can authenticate at all with default parameters:
 
-    $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose stat
+    $ swift -V 2 -A http://localhost:5000/v2.0 -U admin:admin -K crowbar --verbose stat
 
 NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl commands that follow.  I've only included the first few bytes of the Auth Token, but you must paste all of it.
 
