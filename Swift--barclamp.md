@@ -58,6 +58,7 @@ note changes:
 * removing -i so we don't get http headers in our new file
 * changing -X PUT to -X GET
 
+
     crowbar@d08-00-27-0c-b0-2c:~/blah$ curl -o garbage_new -k https://192.168.126.4:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X GET -H "X-Auth-Token: MIIMfAYJKoZIhv
 
 desired output:
