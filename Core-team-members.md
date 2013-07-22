@@ -1,5 +1,15 @@
 ##  Benevolent Dictator
 
+(apply here (and on the ML) for dictatorship)
+
+## Committers, Pull Request Approvers, Pumpkings
+
+(your name in lights)
+
+## Itty Bitty Design Committee
+
+Judd Maltin - judd@newgoliath.com
+
 ## Current Heroes and their specialties
 
 Judd Maltin - judd@newgoliath.com - Swift and Chef
@@ -9,6 +19,6 @@ Judd Maltin - judd@newgoliath.com - Swift and Chef
 * Dell
 * SuSE
 
-## Emeritus
+## Crowbarbarians Emeritus
 
 Greg Althaus
