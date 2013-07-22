@@ -1,6 +1,6 @@
 ##  Benevolent Dictator
 
-(apply here (and on the ML) for dictatorship)
+Rob "@zehicle" Hirschfeld, project founder.  Cloudedge & Ravolt on github.
 
 ## Committers, Pull Request Approvers, Pumpkings, Buildmasters
 
