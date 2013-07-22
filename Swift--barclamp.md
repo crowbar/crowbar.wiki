@@ -32,7 +32,8 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
 NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl commands that follow.  I've only included the first few bytes of the Auth Token, but you must paste all of it.
 
-BETTER PRACTICE: 
+BETTER PRACTICE: Set environment variables for less typing:
+
     export OS_PASSWORD=crowbar
     export OS_AUTH_URL=http://localhost:5000/v2.0
     export OS_USERNAME=admin
