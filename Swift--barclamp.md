@@ -32,6 +32,14 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
 NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl commands that follow.  I've only included the first few bytes of the Auth Token, but you must paste all of it.
 
+BETTER PRACTICE: 
+    export OS_PASSWORD=crowbar
+    export OS_AUTH_URL=http://localhost:5000/v2.0
+    export OS_USERNAME=admin
+    export OS_TENANT_NAME=admin
+    export OS_AUTH_TOKEN=<FROM ABOVE!>
+
+
 2) Create a nice sized file with plenty of randomness and grab a checksum:
 
     crowbar@d08-00-27-cf-03-a3:~$ dd if=/var/log/syslog of=garbage count=2000
@@ -43,7 +51,7 @@ NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl com
 
 3) authenticate, create container, create object, put all the verbose output into create_object file
 
-    $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
+    $ swift -V 2 -A http://localhost:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
 
 4) inspect create_object file, note proxy written to in last stanza
 
