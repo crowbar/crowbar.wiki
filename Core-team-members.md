@@ -2,7 +2,7 @@
 
 (apply here (and on the ML) for dictatorship)
 
-## Committers, Pull Request Approvers, Pumpkings
+## Committers, Pull Request Approvers, Pumpkings, Buildmasters
 
 (your name in lights)
 
@@ -13,6 +13,10 @@ Judd Maltin - judd@newgoliath.com
 ## Current Heroes and their specialties
 
 Judd Maltin - judd@newgoliath.com - Swift and Chef
+
+## Documentators of fine grammar skills
+
+(vous!)
 
 ## Corporate Sponsors
 
