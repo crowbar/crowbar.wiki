@@ -28,6 +28,7 @@ Crowbar is currently undergoing a refactoring effort on the trunk (`master` bran
 
 ## Community Support and Contacts
 
+* [[Core Team Members]] - a list of core contributors and committers.
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
 * We have an [[IRC channel]].
 * Don't be shy to contact your Dell representative and ask about Crowbar!
