@@ -4,6 +4,7 @@
 
 ## Committers, Pull Request Approvers, Pumpkings, Buildmasters
 
+John H. Terpstra - John_Terpstra@Dell.Com, jht@samba.org
 (your name in lights)
 
 ## Itty Bitty Design Committee
