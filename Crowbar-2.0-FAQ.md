@@ -62,4 +62,4 @@ We took some wrong turns both technically and with regards to community engageme
 
 Dell is determined to support the open source community, and the process has been incremental.  We don't have many folks who are accustomed to Open Source development processes, and it's taken a while for us to get organized.  The Crowbar team has gone through a re-organization and some hiring to help improve community interaction.
 
-We welcome your participation!  Hopefully this FAQ is a step in the right direction.  Thank you, Adam Spiers.
+We welcome your participation!  Hopefully this FAQ is a step in the right direction.
