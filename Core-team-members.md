@@ -1,14 +1,14 @@
-# Benevolent Dictator
+##  Benevolent Dictator
 
-# Current Heroes and their specialties
+## Current Heroes and their specialties
 
 Judd Maltin - judd@newgoliath.com - Swift and Chef
 
-# Emeritus
+## Emeritus
 
 Greg Althaus
 
-# Corporate Sponsors
+## Corporate Sponsors
 
 * Dell
 * SuSE
