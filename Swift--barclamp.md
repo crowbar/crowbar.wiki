@@ -26,13 +26,13 @@ You got Swift Object Storage all setup with multiple swift-proxy and swift-stora
 
     ssh crowbar@proxy1
 
-1. check to see that you can authenticate at all with default parameters:
+1) check to see that you can authenticate at all with default parameters:
 
     $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose stat
 
 NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl commands that follow.  I've only included the first few bytes of the Auth Token, but you must paste all of it.
 
-2. Create a nice sized file with plenty of randomness and grab a checksum:
+2) Create a nice sized file with plenty of randomness and grab a checksum:
 
     crowbar@d08-00-27-cf-03-a3:~$ dd if=/var/log/syslog of=garbage count=2000
     1547+1 records in
@@ -41,15 +41,15 @@ NOTA BENE:  The "Auth Token" value (it's long) will be required for the curl com
     crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage
     6f23ae4396da7ffdfcfd7d61ae7a0862  garbage`
 
-3. authenticate, create container, create object, put all the verbose output into create_object file
+3) authenticate, create container, create object, put all the verbose output into create_object file
 
     $ swift -V 2 -A http://keystone server:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
 
-4. inspect create_object file, note proxy written to in last stanza
+4) inspect create_object file, note proxy written to in last stanza
 
     DEBUG:swiftclient:REQ: curl -i https://192.168.126.3:8080/v1/AUTH_cb48955beb424f9383fb5d1e8de2628c/testcontainer/garbage -X PUT -H "X-Auth-Token: MIIMfAYJKoZ ... [snip]"
 
-5. edit curl statement to get the file from the other proxy
+5) edit curl statement to get the file from the other proxy
 
 note changes:
 * -o is the output filename: garbage_new
@@ -64,7 +64,7 @@ desired output:
 
     (none)
 
-7. compare the new and old files:
+6) compare the new and old files:
 
     crowbar@d08-00-27-cf-03-a3:~$ md5sum garbage*
     6f23ae4396da7ffdfcfd7d61ae7a0862  garbage
@@ -72,7 +72,7 @@ desired output:
 
 Same contents!
 
-8. edit curl statement again to test that the change of host really works by creating an intentional host connect timeout
+7) edit curl statement again to test that the change of host really works by creating an intentional host connect timeout
 
 note changes:
 * change ip address of swift-proxy (to a host that is not running swift-proxy)
