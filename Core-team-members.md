@@ -14,7 +14,11 @@ Judd Maltin - judd@newgoliath.com
 
 ## Current Heroes and their specialties
 
-Judd Maltin - judd@newgoliath.com - Swift and Chef
+* Judd Maltin - judd@newgoliath.com - Swift and Chef
+* Adam Spiers - It's the tooling, stupid!
+* Ralf Haferkamp - Can speak raw TCP
+* Sascha Peilicke - Break-zilla
+* Vincent Untz - French connection
 
 ## Documentators of fine grammar skills
 
