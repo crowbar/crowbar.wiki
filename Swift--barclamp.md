@@ -55,7 +55,7 @@ https://github.com/crowbar/crowbar-utils/blob/master/bash_utils/swift_env_setup.
 
 3) authenticate, create container, create object, put all the verbose output into create_object file
 
-    $ swift -V 2 -A http://localhost:5000/v2.0 -U admin:admin -K crowbar --verbose --debug upload testcontainer garbage  2>&1 &> create_object_output
+    $ swift -V 2 --debug upload testcontainer garbage  2>&1 &> create_object_output
 
 4) inspect create_object file, note proxy written to in last stanza
 
