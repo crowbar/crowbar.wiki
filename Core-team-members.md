@@ -19,6 +19,8 @@ Judd Maltin - judd@newgoliath.com
 * Ralf Haferkamp - Can speak raw TCP
 * Sascha Peilicke - Break-zilla
 * Vincent Untz - French connection
+* Michael Tondee - Lab Administrator 
+* Timothy Walker - Luke's brother
 
 ## Documentators of fine grammar skills
 
