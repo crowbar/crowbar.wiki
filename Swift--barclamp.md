@@ -40,6 +40,9 @@ BETTER PRACTICE: Set environment variables for less typing:
     export OS_TENANT_NAME=admin
     export OS_AUTH_TOKEN=<FROM ABOVE!>
 
+EVEN BETTER PRACTICE:  I got sick of typing all that in, so I wrote a perl script to emit the proper "export" commands.
+
+https://github.com/crowbar/crowbar-utils/blob/master/bash_utils/swift_env_setup.pl
 
 2) Create a nice sized file with plenty of randomness and grab a checksum:
 
