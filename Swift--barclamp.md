@@ -107,6 +107,47 @@ desired output:
     | c58b89d2ee6642d98457912ab5ea9a9b | RegionOne | https://192.168.126.4:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.84:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.84:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
     | cf159ffa086f475487043db5584af158 | RegionOne | https://192.168.126.2:8080/v1/AUTH_$(tenant_id)s | https://192.168.124.82:8080/v1/AUTH_$(tenant_id)s |       https://192.168.124.82:8080/v1/       | dbf1153ac0ec4f918feec60a486aaed7 |
 
+## New Middleware
+
+### S3:
+Supports some of Amazon’s S3 protocol, translating it to Swift, returning S3 formatted responses.
+
+### Static Web:
+serve container data as a static web site with index file and error file resolution and optional file listings.
+
+### TempURL:
+
+Allows the creation of URLs to provide temporary access to objects.
+
+### FormPost
+
+Translates a browser form post into a regular Swift object PUT.
+
+### Domain Remap: 
+
+Non-Swift format sent to proxy from client	Middleware translates it to what the proxy understands
+container.account.storageurl/	container.account.storageurl/path_root/account/container/object
+account.storageurl/path_root/container/object	account.storageurl/path_root/account/container/object
+
+the this middleware will do a best-effort attempt to derive account and container names from elements in the domain name and put those derived values into the URL path (leaving the Host header unchanged).
+
+Also note that using container sync with remapped domain names is not advised. With container sync, you should use the true storage end points as sync destinations.
+
+### CNAME Lookup:
+
+Middleware that translates an unknown domain in the host header to something that ends with the configured storage_domain by looking up the given domain’s CNAME record in DNS.
+
+    HTTP_HOST: smarty.com
+    Storage_domain: dell.com
+    Finds: smarty.com.dell.com  CNAME
+
+### RateLimit:
+
+Rate limits requests on both an Account and Container level. Limits are configurable.
+
+Parameters:
+http://docs.openstack.org/grizzly/openstack-object-storage/admin/content/configuration-for-rate-limiting.html
+
 
 # HISTORICAL - Use at your own peril.
 
