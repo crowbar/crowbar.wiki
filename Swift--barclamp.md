@@ -110,9 +110,11 @@ desired output:
 ## New Middleware
 
 ### S3:
+
 Supports some of Amazon’s S3 protocol, translating it to Swift, returning S3 formatted responses.
 
 ### Static Web:
+
 serve container data as a static web site with index file and error file resolution and optional file listings.
 
 ### TempURL:
@@ -125,11 +127,12 @@ Translates a browser form post into a regular Swift object PUT.
 
 ### Domain Remap: 
 
-Non-Swift format sent to proxy from client	Middleware translates it to what the proxy understands
-container.account.storageurl/	container.account.storageurl/path_root/account/container/object
-account.storageurl/path_root/container/object	account.storageurl/path_root/account/container/object
+This middleware will do a best-effort attempt to derive account and container names from elements in the domain name and put those derived values into the URL path (leaving the Host header unchanged).
 
-the this middleware will do a best-effort attempt to derive account and container names from elements in the domain name and put those derived values into the URL path (leaving the Host header unchanged).
+    Non-Swift format sent to proxy from client = Middleware translates it to what the proxy understands
+    container.account.storageurl/ = container.account.storageurl/path_root/account/container/object
+    account.storageurl/path_root/container/object = account.storageurl/path_root/account/container/object
+
 
 Also note that using container sync with remapped domain names is not advised. With container sync, you should use the true storage end points as sync destinations.
 
