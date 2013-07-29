@@ -37,7 +37,7 @@ Crowbar is currently undergoing a refactoring effort on the trunk (`master` bran
 ## Downloads
 
 * [Rob Hirschfeld's Builds](http://crowbar.zehicle.com)
-* [Torrents of Rob's Builds](http://crowbar.newgoliath.com/torrent/)
+* [Torrents of Recent and Release Builds](http://crowbar.newgoliath.com/torrent/)
 * [The source code](https://github.com/crowbar) is of course available here on github; see the [[development]] page for how to use it.
 
 ## Documentation
