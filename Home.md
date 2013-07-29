@@ -30,14 +30,14 @@ Crowbar is currently undergoing a refactoring effort on the trunk (`master` bran
 
 * [[Core Team Members]] - a list of core contributors and committers.
 * [Crowbar Mailing List](https://lists.us.dell.com/mailman/listinfo/crowbar)
-* We have an [[IRC channel]].
+* We have an [[IRC channel]].  And it is logged and searchable: [IRC log](http://opencrowbar.org/irc/)
 * Don't be shy to contact your Dell representative and ask about Crowbar!
 * You are very welcome to help out with [[development]].
 
 ## Downloads
 
 * [Rob Hirschfeld's Builds](http://crowbar.zehicle.com)
-* [Torrents of Recent and Release Builds](http://crowbar.newgoliath.com/torrent/)
+* [Torrents of Recent and Release Builds](http://opencrowbar.org/torrent/)
 * [The source code](https://github.com/crowbar) is of course available here on github; see the [[development]] page for how to use it.
 
 ## Documentation
