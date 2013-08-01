@@ -1,4 +1,4 @@
-Neutron is responsible for providing the OpenStack tenants with networking capabilities. Neutron achieves this by creating a Neutron API which abstracts the underlying network. In the following architecture, we use the OVS (Open vSwitch) plugin to provide the physical network implementation of quantum networking. 
+Neutron is responsible for providing the OpenStack tenants with networking capabilities. Neutron achieves this by creating a Neutron API which abstracts the underlying network. In the following architecture, we use the OVS (Open vSwitch) plugin to provide the physical network implementation of Neutron networking. 
 
 ![Image 04](http://farm4.staticflickr.com/3756/9082041549_07143a9637_z.jpg)
 
