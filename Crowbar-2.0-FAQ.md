@@ -6,7 +6,7 @@ Organizational and Technical Background
 
 While Crowbar 1 functions, its codebase is unsustainable.  It needs to be re-written.
 
-Crowbar depends upon a variety of products - Chef foremost among them. The Crowbar team wants to take advantage of the significant advances these products, but also give the user freedom to choose replacements.  This gives us the opportunity to also re-design crowbar's core, based upon what we've learned over theast two years, and the evolving strenghts of the products.  Crowbar 1 was specifically designed to work with Chef 10, and ceased to function properly when upgrading to Chef 11.
+Crowbar depends upon a variety of products - Chef foremost among them. The Crowbar team wants to take advantage of the significant advances these products, but also give the user freedom to choose replacements.  This gives us the opportunity to also re-design crowbar's core, based upon what we've learned over the last two years, and the evolving strengths of the products.  Crowbar 1 was specifically designed to work with Chef 10, and ceased to function properly when upgrading to Chef 11.
 
 Crowbar 2's vision is significantly expanded from Crowbar 1.
    * CMDB agnostic through the Jig system
