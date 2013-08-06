@@ -9,10 +9,26 @@ Docker is the new hotness.
 
 Docker is a very robust wrapper around LXC.  Importantly, it provides versioning.
 
-Windows users will have to run Docker withing VirtualBox - custom Ubuntu box available here, with Docker prereqs installed.
+### Windows users 
+
+* Must run Docker VirtualBox - custom Ubuntu box available here, with Docker prereqs installed.
+* VirtualBox will need to forward ports to Windows that are being forwarded out of Docker containers.
 
 ## Vagrant/VirtualBox/Docker box
 
+* Kernel updated, AUFS available, and Docker setup in image.
+* Vagrant creates $developer_user in Vagrant box
+* $developer_user runs Docker containers
+
+## Dockerfile
+
+### Development
+
+### Test Crowbar Admin Deployment
+
+### Test Crowbar Node Deployment
+
+out of scope
 
 
 
