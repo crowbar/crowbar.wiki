@@ -38,3 +38,6 @@ We're currently in the process of moving any key documentation which is coupled 
 * [[Packaging barclamps]]
 * [[Upgrade notes]]
 * [[Crowbar2ChefIntegration]]
+
+* [[Docker Integration]]
+* [[Vagrant boxes]]
