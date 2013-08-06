@@ -23,6 +23,12 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 ## Dockerfile
 
 ### Development
+* pull crowbar repo
+* ./dev setup $developer_user
+* ./dev switch development/master
+
+* install chef-11
+* install postgresql
 
 ### Test Crowbar Admin Deployment
 
