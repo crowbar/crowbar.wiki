@@ -1,5 +1,9 @@
 Docker is the new hotness.
 
+## Background
+
+Docker is a very robust wrapper around LXC.  Importantly, it provides versioning.
+
 ## Basic Goals
 
 1.  Use Docker to host Crowbar 2.0 development environment
@@ -9,17 +13,14 @@ Docker is the new hotness.
 2.  Deploy Crowbar 2.0 to Docker container
   1. Deploy crowbar 2.0 build packages
   1. Deploy chef 11 and postgresql
-
-## Background
-
-Docker is a very robust wrapper around LXC.  Importantly, it provides versioning.
+3.  Use Crowbar 2.0 to deploy apps to Docker containers
 
 ### Windows users 
 
 * Must run Docker VirtualBox - custom Ubuntu box available here, with Docker prereqs installed.
 * VirtualBox will need to forward ports to Windows that are being forwarded out of Docker containers.
 
-## Vagrant/VirtualBox/Docker box
+## Development Environment - Vagrant/VirtualBox/Docker box
 
 * Kernel updated, AUFS available, and Docker setup in image.
 * Vagrant creates $developer_user in Vagrant box
@@ -38,9 +39,6 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 ### Test Crowbar Admin Deployment
 
 ### Test Crowbar Node Deployment
-
-out of scope
-
 
 
 
