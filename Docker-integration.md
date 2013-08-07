@@ -3,6 +3,9 @@ Docker is the new hotness.
 ## Basic Goals
 
 1.  Use Docker to host Crowbar 2.0 development environment
+  1. PROBLEM: BUILDS: cannot use mknod (to create loopbacks) or mount (mount ISOs)
+  1. PROBLEM: SMOKETEST:  KVM cannot run in Docker, can't smoke Nova.
+    1. PROBLEM: SMOKETEST: Cannot run Nova-Docker, because Docker inside Docker does not work.
 2.  Deploy Crowbar 2.0 to Docker
 
 ## Background
