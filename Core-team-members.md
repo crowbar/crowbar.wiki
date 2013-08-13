@@ -21,6 +21,7 @@ Judd Maltin - judd@newgoliath.com
 * Vincent Untz - French connection
 * Michael Tondee - Austin Crowbar Lab Administrator 
 * Timothy Walker - Nashua Crowbar Lab Administrator (Luke's brother)
+* Mike Pittaro - (github: mikeyp-dell) Big Data Architect, known to dabble in Python and OpenStack.
 
 ## Documentators of fine grammar skills
 
