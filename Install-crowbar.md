@@ -34,3 +34,5 @@ The rest of Crowbar will then install.  Unless you change the networking default
 * Chef UI on http://192.168.124.10:4040.  (admin/password)
 * Nagios on http://192.168.124.10/nagios3.  (nagiosadmin/password)
 * Ganglia on http://192.168.124.10/ganglia.  (nagiosadmin/password)
+   
+[[Trouble Shooting]]
