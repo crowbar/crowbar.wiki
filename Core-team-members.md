@@ -4,8 +4,8 @@ Rob "@zehicle" Hirschfeld, project founder.  Cloudedge & Ravolt on github.
 
 ## Committers, Pull Request Approvers, Pumpkings, Buildmasters
 
-John H. Terpstra - John_Terpstra@Dell.Com, jht@samba.org [Merge Master / Pull-Request Approver]
-Chris Dearborn - Crowbar developer focused on Neutron and the network barclamp.
+* John H. Terpstra - John_Terpstra@Dell.Com, jht@samba.org [Merge Master / Pull-Request Approver]
+* Chris Dearborn - Crowbar developer focused on Neutron and the network barclamp [Committed / Pull-Request]
 
 (your name in lights)
 
