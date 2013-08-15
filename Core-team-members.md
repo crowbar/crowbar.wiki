@@ -23,6 +23,7 @@ Judd Maltin - judd@newgoliath.com
 * Timothy Walker - Nashua Crowbar Lab Administrator (Luke's brother)
 * Mike Pittaro - (github: mikeyp-dell) Big Data Architect, known to dabble in Python and OpenStack.
 * Randy Perryman - OpenStack Architect, Installations of Crowbar, Openstack and Hadoop, Breaker of many things.
+* Chris Dearborn - Crowbar developer focused on Neutron and the network barclamp.
 
 ## Documentators of fine grammar skills
 
