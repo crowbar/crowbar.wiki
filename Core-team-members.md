@@ -22,6 +22,7 @@ Judd Maltin - judd@newgoliath.com
 * Michael Tondee - Austin Crowbar Lab Administrator 
 * Timothy Walker - Nashua Crowbar Lab Administrator (Luke's brother)
 * Mike Pittaro - (github: mikeyp-dell) Big Data Architect, known to dabble in Python and OpenStack.
+* Randy Perryman - OpenStack Architect, Installations of Crowbar, Openstack and Hadoop, Breaker of many things.
 
 ## Documentators of fine grammar skills
 
