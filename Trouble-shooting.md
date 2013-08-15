@@ -29,5 +29,6 @@ To Fix:
       1. If it is correct reboot the node
       2. If it is not correct, fix it and reboot
 2. Once the node is back up rerun the "chef-client" and verify it completes successfully.
-3. Now then the barclamp is probably spinning like crazy yet all nodes are not up and running with it applied.  
+3. Now then the barclamp is probably spinning like crazy yet all nodes are not up and running with it applied. You will need to edit the proposal and set the value for 'committingto "false" and save the proposal.  You will not need to hit apply, though I do. 
+4. 
   
