@@ -33,7 +33,7 @@ To Fix:
 2. Once the node is back up rerun the "chef-client" and verify it completes successfully.
 3. Now then the barclamp is probably spinning like crazy yet all nodes are not up and running with it applied. You will need to edit the proposal and set the value for 'committingto "false" and save the proposal.  You will not need to hit apply, though I do. 
 
-##Question: Proposal goes to applying and all the nodes it is waiting for are ready? ##
+##Question: My Proposal keeps going to queued, but all the nodes it is waiting for are ready? ##
 
 This can be caused by several issues.  The most common cause is that there is a per-requisite that is missing. For example you decided to see what the Swift barclamp looked like and you created a proposal, but this was before the Keystone barclamp was created.  Even though the Keystone barclamp is applied now, the Swift barclamp is waiting for the one it was looking for.  
 To Fix
