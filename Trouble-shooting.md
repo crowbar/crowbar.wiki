@@ -1,6 +1,3 @@
-
-%TOC%
-
 ## Question:  My Barclamp failed to deployed with an error "failed on "hostname"", what do I do? ##
 
 
