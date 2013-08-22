@@ -45,6 +45,7 @@ Crowbar is currently undergoing a refactoring effort on the trunk (`master` bran
 * [[User documentation]]
 * The [[development]] page contains documentation for developers.
 * We make [[cool videos|Videos]] to get you up to speed quickly.
+* Trouble-Shooting page [[trouble-shooting]] - Started up with common questions
 
 ## License
 
