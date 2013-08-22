@@ -1,4 +1,4 @@
-%TOC%
+
 
 ## Question:  My Barclamp failed to deployed with an error "failed on "hostname"", what do I do? ##
 You have applied a barclamp and it errored out.  to quote "Don't Panic".  This means that a node or multiple nodes did not complete successfully and until you know what happened you can't fix it.
