@@ -46,7 +46,13 @@ The Annealer is somewhat like a scheduler.  It drives the node-roles through the
 
 Jigs are abstraction layers between the Crowbar Annealer and any node control product, like Chef, Puppet, scripts, Ansible, etc.  They report node-role state back to the Annealer.
 
-The Script Jig installs Crowbar and all other Jigs.  It SSHes into the node, copies the appropriate scripts into place, and supplies attribute data through JSON.
+There are several advantages to introducing the jig into the design:
+
+* Enforces Chef cookbooks etc. to be de-coupled from Crowbar with clearly defined integration points, so that upstream cookbooks can be consumed unmodified.
+* De-coupling makes it possible to debug upstream cookbooks in a standalone Crowbar-less environment, e.g. via Chef Solo (for openSUSE, this is supported via [soksolok](https://github.com/SUSE-Cloud/soksolok))
+* Introduces the possibility for different backends (Puppet etc.)
+* Allows cleaner bootstrapping via a script jig which installs Crowbar and all other Jigs.  It SSHes into the node, copies the appropriate scripts into place, and supplies attribute data through JSON.  Since this is still done via the Crowbar Rails app, the orchestration layer can be used to bootstrap via the annealer without requiring any significant "special case" code.
+
 
 ## Why do we need a database? (instead of Chef or NoSQL)
 
