@@ -15,17 +15,11 @@ Seems to work. [Someone who knows more than I should confirm this].  There is al
 Barclamps can sometimes fail to apply. It seems a glitch and just repeating the process often works.
 
 Locations for various logs/setup files:
-/var/log/install.log
-	Log containing the script output from installing crowbar-admin node.
-/opt/dell/crowbar_framework/barclamps
-	Contains the package .yml and .json files
-/opt/dell/chef/data_bags/crowbar
-	Contains the .json and .schema files with settings from the UI input page
-	esp. bc-template-network.json
-/var/log/nodes
-	Shows installation of the nodes.
-/var/log/chef/server.log
-	The chef server log. Useful to ensure that it is running correctly
+* /var/log/install.log Log containing the script output from installing crowbar-admin node.
+* /opt/dell/crowbar_framework/barclamps Contains the package .yml and .json files
+* /opt/dell/chef/data_bags/crowbar Contains the .json and .schema files with settings from the UI input page esp. bc-template-network.json
+* /var/log/nodes Shows installation of the nodes.
+* /var/log/chef/server.log The chef server log. Useful to ensure that it is running correctly
 
 The knife command is your friend.
 
