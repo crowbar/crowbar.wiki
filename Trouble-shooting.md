@@ -5,20 +5,20 @@ You have applied a barclamp and it errored out.  to quote "Don't Panic".  This m
 
 1. How to find out what happened?
    1. Quickest way check the chef-client logs for that node.  
-      1. find the Error and resolve it
+      1. Find the Error and resolve it.
    1. SSH onto the node and manually chef-client
-      1. SSH to the node
-      1.         Login and sudo to root "sudo -i"
-      1.         do 'ps axx | grep chef '
-      1.            you will see a couple of chef-client process but no chef-client runs
-      1.            if you see a run tail it's log and wait for it to finish
-      1.         do 'chef-client'
-            1.            watch the run and find the error
-            1.            IF there is no error.  Move to the next node.  It is possible to have no errors and it was a timing issue.
-            1.            Resolve error
-      1.        Run 'chef-client' again
+      1. SSH to the node that is having the issue.
+      1.         Login and sudo to root "sudo -i".
+      1.         Do 'ps axx | grep chef '
+      1.            You will see a couple of chef-client process but no chef-client runs.
+      1.            If you see a run tail it's log (/var/log/chef/client.log) and wait for it to finish. 
+      1.         Do 'chef-client'
+            1.            Watch the run and find the error. 
+            1.            IF there is no error.  Move to the next node.  It is possible that the error was caused bu a timing issue. With successive chef-client run's the machine will converge to a final configuration.
+            1.            Resolve the error.
+      1.        Run 'chef-client' again.
       1.           Keep running and resolving until a clean run occurs.
-            1.       Do this for all node that errored
+            1.       Do this for all node that have errors.
             1.       No re"apply" the barclamp
 
 ## Network Errors are the most common issues  ##
@@ -30,9 +30,9 @@ To Fix:
 
 1. Verify the network settings on the node are correct
    1. Check the OS specific file/directory for the config
-      1. If it is correct reboot the node
-      2. If it is not correct, fix it and reboot
-1. Once the node is back up rerun the "chef-client" and verify it completes successfully.
+      1. If it is correct reboot the node.
+      2. If it is not correct, fix the issue and reboot the node.
+1. Once the node is back up rerun the "chef-client" and verify it completes successfully with no errors.
 1. Now then the barclamp is probably spinning like crazy yet all nodes are not up and running with it applied. You will need to edit the proposal and set the value for 'committingto "false" and save the proposal.  You will not need to hit apply, though I do. 
 
 ##Question: My Proposal keeps going to queued, but all the nodes it is waiting for are ready? ##
