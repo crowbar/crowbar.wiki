@@ -10,7 +10,7 @@ Crowbar currently supports deploying Openstack or Hadoop clusters.
 * operating system installation via [PXE Boot](http://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
 * application deployment via [Chef](http://www.opscode.com/chef/).
 
-Crowbar was originally developed by the [Dell CloudEdge Solutions Team](http://dell.com/cloud) as an [OpenStack](http://OpenStack.org) installer.
+Crowbar was originally developed by the Dell CloudEdge Solutions Team as an [OpenStack](http://OpenStack.org) installer.
 
 Please contribute to the content of this wiki!
 
