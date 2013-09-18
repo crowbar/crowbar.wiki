@@ -18,14 +18,26 @@ Please contribute to the content of this wiki!
 The release currently under development is [[Pebbles]], which will be the base of our next [[Openstack Grizzly]] and [[Cloudera Hadoop]] solutions.  It is based on the Crowbar 1.x codebase.
 
 ## News & Events
-
-Crowbar is currently undergoing a refactoring effort on the trunk (`master` branch). The stable branch is "Fred".
-
-* Activity
-    * [[Crowbar 2.0]] Refactor - Community Collaboration info and Crowbar 2.0 background and design
+* Development Activity
+    * Crowbar 2.0 is in active development on the trunk ('master') branch
+       * Crowbar 2.0 is a major architectural overhaul and rewrite of Crowbar 1.0
+       * See the [[Crowbar 2.0]] page for community collaboration info and Crowbar 2.0 background and design
        * See our [[development]] page for more information.
-    * Crowbar [[in the news]] Page Added!  Please help us maintain.
-    * Preparing minor updates to Fred (called Betty & Wilma)
+    * Crowbar 1.0
+       * OpenStack
+          * Our latest stable release is Mesa 1.6 (release/mesa-1.6/master on github).
+             * Mesa 1.6 deploys the 2013.1.1 Grizzly version of OpenStack.
+          * We also have a very active community branch called pebbles (release/pebbles/master on github).
+             * Pebbles deploys the 2013.1.2 Grizzly version of OpenStack.
+             * Pebbles contains more features than Mesa 1.6, but is less stable because it is in active development.
+          * The next upcoming release is Mesa 1.6.1 (release/mesa-1.6.1/master on github)
+             * Mesa 1.6.1 will deploy the 2013.1.2 or 2013.1.3 Grizzly version of OpenStack based upon availability.
+             * Mesa 1.6.1 is in active development
+       * Hadoop
+          * The latest stable relesase is Hadoop 2.3 (this is the release/hadoop-2.3/master branch on github at the hadoop-2.3.1 tag)
+          * pebbles is also the community branch for Hadoop (release/pebbles/master on github).
+          * The next upcoming release is Hadoop 2.3.1 (this is the release/hadoop-2.3/master branch on github)
+* Crowbar [[in the news]] Page Added!  Please help us maintain.
 * [Rob Hirschfeld's blog](http://robhirschfeld.com/crowbar)
 
 ## Community Support and Contacts
