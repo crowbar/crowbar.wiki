@@ -11,9 +11,9 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
   1. Deploy crowbar 2.0 build packages
   1. Deploy chef 11 and postgresql
 1.  Use Docker to host Crowbar 2.0 development environment
-  1. PROBLEM: BUILDS: cannot use mknod (to create loopbacks) or mount (mount ISOs)
-  1. PROBLEM: SMOKETEST:  KVM cannot run in Docker, can't smoke Nova.
-    1. PROBLEM: SMOKETEST: Cannot run Nova-Docker, because containers do not nest.
+  1. PROBLEM: BUILDS: docker 0.6 CAN use mknod (to create loopbacks) or mount (mount ISOs)
+  1. PROBLEM: SMOKETEST:  KVM CAN run in Docker, can't smoke Nova.
+  1. PROBLEM: SMOKETEST: CAN run Nova-Docker, because containers do nest.
 
 ## OpentStack Havana deployment by Nov.
 
