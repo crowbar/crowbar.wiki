@@ -13,6 +13,20 @@ There are various sources of information on which order to install the OpenStack
 Seems to work. [Someone who knows more than I should confirm this].  There is also a need for MySQL client on some nodes.  http://kb.dtosolutions.com/wiki/Deploying_a_small_OpenStack_test_environment_using_Crowbar
 
 Barclamps can sometimes fail to apply. It seems a glitch and just repeating the process often works.
+Locations for various logs/setup files:
+/var/log/install.log
+	Log containing the script output from installing crowbar-admin node.
+/opt/dell/crowbar_framework/barclamps
+	Contains the package .yml and .json files
+/opt/dell/chef/data_bags/crowbar
+	Contains the .json and .schema files with settings from the UI input page
+	esp. bc-template-network.json
+/var/log/nodes
+	Shows installation of the nodes.
+/var/log/chef/server.log
+	The chef server log. Useful to ensure that it is running correctly
+
+The knife command is your friend.
 
 Wiki Pages for Newbies:
 
