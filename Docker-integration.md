@@ -27,7 +27,9 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 ### Resources
 
 * DevStack docker deployment scripts
-    * https://github.com/openstack-dev/devstack/blob/master/lib/nova_plugins/hypervisor-docker#L56
+    * DevStack Docker plugin: https://github.com/openstack-dev/devstack/blob/master/lib/nova_plugins/hypervisor-docker#L56
+    * https://github.com/openstack-dev/devstack/blob/master/tools/docker/install_docker.sh
+
 * Upstream for nova-docker integration
     * https://github.com/dotcloud/openstack-docker
     * Note:
@@ -35,6 +37,7 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
             * By that logic, docker registry is HA by default. :)
         * nova docker client implemented in python for RESTful API.
         * nova docker client has network setup in 
+
 
 
 ### Windows users 
