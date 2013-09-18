@@ -84,4 +84,11 @@ Creating/updating crowbar 1.x Chef recipes
 instances/images/glance repo (if this is the right place for it)
 * What else needs doing?
 
+Neurtron:
+eth bridge on host - v-eth within container maps to it 
+can take raw interface and mount it inside container
+
+Cinder:
+
+
 
