@@ -48,8 +48,8 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 
 #### All deployments:
 * OS will require
-** Linux kernel 3.8
-** Docker bits (golang)
+    * Linux kernel 3.8
+    * Docker bits (golang)
 
 #### Barclamps:
 * Upstream Product:
