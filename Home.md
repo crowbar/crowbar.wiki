@@ -2,6 +2,8 @@
 
 Crowbar is a platform for server provisioning and deployment from bare metal.
 
+Crowbar currently supports deploying Openstack or Hadoop clusters.
+
 ###Features
 * server discovery
 * firmware upgrades
