@@ -24,6 +24,18 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 
 * Using Docker in addition to CI env - dockerizing it
 
+### Resources
+
+* DevStack docker deployment scripts
+    * https://github.com/openstack-dev/devstack/blob/master/lib/nova_plugins/hypervisor-docker#L56
+* Upstream for nova-docker integration
+    * https://github.com/dotcloud/openstack-docker
+    * Note:
+        * docker registry uses glance as datastore - docker registry is just a passthrough
+            * By that logic, docker registry is HA by default. :)
+        * nova docker client implemented in python for RESTful API.
+        * nova docker client has network setup in 
+
 
 ### Windows users 
 
@@ -50,6 +62,11 @@ TBD
 * install chef-11
 * install postgresql
 
+# Futures
+
+## Linked Containers
+
+* https://github.com/dotcloud/docker/pull/1907
 
 
 
