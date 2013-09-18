@@ -36,9 +36,34 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 * install chef-11
 * install postgresql
 
-### Test Crowbar Admin Deployment
+***
 
-### Test Crowbar Node Deployment
+# Hacking Crowbar
 
+## Crowbar Admin Deployment
+
+***
+
+## Crowbar Node Deployment
+
+#### All deployments:
+* OS will require
+** Linux kernel 3.8
+** Docker bits (golang)
+
+#### Barclamps:
+* Upstream Product:
+* Barclamp
+** Ruby
+** Recipes
+
+
+_Nova_
+
+_Swift_
+
+_Cinder_
+
+_Neutron_
 
 
