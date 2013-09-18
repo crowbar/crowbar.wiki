@@ -67,3 +67,21 @@ _Cinder_
 _Neutron_
 
 
+
+What's the state of:
+* Nova Docker integration - launching instances, basic networking, etc.
+* Glance Docker integration - base images and instances
+* Neutron Docker integration - setting up and managing  networking on
+the host and images.
+* Storage story?  Cinder?
+* Who else is hacking what where?
+
+Crowbarizing:
+Creating/updating crowbar 1.x Chef recipes
+* Nova: Ensuring right kernel versions and Docker bits installed
+* Neutron: Registering docker service across machines?
+* Initial Glance setup and ongoing coordination between
+instances/images/glance repo (if this is the right place for it)
+* What else needs doing?
+
+
