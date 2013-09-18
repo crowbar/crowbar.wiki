@@ -13,7 +13,16 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 2.  Deploy Crowbar 2.0 to Docker container
   1. Deploy crowbar 2.0 build packages
   1. Deploy chef 11 and postgresql
-3.  Use Crowbar 2.0 to deploy apps to Docker containers
+3.  Use Crowbar 1.x/2.0 to deploy apps to Docker containers
+
+### OpentStack Havana deployment by Nov.
+* tell Nova to use docker integration
+* Install docker, have it running
+* install registry with glance configs with streaming to store
+* Stretch: on CB2.0
+
+* Using Docker in addition to CI env - dockerizing it
+
 
 ### Windows users 
 
