@@ -54,8 +54,8 @@ Docker is a very robust wrapper around LXC.  Importantly, it provides versioning
 #### Barclamps:
 * Upstream Product:
 * Barclamp
-** Ruby
-** Recipes
+    * Ruby
+    * Recipes
 
 
 _Nova_
