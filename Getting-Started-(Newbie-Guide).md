@@ -23,6 +23,10 @@ Locations for various logs/setup files:
 
 The knife command is your friend.
 
+* knife ssh "node:*" date     will give you the current time on all nodes
+* knife ssh "node:d*" uptime    Will give you the uptime on all nodes whose names start with d
+ 
+
 Wiki Pages for Newbies:
 
 * [[Glossary]]
