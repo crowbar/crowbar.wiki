@@ -34,7 +34,7 @@ The release currently under development is [[Pebbles]], which will be the base o
              * Mesa 1.6.1 will deploy the 2013.1.2 or 2013.1.3 Grizzly version of OpenStack based upon availability.
              * Mesa 1.6.1 is in active development
        * Hadoop
-          * The latest stable relesase is Hadoop 2.3 (this is the release/hadoop-2.3/master branch on github at the hadoop-2.3.1 tag)
+          * The latest stable relesase is Hadoop 2.3 (this is the release/hadoop-2.3/master branch on github at the hadoop-2.3-Release tag)
           * pebbles is also the community branch for Hadoop (release/pebbles/master on github).
           * The next upcoming release is Hadoop 2.3.1 (this is the release/hadoop-2.3/master branch on github)
 * Crowbar [[in the news]] Page Added!  Please help us maintain.
