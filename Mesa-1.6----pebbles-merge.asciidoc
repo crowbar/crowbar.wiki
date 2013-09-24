@@ -1,0 +1,74 @@
+What a little shell script can’t do!
+```bash
+#!/bin/bash
+BARCLAMPS="/VMs/repos/crowbar1/crowbar/barclamps/"
+for x in `ls ${BARCLAMPS}`; do
+        echo BARCLAMP: ${BARCLAMPS}/${x}
+        cd ${BARCLAMPS}/${x}
+        git --no-pager log --pretty=oneline --no-merges release/pebbles/master..release/mesa-1.6/master 2>/dev/null
+        echo
+done
+```
+
+138 commits differ between Mesa 1.6 and pebbles across 17 barclamps.
+
+I’ve taken a close look at barclamp-crowbar and it will merge clean.
+
+Here’s the barclamp name followed by the number of commits to bring pebbles up to Mesa-1.6
+
+```
+BARCLAMP: crowbar/barclamps//cinder 11
+BARCLAMP: crowbar/barclamps//crowbar 17
+BARCLAMP: crowbar/barclamps//database 5
+BARCLAMP: crowbar/barclamps//dell_raid 5
+BARCLAMP: crowbar/barclamps//deployer 7
+BARCLAMP: crowbar/barclamps//glance 5
+BARCLAMP: crowbar/barclamps//ipmi 3
+BARCLAMP: crowbar/barclamps//keystone 11
+BARCLAMP: crowbar/barclamps//nagios 5
+BARCLAMP: crowbar/barclamps//nova 5
+BARCLAMP: crowbar/barclamps//nova_dashboard 3
+BARCLAMP: crowbar/barclamps//openstack 12
+BARCLAMP: crowbar/barclamps//provisioner 7
+BARCLAMP: crowbar/barclamps//quantum 28
+BARCLAMP: crowbar/barclamps//rabbitmq 3
+BARCLAMP: crowbar/barclamps//swift 14
+BARCLAMP: crowbar/barclamps//tempest 12
+```
+
+
+Wanna see them yourself on github?  Follow the link to your favorite barclamp!
+
+https://github.com/crowbar/barclamp-crowbar/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-cinder/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-database/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-dell_raid/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-deployer/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-glance/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-ipmi/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-keystone/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-nagios/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-nova/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-nova_dashboard/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-openstack/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-provisioner/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-quantum/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-rabbitmq/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-swift/compare/release/pebbles/master...release/mesa-1.6/master
+
+https://github.com/crowbar/barclamp-tempest/compare/release/pebbles/master...release/mesa-1.6/master
