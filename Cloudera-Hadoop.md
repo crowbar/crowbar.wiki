@@ -11,7 +11,7 @@ The Hadoop specific documentation is in two guides:
 
 ## Barclamps
 
-The Hadoop builds use the same core Barclamps as other builds, such as the provisioner, logging, network, ntp, etc. The main Hadoop barclamp is the Cloudera Manager barclamp.  When the Cloudera Manager barclamp is deployed, it installs Cloudera Manager on one node, typically the edge node in the cluster.  Cloudera Manager is then used to deploy the remaining Hadoop components.  The Cloudera Manager barclamp supports an 'automatic' deployment mode, where the role assignments from Crowbar are used to create a fully functioning Haoop Install without user intervention.  
+The Hadoop builds use the same core Barclamps as other builds, such as the provisioner, logging, network, ntp, etc. The main Hadoop barclamp is the Cloudera Manager barclamp.  When the Cloudera Manager barclamp is deployed, it installs Cloudera Manager on one node, typically the edge node in the cluster.  Cloudera Manager is then used to deploy the remaining Hadoop components.  The Cloudera Manager barclamp supports an 'automatic' deployment mode, where the role assignments from Crowbar are used to create a fully functioning Haoop Install without user intervention. The 'automatic' deployment mode can also apply your Cloudera license.  
 
 ## Branches
 
@@ -30,5 +30,5 @@ After checking out the crowbar repository, the summary of the steps is:
  - ./dev build --release hadoop-2.3 --branch cloudera-os-build --update-cache --os redhat-6.4 (for RHEL)
  - ./dev build --release hadoop-2.3 --branch cloudera-os-build --update-cache --os centos-6.4 (for CentOS)
 
-The complete Hadoop IOS's are approximately 4Gb.  You will also have to stage the RedHat or CentOS DVD images in advance, which will take another 3-6 Gb.
+The complete Hadoop ISO's are approximately 4Gb.  You will also have to stage the RedHat or CentOS DVD images in advance, which will take another 3-6 Gb.
 
