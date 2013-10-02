@@ -51,7 +51,7 @@ Each interface_map entry has the following parameters:
 | pattern | None | The name of the dmidecode system product name name value.  This can be a regex expression. |
 | bus_order | list | A list of bus ids that can have network devices.  These are strings of the form: "0000:00/0000:00:1c" |
 
-When the system needs to configure an interface, the interface_map is searched in list order to find a pattern that matches.  If no pattern matches, the default enumeration is used.  If a pattern patches, the devices are ordered according to the bus they are part of.  This handles the case were the bios/system will enumerate devices differently based upon how many adapters are in the box.  For most systems, the ordering will be:
+When the system needs to configure an interface, the interface_map is searched in list order to find a pattern that matches.  If no pattern matches, the default enumeration is used.  If a pattern matches, the devices are ordered according to the bus they are part of.  This handles the case were the bios/system will enumerate devices differently based upon how many adapters are in the box.  For most systems, the ordering will be:
 | 1g1 | eth0 |
 | 1g2 | eth1 |
 | 1g3 | eth2 |
