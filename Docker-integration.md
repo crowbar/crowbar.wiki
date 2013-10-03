@@ -78,5 +78,27 @@ TBD
 "box_name": "opensuse12.3-chef",
 "box_url": "https://googledrive.com/host/0B6uHJ6DBTZtFcmwyd0dPVVhKcUk/opensuse-12.3-chef.box",   
 zypper addrepo -r http://download.opensuse.org/repositories/home:/flavio_castelli:/docker/openSUSE_12.3/
+
+Problems booting:
+ This time it didn't work at all... So I've spent all the day looking for solution. This two sources helped me a lot: Re-install Grub2 from DVD Rescue and openSUSE Help and Troubleshooting. Here you are the steps that helped me with my dualboot needs:
+
+    Boot to Rescue System from the openSUSE installation DVD (login is root).
+    Run fdisk -l to locate root partition (/dev/sda6 for me)
+    Mount all that is needed (including partitions with other OSs so they will be scanned and included in GRUB configuration):
+        mount /dev/sda6 /mnt 
+        mount --bind /dev /mnt/dev 
+        chroot /mnt 
+        mount /proc 
+        mount /sys 
+        mount -a
+    If the configuration file for GRUB is lost (like in my case):
+        grub2-mkconfig -o /boot/grub2/grub.cfg
+    Write GRUB2 configuration to disc:
+        grub2-install /dev/sda
+    Unmount and reboot:
+        umount -a
+        exit
+        reboot
+
 ```
 
