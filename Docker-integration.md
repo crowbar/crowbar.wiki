@@ -72,4 +72,11 @@ TBD
 * https://github.com/dotcloud/docker/pull/1907
 
 
+# SUSE Docker Virtualbox Vagrant
+
+```
+"box_name": "opensuse12.3-chef",
+"box_url": "https://googledrive.com/host/0B6uHJ6DBTZtFcmwyd0dPVVhKcUk/opensuse-12.3-chef.box",   
+zypper addrepo -r http://download.opensuse.org/repositories/home:/flavio_castelli:/docker/openSUSE_12.3/
+```
 
