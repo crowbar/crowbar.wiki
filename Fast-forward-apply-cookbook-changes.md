@@ -9,4 +9,5 @@ This gets your changes into chef. now you have several options to apply it on a 
 
 * wait +/- 15 minutes for the next chef run on the node
 * go to the node and run (as root) ``bluepill restart chef-client``
+* run chef-client from a command line
 * use the crowbar ui and apply a barclamp that is used on every node ( e.g. the ``dns`` barclamp)
