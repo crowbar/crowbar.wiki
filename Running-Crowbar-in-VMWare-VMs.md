@@ -6,7 +6,7 @@ Be very careful cause VMware really deletes your eth0 and does not
 set it up proper after uninstalling VMware!
 You do not have this issue using VMware + Windows.
 So the solution is Windows + VMware or Linux + VBox.
-If it is to late and you already loose your eth0 goole for "vmware linux eth0 missing {Your Linux Version}"
+If it is to late and you already loose your eth0 google for "vmware linux eth0 missing {Your Linux Version}"
 
 
 ## Steps
@@ -27,12 +27,12 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
              1. Virtual Machine
              1. Custom ->n
              1. Virtual Machine Hardware Compatibility: Best Available (I use Workstation 6.5-7.x) ->n
-             1. Install from: Select -> I will installthe operating system later. ->n
-             1. Guest Opeating System: Select Linux Version: Ubuntu ->n
-             1. Virtual machine name: "you select" Locaction: "you select" ->n
+             1. Install from: Select -> I will install the operating system later. ->n
+             1. Guest Operating System: Select Linux Version: Ubuntu ->n
+             1. Virtual machine name: "you select" Location: "you select" ->n
              1. Processors: 1 with 2 cores ->n
-             1. Memory: Should be 2 gb (minimum is 1 Gb or bad things happen!)
-             1. Network Connection: Use Default ->n
+             1. Memory: Should be 2 gb (minimum is 1 Gb or bad things happen!) more is better if you have it.
+             1. Network Connection: Use Default ->n 
              1. For the hard drives I create new virtual disk using LSI Logic - SCSI at 20GB
              1. On the Finish Page select Finish
              1. Now right click on Ubuntu and select "Settings"
