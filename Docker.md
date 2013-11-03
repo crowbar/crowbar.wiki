@@ -17,7 +17,8 @@ With current pull requests in place, Crowbar admin servers built from release/ro
 * Glance install:
  * sets up a private Docker registry
  * "docker run"s the registry on the glance node
- * "docker import"s the Docker images listed in the /crowbar/barclamps/glance/crowbar.yml file.  Feel free to edit that file before you build Crowbar to include your favorite Docker images by default.
+ * "docker import"s the Docker images listed in the /crowbar/barclamps/glance/crowbar.yml file.  
+ * Feel free to edit that file before you build Crowbar to include your favorite Docker images by default.
 
 * Neutron Install:
  * Be sure to setup Neutron with Linux Bridge support - NOT OVS, aka OpenVSwitch
@@ -27,3 +28,8 @@ With current pull requests in place, Crowbar admin servers built from release/ro
 
 You can now deploy Docker containers via the Nova Dashboard.
 
+### Adding your own Docker images to the registry
+
+As above, you can have the Crowbar build process get your images and have Crowbar import them into the registry during Glance install-time by including them in barclamp-glance's crowbar.yml file.
+
+You can also log into the Glance box and download and import your own images into the docker registry with `docker import` and then tag them with `docker tag` to make them available in Glance.  See `docker images` for the name of the tag to add to your images.  The exact syntax will change with the location of your registry.
