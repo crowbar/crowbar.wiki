@@ -15,7 +15,7 @@ Crowbar was originally developed by the Dell CloudEdge Solutions Team as an [Ope
 Please contribute to the content of this wiki!
 
 ###Current Release
-The release currently under development is [[Pebbles]], which will be the base of our next [[Openstack Grizzly]] and [[Cloudera Hadoop]] solutions.  It is based on the Crowbar 1.x codebase.
+The release currently under development is [[Roxy]], which will be the base of our next [[Openstack Havana]] and [[Cloudera Hadoop]] solutions.  It is based on the Crowbar 1.x codebase.
 
 ## News & Events
 * Development Activity
@@ -33,6 +33,8 @@ The release currently under development is [[Pebbles]], which will be the base o
           * The next upcoming release is Mesa 1.6.1 (release/mesa-1.6.1/master on github)
              * Mesa 1.6.1 will deploy the 2013.1.2 or 2013.1.3 Grizzly version of OpenStack based upon availability.
              * Mesa 1.6.1 is in active development
+           * release/roxy/master is our working branch for OpenStack Havana releases.  It's under heavy development right now.
+             * The roxy branch now supports [[Docker]]!
        * Hadoop
           * The latest stable relesase is Hadoop 2.3 (this is the release/hadoop-2.3/master branch on github at the hadoop-2.3-Release tag)
           * pebbles is also the community branch for Hadoop (release/pebbles/master on github).
