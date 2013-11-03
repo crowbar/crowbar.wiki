@@ -1,14 +1,16 @@
-# Docker Support - http://docker.github.io/
+## Docker Support - http://docker.github.io/
 
-## Crowbar 1.x - Roxy - OpenStack Havana
+### Crowbar 1.x - Roxy - OpenStack Havana
 
-### Requirements
-
+#### Requirements
+1. Until accepted, these are the pull requests implementing Docker support in Crowbar Roxy
+ 1. https://github.com/crowbar/barclamp-glance/pull/144
+ 1. https://github.com/crowbar/barclamp-nova/pull/247
 1. Neutron OVS is NOT supported.  Only Neutron linux bridge mode.
 1. Ubuntu 12.04.3 for build, admin and deploy machines.
 1. unzip installed on your build box.
 
-### Important Notes
+#### Important Notes
 
 With current pull requests in place, Crowbar admin servers built from release/roxy/openstack-os-build will enable Docker support in OpenStack Nova and Glance
 
