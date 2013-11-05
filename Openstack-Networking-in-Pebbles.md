@@ -215,8 +215,8 @@ As you can see, br-tunnel is bound to its peers at 192.168.130.11, 192.168.130,1
 
 In order to operate in tenant VLAN mode, you must:
 
- 1 Define a conduit that does not share the same underlying physical nics with anything else.
- 2 Configure the nova_fixed network to use that conduit, and make sure that the use_vlan and use_bridge settings in nova_fixed are set to false.
- 3 Configure the physical switches to allow VLAN tagged traffic in the range you want to be able to travel over the ports attached to the nics bound in step 1.
+  1. Define a conduit that does not share the same underlying physical nics with anything else.
+  2. Configure the `nova_fixed` network to use that conduit, and make sure that the `use_vlan` and `add_bridge` settings in `nova_fixed` are set to `false`.
+  3. Configure the physical switches to allow VLAN tagged traffic in the range you want to be able to travel over the ports attached to the nics bound in step 1.
 
 Once that is finished, Tenant VLAN mode should be operable.
