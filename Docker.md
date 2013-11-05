@@ -2,6 +2,8 @@
 
 ### Crowbar 1.x - Roxy - OpenStack Havana
 
+**WARNING**: For now, Docker can only run on the same node as the Glance server. How? The nova-multi-compute-docker role must be deployed on the glance server.  Why?  No code in the nova docker driver to login to the registry server or munge image names properly to create a running container on a separate host.
+
 #### Requirements
 1. Until accepted, these are the pull requests implementing Docker support in Crowbar Roxy
  1. https://github.com/crowbar/barclamp-glance/pull/144
@@ -9,6 +11,7 @@
 1. Neutron OVS is NOT supported.  Only Neutron linux bridge mode.
 1. Ubuntu 12.04.3 for build, admin and deploy machines.
 1. unzip installed on your build box.
+
 
 #### Important Notes
 
