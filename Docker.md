@@ -4,6 +4,8 @@
 
 **WARNING**: For now, Docker can only run on the same node as the Glance server. How? The nova-multi-compute-docker role must be deployed on the glance server.  Why?  No code in the nova docker driver to login to the registry server or munge image names properly to create a running container on a separate host.
 
+**PATCH**: https://bugs.launchpad.net/nova/+bug/1248387 fixes the above.  Adds config option to /etc/nova/nova.conf  docker_registry_ip='127.0.0.1'
+
 #### Requirements
 1. Until accepted, these are the pull requests implementing Docker support in Crowbar Roxy
  1. https://github.com/crowbar/barclamp-glance/pull/144
