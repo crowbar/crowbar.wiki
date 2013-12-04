@@ -6,7 +6,7 @@ If you want to get involved, please see the [[development]] page.
 * Next stable: v1.7 "Roxy"
 * Head (a.k.a. trunk or master): v2.0
 
-## Releases & Sprints (reverse chronological order)
+## Releases (reverse chronological order)
 
 ### (in progress) v2.0
 
