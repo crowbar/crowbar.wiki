@@ -25,7 +25,7 @@ Please contribute to the content of this wiki!
         * Crowbar 2.0 is a major architectural overhaul and rewrite of Crowbar 1.0.
         * See the dedicated [[Crowbar 2.0]] page for more details.
     * See also the [[development]] page for more in-depth information.
-* Crowbar [[in the news]] Page Added!  Please help us maintain.
+* Crowbar [[in the news]]!
 * [Rob Hirschfeld's blog](http://robhirschfeld.com/crowbar)
 
 ## Community Support and Contacts
