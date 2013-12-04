@@ -1,4 +1,4 @@
-For current and planned future activity, see [[development]].
+If you want to get involved, please see the [[development]] page.
 
 ## Current status (definitions: [[Crowbar-tree-branch-structure]])
 
