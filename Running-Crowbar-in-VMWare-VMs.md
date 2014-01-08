@@ -49,6 +49,15 @@ For reference, we'll target VMware Workstation.  Other platforms will work equal
              1. Add a second 20GB Hard Disk
              1. CD/DVD is not set to boot iso 
 
+1. Once the VMs are configured, you need to set the NIC hardware emulation to e1000.
+   1. Open the *.vmx file for each VM in an editor
+   1. Search for ethernet0.virtualDev
+   1. If this entry exists, then be sure it is set to "e1000"
+   1. If this entry does not exist, then add the following line in the ethernet0 section:
+      * ethernet0.virtualDev = "e1000"
+   1. Repeat the above for each of the NICs on the VM.  For example, search for ethernet1.virtualDev for the second NIC.
+
+
 Now you need to [[Install Crowbar]].  Remember, the nodes must PXE (network) boot! 
 
 As all further steps (configuring networks, rolling out OpenStack etc.) are similar to those from [ Running Crowbar in VirtualBox VMs ] ( https://github.com/crowbar/crowbar/wiki/Running-Crowbar-in-VirtualBox-VMs ) please continue reading that page.
