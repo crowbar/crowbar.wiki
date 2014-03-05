@@ -1,3 +1,5 @@
+OpenCrowbar is the community oriented project: Just about everything is here: https://github.com/opencrowbar/core
+
 Crowbar 2 is an evolution of the framework to enable both initial (&agrave; la Crowbar 1.x) and continuous deployment.  The changes outlined below provide the foundation for upgrades and orchestration of complex deployments.  Creating this type of dynamic infrastructure is a journey, this is our next step.
 
 ## Want to participate?
