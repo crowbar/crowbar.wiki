@@ -1,3 +1,5 @@
+OpenCrowbar Planning and Design meetings are chronicled here: https://wiki.opencrowbar.org/display/OCBP/Past+Meetings+-+OpenCrowbar+Design+and+Planning
+
 (See also the overview page for [[development]].)
 
 ## Development cadence
