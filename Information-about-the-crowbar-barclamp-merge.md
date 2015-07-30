@@ -77,7 +77,7 @@ crowbar-hadoop:
 - barclamp-ApacheHadoop
 - barclamp-hadoop_infrastructure
 
-nor merged:
+not merged:
 - crowbar
 - crowbar.github.com
 - wsman
