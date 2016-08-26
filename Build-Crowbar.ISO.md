@@ -1,1 +1,0 @@
-This page is obsolete, since building .isos of Crowbar is no longer supported.  Instead rpm packages are built via the Open Build Service.

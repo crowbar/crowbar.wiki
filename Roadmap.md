@@ -2,16 +2,11 @@ If you want to get involved, please see the [[development]] page.
 
 ## Current status (definitions: [[Crowbar-tree-branch-structure]])
 
-* Stable: v1.6 "Pebbles"
-* Next stable: v1.7 "Roxy"
-* Head (a.k.a. trunk or master): v2.0
+FIXME
 
 ## Releases (reverse chronological order)
 
-### (in progress) v2.0
-
-* Major architectural overhaul and rewrite of Crowbar
-* See [[Crowbar 2.0]] page for details
+### Stoney
 
 ### (in progress) v1.7(?) "Roxy"
 

@@ -1,6 +1,6 @@
 ## Crowbar license
 
-Crowbar is maintained by Dell (http://dell.com/crowbar) under the Apache 2 license.
+Crowbar is maintained by SUSE under the Apache 2 license.
 
 ## Component licenses
 

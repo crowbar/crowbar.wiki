@@ -1,4 +1,4 @@
-**Version 2.x update**: This is current changing with [[Crowbar 2.0]] refactoring.  Documentation may move the the new book-developersguide (link pending)
+**FIXME: this page is way out of date!**
 
 # Version 1.x
 
