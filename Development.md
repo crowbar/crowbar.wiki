@@ -6,7 +6,7 @@ Contact us before you spend too much time on a problem or a new feature.
 
 To contribute code, you may also need to sign an individual or corporate [[collaborator's license agreement|license]].
 
-* [`crowbar` Google Groups](https://groups.google.com/forum/#!forum/crowbar)
+* [`crowbar` Google Group](https://groups.google.com/forum/#!forum/crowbar)
 * [[IRC channel]]
 * [[Roadmap]]
 
